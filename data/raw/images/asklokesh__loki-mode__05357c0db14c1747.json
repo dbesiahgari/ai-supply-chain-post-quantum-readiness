@@ -1,0 +1,700 @@
+{
+ "repository": "asklokesh/loki-mode",
+ "tag": "latest",
+ "scanned_utc": "2026-12-09T11:01:21Z",
+ "index_digest": "sha256:ece59b5f71a680ed5daf17e9a693546b7072bc11fe70837b4dda1bf37d3ed2bd",
+ "ratelimit_remaining_after": "97;w=3600",
+ "attestations": null,
+ "manifest_digest": "sha256:05357c0db14c174790f2b79e9c91e4c8220c1f1dd3e065d53d0b24401cbf17de",
+ "config_created": "2026-12-09T07:49:50.160930399Z",
+ "env": [
+  "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+ ],
+ "layers": [
+  {
+   "digest": "sha256:245c91b0e5fdf53496508e0512203aedfb2d8e88a84e17c78745832cfec9fa71",
+   "size": 29793821,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:a76e64729ec64b12085a96e06bb48c7fde834a04bdecd59de245cc97d09f6385",
+   "size": 53560906,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:740ca3e72f0d3d4f27432f3a42418da8ced99706fe93dee5d79df0916c9bd95b",
+   "size": 60193553,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:88304472bb61036f5253747e8cf44737d9a8f4a18335b192cefdb0a6c3a06d9e",
+   "size": 13121311,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:b3dd0c345639876131542b2f3bb2ed817dbf6940e7190077dabdda2f762892db",
+   "size": 37713505,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:062dc8643a8242c507c6327d560a2280c4844e8c53438bedebdd3088dec7468c",
+   "size": 2372757,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:109d276ba2a6a315a1d7bf2dac3e1841653f6b3786064fe5f8bfd1819d33844f",
+   "size": 3405177,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:04e7e107805c96467b8147e863f1f1dc41f631c4e501c9efc08bf800d60fc1cd",
+   "size": 187746654,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:677c02562da701de47ac808857063bce4cc16e0a9450ecfe1d6b85773edfcd9d",
+   "size": 3476,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:7d710ab6191f7811865e99fbc2c738df443870a1c5b09168c02843ea077aaea7",
+   "size": 118,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:a289eb3a62051312c992e29b22dfb3102e66e7755875705ec0fb2e99b1567222",
+   "size": 3946,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:7ad762f51d7dfa7cd15658be8f855523c7b613bbb0113b3fd04cd2ddc9d50128",
+   "size": 1870373,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:bf965bc3ec2c4eaa9f3d972bce3dc73f206a3c3020971ca7539049617a436a53",
+   "size": 109502,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:f7387c7f694c5d30848d540c4deadba6e1dc2530051c28720a970423b87acca7",
+   "size": 108818,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:5125370bb16cfff0b7fb9f4001d46445249a0661d61b5a21c5caba106cad67b9",
+   "size": 314115,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:45e633b88dcd912ac2cc759828cb16d19564c7dbe67d1b345556cef948e01597",
+   "size": 38377,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:dd120c4db935a50d5e081c47bf895c40cb182653a4a63860c096ac6e6b740270",
+   "size": 16091,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:90118ae8599c408fb5a3e439dd17b4d3f338ea6b27176c3ccc6f1423d7fa0aea",
+   "size": 144037,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:6b3756bf7740d16c365107bb4fe91563a0b1436c1b69af101359f6d6ec44ae80",
+   "size": 10851,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:c622ea6e0fdf64b3f9d08f12a89042088feee86e95e4334f396db1c412bbc109",
+   "size": 1314046,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:77788e55c42710436ad881db4bac94de3f0d42fb82489f2a03d0263b5cd85cf0",
+   "size": 177911,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:5bdea27fe8453f6809596e95d129a106455597f847f6f952c035bbbf566e52da",
+   "size": 17220,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:231b6ae7facf648462803cd03d201c8d478e2c6eea705d268193d7999f680d4a",
+   "size": 56642,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:315aa76cd788ecbe01b15cdce0756676e622de7c28e30f46eae1b6873a9f18c7",
+   "size": 83203,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:ae4ffee1d0b51d1a30b4fb8f18fe043774d2291c672e878b124a7f3e03e3b3a4",
+   "size": 31752,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:4de73ca3c94205c5d25b96cca4d0f7aa1aa6a9ecf780b40ff0a1e4c04ca8ec0c",
+   "size": 41218,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:cb2b9b5ac3b5da932ae22a5dd68f7420c233028c263c977d71ac57678a031460",
+   "size": 47448,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:458b6a1375b404ee851059f157bb43a51aa78ef7cd158771afd45760eb1af814",
+   "size": 12719,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:f37e043a96bce48fa678d385d9038945cab2c79d8b4af3da50cc646c016de4bb",
+   "size": 8769,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:4b80fc8ac938c571105d136d5a2d355796924ae9dd2f817e44d5c3579052068d",
+   "size": 20299,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:ddc2346cef7d3c0d3313d7853599deb61521457d36be136e8ce1ee3adeb72b9f",
+   "size": 4343,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:6e41e8ddc249e49ddc428d23a7b1a1e4fb5d16d4b1144c7658675e808b0ac83f",
+   "size": 4244,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:44364d922b1034dacbb03186038725976dce94edeff63974446926c08fc9a234",
+   "size": 26795,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:4c938a9db2283fd3c3e24856f50b42f9f1f54f456844c995fb1070ada4a237ec",
+   "size": 5425315,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:1c7bfb214cd5b4d11d492a8dfbd5438491e97cde524ad396844038c091e938f3",
+   "size": 970936,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:4d0649f40f620d116322fc3ee68f75300a1ee29355136155be538e1f4a3b41d6",
+   "size": 22200,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+   "size": 32,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:57f66d7aec9283c53f92099656cad426e413963e5c4a61aadd6201a43cb367dc",
+   "size": 633622,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:0f1581be20cd382696065d6bb137fd358d67322db433a8bc7d94213a02905078",
+   "size": 5718,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:450ee34c4f642e4f91f3b55077cbb2eae634534d55add08b3292884cf72a540b",
+   "size": 94191,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:7e4c76e9ec2e02e77bb8704429fcb099584de1d0bcda2fdec6c564a22b35ec5d",
+   "size": 412782186,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:732f0b5b110aecb2e9f5c2807e7f16eefa96cad2357411b97eba3ff5313000d2",
+   "size": 157004881,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+   "size": 32,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:de7ebba0663506344a7ed6f258c3b6cc4299a2f56ad3caa3356e1a8b60b9d245",
+   "size": 275,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:d6982a8e89223c32cada02131b8f235f69e934c675f4a9e8e2d14d38be2156a4",
+   "size": 251,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+   "size": 32,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  }
+ ],
+ "compressed_bytes": 969313668,
+ "cosign_signature_tag_present": true,
+ "inventory": {
+  "library_instances": [
+   {
+    "library": "openssl",
+    "version": "3.5.9",
+    "path": "usr/bin/node",
+    "path_class": "system-binary",
+    "implementation_marker": true,
+    "pq_markers": [
+     "Kyber_draft_hybrid",
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.0.13",
+    "path": "usr/bin/openssl",
+    "path_class": "system-binary",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.0.13",
+    "path": "usr/lib/x86_64-linux-gnu/libcrypto.so.3",
+    "path_class": "system-library",
+    "implementation_marker": true,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "gnutls",
+    "version": "3.8.3",
+    "path": "usr/lib/x86_64-linux-gnu/libgnutls.so.30.37.1",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.0.13",
+    "path": "usr/lib/x86_64-linux-gnu/libssh.so.4.9.6",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "go-crypto-tls",
+    "version": "go1.22.6",
+    "go_links_crypto_tls": true,
+    "path": "usr/local/bin/gh",
+    "path_class": "system-binary",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "rust-rustls",
+    "version": "0.21.12",
+    "path": "usr/local/lib/python3.12/dist-packages/chromadb_rust_bindings/chromadb_rust_bindings.abi3.so",
+    "path_class": "python-package",
+    "implementation_marker": true,
+    "pq_markers": [
+     "MLKEM_standalone_group",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "hyper-rustls": [
+      "0.24.2",
+      "0.27.7"
+     ],
+     "tokio-rustls": [
+      "0.24.1",
+      "0.26.4"
+     ],
+     "ring": [
+      "0.17.14"
+     ],
+     "rustls": [
+      "0.21.12",
+      "0.23.37"
+     ],
+     "aws-lc-rs": [
+      "1.16.2"
+     ]
+    }
+   },
+   {
+    "library": "rust-rustls",
+    "version": "0.23.37",
+    "path": "usr/local/lib/python3.12/dist-packages/chromadb_rust_bindings/chromadb_rust_bindings.abi3.so",
+    "path_class": "python-package",
+    "implementation_marker": true,
+    "pq_markers": [
+     "MLKEM_standalone_group",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "hyper-rustls": [
+      "0.24.2",
+      "0.27.7"
+     ],
+     "tokio-rustls": [
+      "0.24.1",
+      "0.26.4"
+     ],
+     "ring": [
+      "0.17.14"
+     ],
+     "rustls": [
+      "0.21.12",
+      "0.23.37"
+     ],
+     "aws-lc-rs": [
+      "1.16.2"
+     ]
+    }
+   },
+   {
+    "library": "rust-aws-lc-rs",
+    "version": "1.16.2",
+    "path": "usr/local/lib/python3.12/dist-packages/chromadb_rust_bindings/chromadb_rust_bindings.abi3.so",
+    "path_class": "python-package",
+    "implementation_marker": true,
+    "pq_markers": [
+     "MLKEM_standalone_group",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "hyper-rustls": [
+      "0.24.2",
+      "0.27.7"
+     ],
+     "tokio-rustls": [
+      "0.24.1",
+      "0.26.4"
+     ],
+     "ring": [
+      "0.17.14"
+     ],
+     "rustls": [
+      "0.21.12",
+      "0.23.37"
+     ],
+     "aws-lc-rs": [
+      "1.16.2"
+     ]
+    }
+   },
+   {
+    "library": "rust-ring",
+    "version": "0.17.14",
+    "path": "usr/local/lib/python3.12/dist-packages/chromadb_rust_bindings/chromadb_rust_bindings.abi3.so",
+    "path_class": "python-package",
+    "implementation_marker": true,
+    "pq_markers": [
+     "MLKEM_standalone_group",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "hyper-rustls": [
+      "0.24.2",
+      "0.27.7"
+     ],
+     "tokio-rustls": [
+      "0.24.1",
+      "0.26.4"
+     ],
+     "ring": [
+      "0.17.14"
+     ],
+     "rustls": [
+      "0.21.12",
+      "0.23.37"
+     ],
+     "aws-lc-rs": [
+      "1.16.2"
+     ]
+    }
+   },
+   {
+    "library": "openssl",
+    "version": "4.1.1",
+    "path": "usr/local/lib/python3.12/dist-packages/cryptography/hazmat/bindings/_rust.abi3.so",
+    "path_class": "python-package",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "openssl": [
+      "0.10.82"
+     ],
+     "openssl-sys": [
+      "0.9.118"
+     ]
+    }
+   },
+   {
+    "library": "rust-openssl",
+    "version": "0.10.82",
+    "path": "usr/local/lib/python3.12/dist-packages/cryptography/hazmat/bindings/_rust.abi3.so",
+    "path_class": "python-package",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "openssl": [
+      "0.10.82"
+     ],
+     "openssl-sys": [
+      "0.9.118"
+     ]
+    }
+   },
+   {
+    "library": "boringssl",
+    "version": null,
+    "path": "usr/local/lib/python3.12/dist-packages/grpc/_cython/cygrpc.cpython-312-x86_64-linux-gnu.so",
+    "path_class": "python-package",
+    "implementation_marker": true,
+    "pq_markers": [
+     "Kyber_draft_hybrid",
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "rust-rustls",
+    "version": "0.23.46",
+    "path": "usr/local/lib/python3.12/dist-packages/hf_xet/hf_xet.abi3.so",
+    "path_class": "python-package",
+    "implementation_marker": true,
+    "pq_markers": [
+     "MLKEM_standalone_group",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "rustls": [
+      "0.23.46"
+     ],
+     "aws-lc-rs": [
+      "1.18.1"
+     ],
+     "tokio-rustls": [
+      "0.26.4"
+     ],
+     "hyper-rustls": [
+      "0.27.7"
+     ]
+    }
+   },
+   {
+    "library": "rust-aws-lc-rs",
+    "version": "1.18.1",
+    "path": "usr/local/lib/python3.12/dist-packages/hf_xet/hf_xet.abi3.so",
+    "path_class": "python-package",
+    "implementation_marker": true,
+    "pq_markers": [
+     "MLKEM_standalone_group",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "rustls": [
+      "0.23.46"
+     ],
+     "aws-lc-rs": [
+      "1.18.1"
+     ],
+     "tokio-rustls": [
+      "0.26.4"
+     ],
+     "hyper-rustls": [
+      "0.27.7"
+     ]
+    }
+   }
+  ],
+  "pq_marker_files": [
+   {
+    "path": "opt/loki-mode/loki-ts/node_modules/@anthropic-ai/claude-agent-sdk-linux-x64/claude",
+    "pq_markers": [
+     "Kyber_draft_hybrid",
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "X25519MLKEM768"
+    ]
+   },
+   {
+    "path": "root/.local/share/claude/versions/2.1.332",
+    "pq_markers": [
+     "Kyber_draft_hybrid",
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "X25519MLKEM768"
+    ]
+   },
+   {
+    "path": "usr/local/bin/bun",
+    "pq_markers": [
+     "Kyber_draft_hybrid",
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "X25519MLKEM768"
+    ]
+   }
+  ],
+  "os_packages": {
+   "deb:ca-certificates": "20261130ubuntu0.24.04.1",
+   "deb:libgcrypt20": "1.10.3-2ubuntu0.2",
+   "deb:libgnutls30t64": "3.8.3-1.1ubuntu3.6",
+   "deb:libssl3t64": "3.0.13-0ubuntu3.18",
+   "deb:nodejs": "24.23.0-1nodesource1",
+   "deb:openssl": "3.0.13-0ubuntu3.18"
+  },
+  "python_packages": {
+   "aiohttp": [
+    "3.14.5"
+   ],
+   "boto3": [
+    "1.44.21"
+   ],
+   "botocore": [
+    "1.44.21"
+   ],
+   "certifi": [
+    "2026.11.20"
+   ],
+   "cryptography": [
+    "51.0.1"
+   ],
+   "grpcio": [
+    "1.86.0"
+   ],
+   "httpx": [
+    "0.29.0"
+   ],
+   "huggingface-hub": [
+    "2.6.0"
+   ],
+   "requests": [
+    "2.34.2"
+   ],
+   "urllib3": [
+    "2.8.0"
+   ]
+  },
+  "java": [],
+  "os_release": {
+   "PRETTY_NAME": "Ubuntu 24.04.5 LTS",
+   "VERSION_ID": "24.04",
+   "ID": "ubuntu"
+  },
+  "private_key_hits": {
+   "node-module": 5,
+   "other": 1,
+   "python-package": 3
+  },
+  "python_ssl_modules": [
+   {
+    "path": "usr/lib/python3.12/lib-dynload/_ssl.cpython-312-x86_64-linux-gnu.so",
+    "needed": [
+     "libssl.so.3",
+     "libcrypto.so.3",
+     "libc.so.6"
+    ],
+    "runpath": []
+   }
+  ],
+  "scanner_version": 4,
+  "layer_file_counts": [
+   2586,
+   5579,
+   4899,
+   1,
+   22,
+   669,
+   2151,
+   5,
+   11,
+   0,
+   2,
+   143,
+   24,
+   22,
+   63,
+   8,
+   4,
+   28,
+   5,
+   3,
+   48,
+   4,
+   11,
+   10,
+   9,
+   17,
+   30,
+   9,
+   2,
+   3,
+   3,
+   1,
+   5,
+   4,
+   9,
+   7,
+   0,
+   1,
+   19,
+   3,
+   8407,
+   20919,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "scan_seconds": 13.8
+}

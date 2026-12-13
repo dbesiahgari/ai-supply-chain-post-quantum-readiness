@@ -1,0 +1,13 @@
+{
+ "sampled": 30,
+ "signature_valid": 30,
+ "signature_invalid": 0,
+ "not_checked": 0,
+ "bundles_with_subjects": 30,
+ "subjects": 139,
+ "subjects_matching_hub": 89,
+ "subjects_without_hub_digest": 30,
+ "subjects_mismatching_hub": 20,
+ "bundles_all_subjects_match": 23,
+ "repos": 24
+}

@@ -1,0 +1,154 @@
+{
+ "repository": "enterpilot/gomodel",
+ "tag": "latest",
+ "scanned_utc": "2026-12-09T11:06:22Z",
+ "index_digest": "sha256:8f7e753d7c53bd5d11a3d76d33bb848643b200a3cb1500a2c31d20b44b670b8c",
+ "ratelimit_remaining_after": "99;w=3600",
+ "attestations": null,
+ "manifest_digest": "sha256:9f62fc21948ac487e8265e806a4fdd95819e1cf0bf8480348879c38cedc3ff25",
+ "config_created": "2026-12-07T18:41:57.750496422Z",
+ "env": [
+  "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+ ],
+ "layers": [
+  {
+   "digest": "sha256:a5789fc40e828c4e7467626e3f69ec5dea8e5da22fe660db8ae6d16f777b0bbf",
+   "size": 83900,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:990a9c434e5e0f11549a8d4a41a1991e621b04e30cd63269adbc97b1dc38fd7e",
+   "size": 12481,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:39dc083afc39bd8dc43d456fe7ff7d39292e593bb2769972c11bb2e5f9119386",
+   "size": 445709,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:bf7a4185f01524837d19abde915ffde84e64368b250f5b5e9f6f75aea62a11d4",
+   "size": 29005,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:2780920e5dbfbe103d03a583ed75345306e572ec5a48cb10361f046767d9f29a",
+   "size": 67,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:7c12895b777bcaa8ccae0605b4de635b68fc32d60fa08f421dc3818bf55ee212",
+   "size": 188,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:3214acf345c0cc6bbdb56b698a41ccdefc624a09d6beb0d38b5de0b2303ecaf4",
+   "size": 123,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:52630fc75a18675c530ed9eba5f55eca09b03e91bd5bc15307918bbc1a7e7296",
+   "size": 162,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:dd64bf2dd177757451a98fcdc999a339c35dee5d9872d8f4dc69c8f3c4dd0112",
+   "size": 80,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:b839dfae01f66e15c6a8b63520557ed315bdfe036342fa7a0c537259f10d7a9a",
+   "size": 351,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:dcaa5a89b0ccda4b283e16d0b4d0891cd93d5fe05c6798f7806781a6a2d84354",
+   "size": 314,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:96ed2737ae312e0bc637b40783f7c2f23416cb72ca957aa01855f1614278e64b",
+   "size": 143347,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:ce7c1aaaf45e6dc3ace86695087ca888983329daf5ab98bd955409fb6b7b55d1",
+   "size": 19938642,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+zstd"
+  },
+  {
+   "digest": "sha256:ad1b515edaf9ce41679c6c242cc9b8028a1da8a25ffcd23908da7eea1e827aff",
+   "size": 21749,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+zstd"
+  },
+  {
+   "digest": "sha256:9660b376e0e6d126dcddae82114057aec75458e13690e1ef59d5ed3d5f42dbac",
+   "size": 141,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+zstd"
+  },
+  {
+   "digest": "sha256:ec81e1099c54a4f5f282d5072594dce063af54974b33ea001978cfbc84b95e2e",
+   "size": 136,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+zstd"
+  },
+  {
+   "digest": "sha256:2c1ce468d9f3d941396801f6e3afc8921466650dd05430fe644cd3537713d27f",
+   "size": 16,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+zstd"
+  }
+ ],
+ "compressed_bytes": 20676411,
+ "cosign_signature_tag_present": false,
+ "inventory": {
+  "library_instances": [
+   {
+    "library": "go-crypto-tls",
+    "version": "go1.27.4",
+    "go_links_crypto_tls": true,
+    "path": "gomodel",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   }
+  ],
+  "pq_marker_files": [],
+  "os_packages": {},
+  "python_packages": {},
+  "java": [],
+  "os_release": {
+   "PRETTY_NAME": "Distroless",
+   "ID": "debian",
+   "VERSION_ID": "12"
+  },
+  "private_key_hits": {},
+  "python_ssl_modules": [],
+  "scanner_version": 4,
+  "layer_file_counts": [
+   36,
+   8,
+   907,
+   6,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   1,
+   4,
+   1,
+   1,
+   1,
+   1,
+   0
+  ]
+ },
+ "scan_seconds": 2.6
+}

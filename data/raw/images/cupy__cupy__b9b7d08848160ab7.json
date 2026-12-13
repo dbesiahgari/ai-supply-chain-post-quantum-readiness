@@ -1,0 +1,193 @@
+{
+ "repository": "cupy/cupy",
+ "tag": "latest",
+ "scanned_utc": "2026-12-09T11:06:24Z",
+ "index_digest": "sha256:b9b7d08848160ab7a467b445885383e83474ba1c0fd6e2a7be9e8da6c0c9e579",
+ "ratelimit_remaining_after": null,
+ "attestations": null,
+ "manifest_digest": "sha256:b9b7d08848160ab7a467b445885383e83474ba1c0fd6e2a7be9e8da6c0c9e579",
+ "config_created": "2026-08-20T06:36:45.450008681Z",
+ "env": [
+  "PATH=/usr/local/nvidia/bin:/usr/local/cuda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+  "CUDA_VERSION=13.0.0"
+ ],
+ "layers": [
+  {
+   "digest": "sha256:32f112e3802cadcab3543160f4d2aa607b3cc1c62140d57b4f5441384f40e927",
+   "size": 29721175,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:9c9b39ad83d512d5af47e9c22f4458cb586f05ea478656a372c5e739cb7280e5",
+   "size": 4547106,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:0acb0bb33f9956b78fbfc026a81d9f3fbcf52f6c3c51ed7ff503b2f5db52d651",
+   "size": 105068401,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:ddc61996788ff6833bbe82138d6fc5000e848953b90df5055cbae21479218914",
+   "size": 186,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:13e8f87efde86df96bfe73da211eb196d0416702b69d92947ec617138e6db64b",
+   "size": 6885,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:1ba07b1309cf3cbf6f4649e357d9a21e94039b6100973ef20599eb4a11a8b338",
+   "size": 1505431138,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:84fef9f1ca4f21e9c7411db3c57fe91a1f401d7051d87a3bfed97ff70a2cf72c",
+   "size": 59610,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:492db7b3e492442f7a1ad30fea534f61ad89da451c675ccab2488e41034d0886",
+   "size": 1684,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:932162d4fcf6e1094ee1544e8fde0ae2a02b2c4e9545f64f373ce3a4479189e6",
+   "size": 1522,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:04c1659590951cf4645f7fc21adeeb72ce204df3349b1b68e615ed5911f543d6",
+   "size": 2306148233,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:5065c92eaa27f9fa100247b99dc946350ed4f7f2b4c5bf56da89df21462b7c4a",
+   "size": 89735,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:6f20c334112f68ff0879f20a76aa2729f921bc844efde62f53839ad03b4ef90a",
+   "size": 30241135,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:da51f0c92e16e196d340587c2a5758d1c479d7d9b67c22672b7b37fbfbf745dc",
+   "size": 150480691,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  }
+ ],
+ "compressed_bytes": 4131797501,
+ "cosign_signature_tag_present": false,
+ "inventory": {
+  "library_instances": [
+   {
+    "library": "openssl",
+    "version": "3.0.16",
+    "path": "opt/nvidia/nsight-compute/2025.3.0/host/linux-desktop-glibc_2_11_3-x64/libcrypto.so.3",
+    "path_class": "other",
+    "implementation_marker": true,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.0.16",
+    "path": "opt/nvidia/nsight-compute/2025.3.0/host/linux-desktop-glibc_2_11_3-x64/libssh.so",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "go-crypto-tls",
+    "version": "go1.23.4",
+    "go_links_crypto_tls": false,
+    "path": "opt/nvidia/nsight-compute/2025.3.0/host/target-linux-x64/plugins/efa_metrics/nic_sampler",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.0.13",
+    "path": "usr/bin/openssl",
+    "path_class": "system-binary",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.0.13",
+    "path": "usr/lib/x86_64-linux-gnu/libcrypto.so.3",
+    "path_class": "system-library",
+    "implementation_marker": true,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "gnutls",
+    "version": "3.8.3",
+    "path": "usr/lib/x86_64-linux-gnu/libgnutls.so.30.37.1",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   }
+  ],
+  "pq_marker_files": [
+   {
+    "path": "opt/nvidia/nsight-compute/2025.3.0/host/linux-desktop-glibc_2_11_3-x64/libQt6WebEngineCore.so.6",
+    "pq_markers": [
+     "Kyber_draft_hybrid"
+    ]
+   }
+  ],
+  "os_packages": {
+   "deb:ca-certificates": "20240203",
+   "deb:libgcrypt20": "1.10.3-2build1",
+   "deb:libgnutls30t64": "3.8.3-1.1ubuntu3.4",
+   "deb:libssl3t64": "3.0.13-0ubuntu3.5",
+   "deb:openssl": "3.0.13-0ubuntu3.5"
+  },
+  "python_packages": {},
+  "java": [],
+  "os_release": {
+   "PRETTY_NAME": "Ubuntu 24.04.2 LTS",
+   "VERSION_ID": "24.04",
+   "ID": "ubuntu"
+  },
+  "private_key_hits": {},
+  "python_ssl_modules": [
+   {
+    "path": "usr/lib/python3.12/lib-dynload/_ssl.cpython-312-x86_64-linux-gnu.so",
+    "needed": [
+     "libssl.so.3",
+     "libcrypto.so.3",
+     "libc.so.6"
+    ],
+    "runpath": []
+   }
+  ],
+  "scanner_version": 4,
+  "layer_file_counts": [
+   2585,
+   363,
+   55,
+   1,
+   1,
+   148,
+   5,
+   7,
+   1,
+   9223,
+   5,
+   3612,
+   8617
+  ]
+ },
+ "scan_seconds": 38.2
+}

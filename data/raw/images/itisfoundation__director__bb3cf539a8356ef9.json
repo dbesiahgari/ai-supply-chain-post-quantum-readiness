@@ -1,0 +1,182 @@
+{
+ "repository": "itisfoundation/director",
+ "tag": "latest",
+ "scanned_utc": "2026-12-09T10:39:26Z",
+ "index_digest": "sha256:bb3cf539a8356ef9a0030ea77eb91617fd8b16d81ec5179b31aa064bd262af07",
+ "ratelimit_remaining_after": "74;w=3600",
+ "attestations": null,
+ "manifest_digest": "sha256:bb3cf539a8356ef9a0030ea77eb91617fd8b16d81ec5179b31aa064bd262af07",
+ "config_created": "2020-08-04T13:55:58.617998058Z",
+ "env": [
+  "PATH=/home/scu/.venv/bin:/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+  "PYTHON_VERSION=3.6.10"
+ ],
+ "layers": [
+  {
+   "digest": "sha256:8559a31e96f442f2c7b6da49d6c84705f98a39d8be10b3f5f14821d0ee8417df",
+   "size": 27098265,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:62e60f3ef11eb77464958fc8fed447414fe652a21fc69aea87038a02e05e6000",
+   "size": 2749893,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:6f66b7415d8a277bde2be68cd948e72f60c3d371d736849e839490922a10958c",
+   "size": 19210233,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:7814b5d1b3cacd6c426794aebdf31bbf99411fa37d81abb8a687edbcca689470",
+   "size": 232,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:0ac0b60bec8923983618857ddeda296e41dcd524b6f9939a4f72c027fb848617",
+   "size": 2219863,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:c47d933e525e5cd559ae3a779727dff7ae933ff69f55355119fc754338da3c9c",
+   "size": 950349,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:b818f1381a91efcae73c0f791582f0634a33d8026ee7cfa20e41776771274328",
+   "size": 6541,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:4a09bbe5aeee12fed8350efc8b642d0e4dba84b347a0b2c7add6de0421321f59",
+   "size": 17234575,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:a5648fb3b26509b0c199990eb2e630f36688af2abd8a7baa3c3e53f1baee4ac1",
+   "size": 2404,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:89665693aacc17c98d5c767c672532878578fd7d77d6a3ed8ee00b96235b37b6",
+   "size": 1861,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  }
+ ],
+ "compressed_bytes": 69474216,
+ "cosign_signature_tag_present": false,
+ "inventory": {
+  "library_instances": [
+   {
+    "library": "openssl",
+    "version": "1.1.1d",
+    "path": "home/scu/.venv/lib/python3.6/site-packages/psycopg2_binary.libs/libcrypto-3b57b235.so.1.1.1d",
+    "path_class": "python-package",
+    "implementation_marker": true,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "1.1.1d",
+    "path": "home/scu/.venv/lib/python3.6/site-packages/psycopg2_binary.libs/libssl-8b4167bf.so.1.1.1d",
+    "path_class": "python-package",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "1.1.1d",
+    "path": "usr/bin/openssl",
+    "path_class": "system-binary",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "1.1.1d",
+    "path": "usr/lib/x86_64-linux-gnu/libcrypto.so.1.1",
+    "path_class": "system-library",
+    "implementation_marker": true,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "gnutls",
+    "version": "3.6.7",
+    "path": "usr/lib/x86_64-linux-gnu/libgnutls.so.30.23.2",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "1.1.1d",
+    "path": "usr/lib/x86_64-linux-gnu/libssl.so.1.1",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   }
+  ],
+  "pq_marker_files": [],
+  "os_packages": {
+   "deb:ca-certificates": "20200601~deb10u1",
+   "deb:libgcrypt20": "1.8.4-5",
+   "deb:libgnutls30": "3.6.7-4+deb10u4",
+   "deb:libssl1.1": "1.1.1d-0+deb10u3",
+   "deb:openssl": "1.1.1d-0+deb10u3"
+  },
+  "python_packages": {
+   "aiohttp": [
+    "3.3.2"
+   ],
+   "certifi": [
+    "2019.3.9"
+   ],
+   "requests": [
+    "2.22.0"
+   ],
+   "urllib3": [
+    "1.25.8"
+   ]
+  },
+  "java": [],
+  "os_release": {
+   "PRETTY_NAME": "Debian GNU/Linux 10 (buster)",
+   "VERSION_ID": "10",
+   "ID": "debian"
+  },
+  "private_key_hits": {},
+  "python_ssl_modules": [
+   {
+    "path": "usr/local/lib/python3.6/lib-dynload/_ssl.cpython-36m-x86_64-linux-gnu.so",
+    "needed": [
+     "libssl.so.1.1",
+     "libcrypto.so.1.1",
+     "libpython3.6m.so.1.0",
+     "libpthread.so.0",
+     "libc.so.6"
+    ],
+    "runpath": []
+   }
+  ],
+  "scanner_version": 4,
+  "layer_file_counts": [
+   3025,
+   193,
+   995,
+   0,
+   528,
+   18,
+   18,
+   3016,
+   3,
+   2
+  ]
+ },
+ "scan_seconds": 3.1
+}

@@ -1,0 +1,54 @@
+{
+ "repository": "bluenviron/mediamtx",
+ "tag": "latest",
+ "scanned_utc": "2026-12-09T10:42:43Z",
+ "index_digest": "sha256:6f34ff2cb70de9822abf090b51e9a99cebf90f763b764e2364931df9cc27219a",
+ "ratelimit_remaining_after": "85;w=3600",
+ "attestations": null,
+ "manifest_digest": "sha256:4fcf0f6f8f0dc65133c7b2751259024952a8bde27a20cf864b6c2457cae4e4fa",
+ "config_created": "2026-12-03T08:25:41.469921524Z",
+ "env": [
+  "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+ ],
+ "layers": [
+  {
+   "digest": "sha256:6b4e3f2e1f138c0d5d8854c647d8c5e7868d4aedfd078b51f723b5adb10c9831",
+   "size": 29119557,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  }
+ ],
+ "compressed_bytes": 29119557,
+ "cosign_signature_tag_present": false,
+ "inventory": {
+  "library_instances": [
+   {
+    "library": "go-crypto-tls",
+    "version": "go1.27.4",
+    "go_links_crypto_tls": true,
+    "path": "mediamtx",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   }
+  ],
+  "pq_marker_files": [],
+  "os_packages": {},
+  "python_packages": {},
+  "java": [],
+  "os_release": null,
+  "private_key_hits": {},
+  "python_ssl_modules": [],
+  "scanner_version": 4,
+  "layer_file_counts": [
+   3
+  ]
+ },
+ "scan_seconds": 2.6
+}

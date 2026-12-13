@@ -1,0 +1,414 @@
+{
+ "repository": "cbioportal/cbioportal",
+ "tag": "latest",
+ "scanned_utc": "2026-12-09T10:48:08Z",
+ "index_digest": "sha256:3f52a6429cbc3d818fefe5752be188a11abde321e55c6d0d28c3f48e44071da2",
+ "ratelimit_remaining_after": null,
+ "attestations": null,
+ "manifest_digest": "sha256:c0edc0cf3837897af4372c276c84962609f5000b080089a2a593273a5b491cc3",
+ "config_created": "2026-11-26T01:07:07.489782562Z",
+ "env": [
+  "PATH=/core/scripts:/core/scripts/importer:/core/scripts/clickhouse_import_support:/opt/java/openjdk/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+  "JAVA_VERSION=jdk-21.0.13.1+2"
+ ],
+ "layers": [
+  {
+   "digest": "sha256:8e8df94085bf9af8de500d2042195f1819a4c381b7f3be2a6b920cab65039050",
+   "size": 29793297,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:89675edcaa0889dfc9d8239869c09a66340de320d68d936bc057d6cb006da821",
+   "size": 23065212,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:1a11eb9ce87c9a6cb3a929d24890ada8871d83a7a235fb6d55ee3b4b3a64f49d",
+   "size": 53227148,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:c7ddf6f6a7b643b8b0ece5a29be0620d008d519aa0dd4012517451686ed44a13",
+   "size": 158,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:a781fb066747512286cfbcad8a3f78beaffffec46b0bc3c8900cc0435bd218d3",
+   "size": 2463,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:a09b7c5c2f0707b6ea5b0fd8883523dcc10dfba3b3a3301966f55d98b680ae7c",
+   "size": 29529201,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:f67302e2033f28a2c40b239475793af467e05b02a4d30aaace22d04883e16943",
+   "size": 191391656,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:aad7a45b633d68b39d2c9f4e4019ad1f34fe82dd002c6d21ddf8d6c85f7cc9a4",
+   "size": 128648,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:279ddefb01bd7c4e7e4b21262cf814876aedf58a09ff74f70b1742f75e8a99f8",
+   "size": 24012234,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:dec154996c5577c56a7361a004b594c0388ded40fba099cdb797946b0212c9ca",
+   "size": 128633,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:87590554cc968153dbd72cabaa484b3b70a73439e01ead14dabdd1e554cd871a",
+   "size": 211,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:f5d08a630068b717136cd3cbe9dab363ee5b22ff2bb1c76238485310a66e262a",
+   "size": 2591921,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:5dde0a9aee52a05b5b9f1e28627584673a322501d111070980367a69df90a0cf",
+   "size": 107,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:b836c88af0fd6e47891376562b108d14183f15e8e2283f438f8bed0c187c1175",
+   "size": 94697481,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:74779ca6f3c56f2c84776095f95a6d190cff63bdc2c29b1f84a4bc4691c557a7",
+   "size": 9276,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:f3e9de4624a5274f48dd5ceb08dc6dce7b757470634c9a0f68c6c9d52235122f",
+   "size": 26640117,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:9b2bb4c703f6544f396039017621ad5946c9b13c11245fb756a127e561860daf",
+   "size": 104754,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:83a5c7d00016c203ec0b8732fcba6257c73dee5e251bafb82d751aef7baf9a07",
+   "size": 16764593,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  }
+ ],
+ "compressed_bytes": 492087110,
+ "cosign_signature_tag_present": false,
+ "inventory": {
+  "library_instances": [
+   {
+    "library": "openssl",
+    "version": "3.5.6",
+    "path": "usr/bin/clickhouse",
+    "path_class": "system-binary",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "ring": [
+      "0.17.14"
+     ],
+     "rustls": [
+      "0.22.4",
+      "0.23.31"
+     ],
+     "openssl": [
+      "0.10.73"
+     ],
+     "openssl-sys": [
+      "0.9.109"
+     ],
+     "tokio-rustls": [
+      "0.25.0",
+      "0.26.2"
+     ],
+     "native-tls": [
+      "0.2.14"
+     ],
+     "hyper-rustls": [
+      "0.27.7"
+     ]
+    }
+   },
+   {
+    "library": "rust-rustls",
+    "version": "0.22.4",
+    "path": "usr/bin/clickhouse",
+    "path_class": "system-binary",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "ring": [
+      "0.17.14"
+     ],
+     "rustls": [
+      "0.22.4",
+      "0.23.31"
+     ],
+     "openssl": [
+      "0.10.73"
+     ],
+     "openssl-sys": [
+      "0.9.109"
+     ],
+     "tokio-rustls": [
+      "0.25.0",
+      "0.26.2"
+     ],
+     "native-tls": [
+      "0.2.14"
+     ],
+     "hyper-rustls": [
+      "0.27.7"
+     ]
+    }
+   },
+   {
+    "library": "rust-rustls",
+    "version": "0.23.31",
+    "path": "usr/bin/clickhouse",
+    "path_class": "system-binary",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "ring": [
+      "0.17.14"
+     ],
+     "rustls": [
+      "0.22.4",
+      "0.23.31"
+     ],
+     "openssl": [
+      "0.10.73"
+     ],
+     "openssl-sys": [
+      "0.9.109"
+     ],
+     "tokio-rustls": [
+      "0.25.0",
+      "0.26.2"
+     ],
+     "native-tls": [
+      "0.2.14"
+     ],
+     "hyper-rustls": [
+      "0.27.7"
+     ]
+    }
+   },
+   {
+    "library": "rust-ring",
+    "version": "0.17.14",
+    "path": "usr/bin/clickhouse",
+    "path_class": "system-binary",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "ring": [
+      "0.17.14"
+     ],
+     "rustls": [
+      "0.22.4",
+      "0.23.31"
+     ],
+     "openssl": [
+      "0.10.73"
+     ],
+     "openssl-sys": [
+      "0.9.109"
+     ],
+     "tokio-rustls": [
+      "0.25.0",
+      "0.26.2"
+     ],
+     "native-tls": [
+      "0.2.14"
+     ],
+     "hyper-rustls": [
+      "0.27.7"
+     ]
+    }
+   },
+   {
+    "library": "rust-openssl",
+    "version": "0.10.73",
+    "path": "usr/bin/clickhouse",
+    "path_class": "system-binary",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "ring": [
+      "0.17.14"
+     ],
+     "rustls": [
+      "0.22.4",
+      "0.23.31"
+     ],
+     "openssl": [
+      "0.10.73"
+     ],
+     "openssl-sys": [
+      "0.9.109"
+     ],
+     "tokio-rustls": [
+      "0.25.0",
+      "0.26.2"
+     ],
+     "native-tls": [
+      "0.2.14"
+     ],
+     "hyper-rustls": [
+      "0.27.7"
+     ]
+    }
+   },
+   {
+    "library": "openssl",
+    "version": "3.0.13",
+    "path": "usr/bin/openssl",
+    "path_class": "system-binary",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.0.13",
+    "path": "usr/lib/x86_64-linux-gnu/libcrypto.so.3",
+    "path_class": "system-library",
+    "implementation_marker": true,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "gnutls",
+    "version": "3.8.3",
+    "path": "usr/lib/x86_64-linux-gnu/libgnutls.so.30.37.1",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.0.13",
+    "path": "usr/lib/x86_64-linux-gnu/libssh.so.4.9.6",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   }
+  ],
+  "pq_marker_files": [],
+  "os_packages": {
+   "deb:ca-certificates": "20260816ubuntu0.24.04.2",
+   "deb:libgcrypt20": "1.10.3-2ubuntu0.2",
+   "deb:libgnutls30t64": "3.8.3-1.1ubuntu3.6",
+   "deb:libssl3t64": "3.0.13-0ubuntu3.16",
+   "deb:openssl": "3.0.13-0ubuntu3.16"
+  },
+  "python_packages": {
+   "certifi": [
+    "2026.11.20"
+   ],
+   "requests": [
+    "2.32.3"
+   ],
+   "urllib3": [
+    "2.8.0"
+   ]
+  },
+  "java": [
+   {
+    "version": "21.0.13.1",
+    "path": "opt/java/openjdk/release"
+   }
+  ],
+  "os_release": {
+   "PRETTY_NAME": "Ubuntu 24.04.5 LTS",
+   "VERSION_ID": "24.04",
+   "ID": "ubuntu"
+  },
+  "private_key_hits": {
+   "other": 1
+  },
+  "python_ssl_modules": [
+   {
+    "path": "usr/lib/python3.12/lib-dynload/_ssl.cpython-312-x86_64-linux-gnu.so",
+    "needed": [
+     "libssl.so.3",
+     "libcrypto.so.3",
+     "libc.so.6"
+    ],
+    "runpath": []
+   }
+  ],
+  "scanner_version": 4,
+  "layer_file_counts": [
+   2586,
+   2008,
+   117,
+   0,
+   1,
+   4488,
+   1,
+   50,
+   1,
+   50,
+   1,
+   352,
+   0,
+   221,
+   7,
+   17,
+   56,
+   1788
+  ]
+ },
+ "scan_seconds": 13.0
+}

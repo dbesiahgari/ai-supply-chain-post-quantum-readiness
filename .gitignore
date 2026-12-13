@@ -1,0 +1,10 @@
+private/
+.venv/
+logs/
+__pycache__/
+*.pyc
+data/raw/hf_census/page_*.json.gz
+data/planted_sources/
+data/derived/hf_census_features.csv.gz
+release/
+tls_lab/pq-tls-lab-ai-supply-chain-post-quantum-readiness.tar.gz

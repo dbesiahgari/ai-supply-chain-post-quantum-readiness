@@ -1,0 +1,224 @@
+{
+ "repository": "localai/localai",
+ "tag": "latest",
+ "scanned_utc": "2026-12-09T10:41:07Z",
+ "index_digest": "sha256:a1d7e168f81f4da1ebaf065933c862b0a4377a16cfa5c3e8642c46cafea28a2c",
+ "ratelimit_remaining_after": null,
+ "attestations": null,
+ "manifest_digest": "sha256:5121d066508ffe38db341fc4cb1dfdcc4532264afbe3f8ead58b12087467c34c",
+ "config_created": "2026-12-05T09:43:10.183978034Z",
+ "env": [
+  "PATH=/opt/rocm/bin:/usr/local/cuda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+ ],
+ "layers": [
+  {
+   "digest": "sha256:245c91b0e5fdf53496508e0512203aedfb2d8e88a84e17c78745832cfec9fa71",
+   "size": 29793821,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:1601d06e1270c99c5d0a201f23626aa5dbb8a82be7b70a94ce6c8d6ddfe455d7",
+   "size": 208251061,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:31ae15285198ce0749e040ad33f1f20b2e04b9df654f23de40a7121d719c9692",
+   "size": 116,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:860a9360828f9afbf79ad1a19f6805ab2311e24a9330c1abb6d1eb27db82fba2",
+   "size": 163,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+   "size": 32,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+   "size": 32,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+   "size": 32,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+   "size": 32,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+   "size": 32,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+   "size": 32,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+   "size": 32,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+   "size": 32,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+   "size": 32,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:e5fc236287b592ebb4c37f01d6e7b5d9985da8f930d2a35e920ef4ed047770ec",
+   "size": 359,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:c9ee9a7b72c19a3bfdaec2ddb71d26a5f276eecf4a80b7a6448739c8ed0c5cf7",
+   "size": 2312,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:e00beb0c4a758b760918cffcc3ccafe97dc854de8203caba6d56da39b8d81f8f",
+   "size": 3156,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:1d7aa01144d915994931da559dc002925de273abf1a7ebc8ca99c981ad5d611c",
+   "size": 73036848,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+   "size": 32,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:d7ca7d4fee314b736a3b64bc57e679baf20bda41fc4fb56d2ace04c581e6b18b",
+   "size": 131,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:bf75abbd30bde42b81b0b85a8b2843537aad083255f61633a00ac7fa33dbf844",
+   "size": 1322,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  }
+ ],
+ "compressed_bytes": 311089609,
+ "cosign_signature_tag_present": false,
+ "inventory": {
+  "library_instances": [
+   {
+    "library": "go-crypto-tls",
+    "version": "go1.26.0",
+    "go_links_crypto_tls": true,
+    "path": "local-ai",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.0.13",
+    "path": "usr/bin/openssl",
+    "path_class": "system-binary",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.0.13",
+    "path": "usr/lib/x86_64-linux-gnu/libcrypto.so.3",
+    "path_class": "system-library",
+    "implementation_marker": true,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "gnutls",
+    "version": "3.8.3",
+    "path": "usr/lib/x86_64-linux-gnu/libgnutls.so.30.37.1",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "mbedtls",
+    "version": "2.28.8",
+    "path": "usr/lib/x86_64-linux-gnu/libmbedcrypto.so.2.28.8",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.0.13",
+    "path": "usr/lib/x86_64-linux-gnu/libssh.so.4.9.6",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   }
+  ],
+  "pq_marker_files": [],
+  "os_packages": {
+   "deb:ca-certificates": "20261130ubuntu0.24.04.1",
+   "deb:libgcrypt20": "1.10.3-2ubuntu0.2",
+   "deb:libgnutls30t64": "3.8.3-1.1ubuntu3.6",
+   "deb:libssl3t64": "3.0.13-0ubuntu3.17",
+   "deb:openssl": "3.0.13-0ubuntu3.17"
+  },
+  "python_packages": {},
+  "java": [],
+  "os_release": {
+   "PRETTY_NAME": "Ubuntu 24.04.5 LTS",
+   "VERSION_ID": "24.04",
+   "ID": "ubuntu"
+  },
+  "private_key_hits": {
+   "system-library": 3
+  },
+  "python_ssl_modules": [],
+  "scanner_version": 4,
+  "layer_file_counts": [
+   2586,
+   4136,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   1,
+   1,
+   1,
+   0,
+   0,
+   12
+  ]
+ },
+ "scan_seconds": 7.5
+}

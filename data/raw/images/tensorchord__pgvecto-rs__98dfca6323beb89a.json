@@ -1,0 +1,220 @@
+{
+ "repository": "tensorchord/pgvecto-rs",
+ "tag": "pg17-v0.0.0-nightly.20250227-rootless",
+ "scanned_utc": "2026-12-09T10:38:14Z",
+ "index_digest": "sha256:fe86e62e5a8d85ef58c7b5d1d296a29fdcafff74e62ad78c42e13aeb59b3f426",
+ "ratelimit_remaining_after": "90;w=3600",
+ "attestations": null,
+ "manifest_digest": "sha256:98dfca6323beb89a256df3eb6ec8e130775a86a19194949e1b05263a6405ac89",
+ "config_created": "2025-02-26T16:19:12.945543205Z",
+ "env": [
+  "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/lib/postgresql/17/bin"
+ ],
+ "layers": [
+  {
+   "digest": "sha256:7cf63256a31a4cc44f6defe8e1af95363aee5fa75f30a248d95cae684f87c53c",
+   "size": 28219301,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:b55ba9745e010a5a2d9f480bddd3bac4b518a6930472632cd3dadeafe712cf21",
+   "size": 1168,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:11372330074bbd9ab5c293e4044957ec86a169c539114ee7d9d6a1035ec97610",
+   "size": 4533716,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:919676db205d5decf8be1dcad5eaefc80da6e7e84d931328a992d8d3b9fb1701",
+   "size": 1446661,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:60f818b87cd6476993932e20cd2cf05911bf9d5cab6e10ce25a34a7c15e40ff6",
+   "size": 8066287,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:1ec1fbb77f7fdd6e220c8987ec5e359911b65eb1c814b201f00fc0b906f924bb",
+   "size": 1196079,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:8079f7495e52e0765d2ffca20d66a88ff47fc7927253f1d294a3342df2518742",
+   "size": 116,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:a86ce62f613d6341c0e81ac7635978c756fc0a75899e80cb3eb7cbb97b25fe79",
+   "size": 3144,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:0c0913c89d513f9df37c3322361b4656cf9c90bc123767134f1c0fa271bace56",
+   "size": 112796750,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:319ff97e19ea8e16adfe318d9bcde171f4461fa837d95d466e148ebaa2194080",
+   "size": 10240,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:b5fa5f106da6384e04766106dafbcbd4dab273c17b1a36ccb9801de256e1e236",
+   "size": 128,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:206b5b9972190c06642b7dfec546f98c9bf45a39816d2e0030b2be43238dec73",
+   "size": 169,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:832c745af0c4834b95ff2901c398b4ad7173b7dfd7816ac4dfcccc86fd004335",
+   "size": 5416,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:1689a55138b232ff9b374fc5ec73afedbe41e2baa2fd42b7810877e9c037c4df",
+   "size": 184,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:008a2d652f6758f401a7ea5b58e2dbdd325c8f03215f79baf4903b13ed7eeca0",
+   "size": 35150750,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:50f2258500992ec9ae7542a0d30213ff4be49ff69a71bfe0de523f30a141a6dc",
+   "size": 55738850,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  }
+ ],
+ "compressed_bytes": 247168959,
+ "cosign_signature_tag_present": false,
+ "inventory": {
+  "library_instances": [
+   {
+    "library": "openssl",
+    "version": "3.0.15",
+    "path": "usr/bin/openssl",
+    "path_class": "system-binary",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "rust-rustls",
+    "version": "0.23.12",
+    "path": "usr/lib/postgresql/17/lib/vectors.so",
+    "path_class": "system-library",
+    "implementation_marker": true,
+    "pq_markers": [],
+    "rust_crates": {
+     "tokio-rustls": [
+      "0.26.0"
+     ],
+     "hyper-rustls": [
+      "0.27.2"
+     ],
+     "ring": [
+      "0.17.8"
+     ],
+     "rustls": [
+      "0.23.12"
+     ]
+    }
+   },
+   {
+    "library": "rust-ring",
+    "version": "0.17.8",
+    "path": "usr/lib/postgresql/17/lib/vectors.so",
+    "path_class": "system-library",
+    "implementation_marker": true,
+    "pq_markers": [],
+    "rust_crates": {
+     "tokio-rustls": [
+      "0.26.0"
+     ],
+     "hyper-rustls": [
+      "0.27.2"
+     ],
+     "ring": [
+      "0.17.8"
+     ],
+     "rustls": [
+      "0.23.12"
+     ]
+    }
+   },
+   {
+    "library": "openssl",
+    "version": "3.0.15",
+    "path": "usr/lib/x86_64-linux-gnu/libcrypto.so.3",
+    "path_class": "system-library",
+    "implementation_marker": true,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "gnutls",
+    "version": "3.7.9",
+    "path": "usr/lib/x86_64-linux-gnu/libgnutls.so.30.34.3",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "go-crypto-tls",
+    "version": "go1.18.2",
+    "go_links_crypto_tls": false,
+    "path": "usr/local/bin/gosu",
+    "path_class": "system-binary",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   }
+  ],
+  "pq_marker_files": [],
+  "os_packages": {
+   "deb:libgcrypt20": "1.10.1-3",
+   "deb:libgnutls30": "3.7.9-2+deb12u4",
+   "deb:libssl3": "3.0.15-1~deb12u1",
+   "deb:openssl": "3.0.15-1~deb12u1"
+  },
+  "python_packages": {},
+  "java": [],
+  "os_release": {
+   "PRETTY_NAME": "Debian GNU/Linux 12 (bookworm)",
+   "VERSION_ID": "12",
+   "ID": "debian"
+  },
+  "private_key_hits": {
+   "etc": 1
+  },
+  "python_ssl_modules": [],
+  "scanner_version": 4,
+  "layer_file_counts": [
+   3260,
+   8,
+   213,
+   18,
+   681,
+   74,
+   0,
+   1,
+   3971,
+   4,
+   0,
+   0,
+   2,
+   0,
+   1,
+   34
+  ]
+ },
+ "scan_seconds": 12.4
+}

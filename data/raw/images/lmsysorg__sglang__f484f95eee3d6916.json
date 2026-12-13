@@ -1,0 +1,1474 @@
+{
+ "repository": "lmsysorg/sglang",
+ "tag": "v0.5.6.post2-cu130-runtime",
+ "scanned_utc": "2026-12-09T11:55:19Z",
+ "index_digest": "sha256:e0a8908aca44883dd6638520a637486332ff15d55050ff535f74db9f03d01b61",
+ "ratelimit_remaining_after": null,
+ "attestations": null,
+ "manifest_digest": "sha256:f484f95eee3d691662e16a67d0313b9d59b9653ae1cd209964f7b33d0eb26cf1",
+ "config_created": "2025-12-11T21:40:32.785526557Z",
+ "env": [
+  "PATH=/usr/local/nvidia/bin:/usr/local/cuda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/local/nvidia/bin:/usr/local/cuda/bin:/usr/local/cuda/nvvm/bin",
+  "CUDA_VERSION=13.0.1"
+ ],
+ "layers": [
+  {
+   "digest": "sha256:76249c7cd50397d2e8c06a75106723d057deaba0ffbc7f4af1bb02bcf71d81cf",
+   "size": 29723064,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:401d11fb2a0945d50e4cbfd2cca983a3686804bd0f2f6ea8c088452bf7f203f9",
+   "size": 4547100,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:ab7341a40ee7a7ada312ea6e9ee4a4841239b34a65c90bcbd75e7913dc9b73bf",
+   "size": 105155374,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:d7913b78456aa0d9d7509d36fedb86528095b092d7e2a855b6fd6ac598459e84",
+   "size": 184,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:c03b8ec8dd332435fbc4c1fe6eeb6f0e8e8da2dd9d5ddcb50ad14c4a7ebf8939",
+   "size": 6886,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:eea924c2c8fbc6f38044ddef8d512ccd3a113c4dd80a7a6cef0a4887f7dc2f87",
+   "size": 1506108883,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:c20926c422315586ddd491e0f4a91bb3f78437f3bb1601a49915bcff61a11672",
+   "size": 59622,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:afcf80b4241685162d50efe2917dfda2363bd5ac1a9400e9def97a9dabda381c",
+   "size": 1684,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:8fb7ecb711efd95b7c0da7bf3137414c2eb88d79f75484ba06de0f15d956dc49",
+   "size": 1523,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:e93dd1223ff59c957b24d97a80c1a65fe3f3111f5001123967591bcfc1c0a979",
+   "size": 2303252122,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:1cd98a0b91328cda36f4f6badc9555c614d573957281fa271d4f77d3627c39f7",
+   "size": 89737,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:14d61ed8647292adeb82963c89c5f4200803717632b80d9023c306fa4e2fa2bb",
+   "size": 349387052,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:edc18934717a8150f462b64cf434e381399a7bd6f8d915813e9f3b6f4c73529b",
+   "size": 590595338,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:8cb4c86b8d7eaa63c52b3973b65a4480d23cafc6d0b789f2cfa7866c6e6ecf90",
+   "size": 16153655,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:e07cabcc5d56e1a2e815e79d8802a5dec1c8643eee213a2d374025c50f0246dc",
+   "size": 3922567419,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:dcb4ecfa8b3a5d7f172e0c2a892a22e6673d7c326729cba9b8dec3bdcf8af308",
+   "size": 1191101555,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:1b70654168c39a08e1a8ef9b2933e6b3de6ff64b8356dab7cc1688f20f4ad7a9",
+   "size": 307,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+   "size": 32,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:4cbc7a0385d2b28c7efbb5ced76bc3cee593704f27838f296df2f03c80f51896",
+   "size": 313951,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:d21a5278eee3cc5cf8e95e49b0ec5b5b67bc802539c03a05b683199d87f52e80",
+   "size": 19534,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:c0b84bc1960ea62aaaad78d614ad590fea1bc8058424ca6ae50edfe983560b54",
+   "size": 188,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+   "size": 32,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  }
+ ],
+ "compressed_bytes": 10019085242,
+ "cosign_signature_tag_present": false,
+ "inventory": {
+  "library_instances": [
+   {
+    "library": "openssl",
+    "version": "3.0.16",
+    "path": "opt/nvidia/nsight-compute/2025.3.1/host/linux-desktop-glibc_2_11_3-x64/libcrypto.so.3",
+    "path_class": "other",
+    "implementation_marker": true,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.0.16",
+    "path": "opt/nvidia/nsight-compute/2025.3.1/host/linux-desktop-glibc_2_11_3-x64/libssh.so",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "go-crypto-tls",
+    "version": "go1.23.4",
+    "go_links_crypto_tls": false,
+    "path": "opt/nvidia/nsight-compute/2025.3.1/host/target-linux-x64/plugins/efa_metrics/nic_sampler",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.4",
+    "path": "sgl-workspace/sglang/sgl-model-gateway/bindings/python/target/maturin/libsglang_router_rs.so",
+    "path_class": "other",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "ring": [
+      "0.17.14"
+     ],
+     "rustls": [
+      "0.23.35"
+     ],
+     "openssl": [
+      "0.10.75"
+     ],
+     "tokio-rustls": [
+      "0.26.4"
+     ],
+     "openssl-sys": [
+      "0.9.111"
+     ],
+     "hyper-rustls": [
+      "0.27.7"
+     ],
+     "native-tls": [
+      "0.2.14"
+     ]
+    }
+   },
+   {
+    "library": "rust-rustls",
+    "version": "0.23.35",
+    "path": "sgl-workspace/sglang/sgl-model-gateway/bindings/python/target/maturin/libsglang_router_rs.so",
+    "path_class": "other",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "ring": [
+      "0.17.14"
+     ],
+     "rustls": [
+      "0.23.35"
+     ],
+     "openssl": [
+      "0.10.75"
+     ],
+     "tokio-rustls": [
+      "0.26.4"
+     ],
+     "openssl-sys": [
+      "0.9.111"
+     ],
+     "hyper-rustls": [
+      "0.27.7"
+     ],
+     "native-tls": [
+      "0.2.14"
+     ]
+    }
+   },
+   {
+    "library": "rust-ring",
+    "version": "0.17.14",
+    "path": "sgl-workspace/sglang/sgl-model-gateway/bindings/python/target/maturin/libsglang_router_rs.so",
+    "path_class": "other",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "ring": [
+      "0.17.14"
+     ],
+     "rustls": [
+      "0.23.35"
+     ],
+     "openssl": [
+      "0.10.75"
+     ],
+     "tokio-rustls": [
+      "0.26.4"
+     ],
+     "openssl-sys": [
+      "0.9.111"
+     ],
+     "hyper-rustls": [
+      "0.27.7"
+     ],
+     "native-tls": [
+      "0.2.14"
+     ]
+    }
+   },
+   {
+    "library": "rust-openssl",
+    "version": "0.10.75",
+    "path": "sgl-workspace/sglang/sgl-model-gateway/bindings/python/target/maturin/libsglang_router_rs.so",
+    "path_class": "other",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "ring": [
+      "0.17.14"
+     ],
+     "rustls": [
+      "0.23.35"
+     ],
+     "openssl": [
+      "0.10.75"
+     ],
+     "tokio-rustls": [
+      "0.26.4"
+     ],
+     "openssl-sys": [
+      "0.9.111"
+     ],
+     "hyper-rustls": [
+      "0.27.7"
+     ],
+     "native-tls": [
+      "0.2.14"
+     ]
+    }
+   },
+   {
+    "library": "rust-aws-lc-rs",
+    "version": "1.15.1",
+    "path": "sgl-workspace/sglang/sgl-model-gateway/bindings/python/target/release/build/aws-lc-rs-c1cbb6f167baded2/build-script-build",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {
+     "aws-lc-rs": [
+      "1.15.1"
+     ]
+    }
+   },
+   {
+    "library": "aws-lc",
+    "version": "1.65.0",
+    "path": "sgl-workspace/sglang/sgl-model-gateway/bindings/python/target/release/build/aws-lc-sys-fafa77fd9636f194/out/30a9a10d3f98970e-crypto.o",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "aws-lc",
+    "version": "1.65.0",
+    "path": "sgl-workspace/sglang/sgl-model-gateway/bindings/python/target/release/build/aws-lc-sys-fafa77fd9636f194/out/f8e4fd781484bd36-bcm.o",
+    "path_class": "other",
+    "implementation_marker": true,
+    "pq_markers": [
+     "MLKEM_standalone_group"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "rust-openssl",
+    "version": "0.10.75",
+    "path": "sgl-workspace/sglang/sgl-model-gateway/bindings/python/target/release/build/openssl-70be056a3604684d/build-script-build",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {
+     "openssl": [
+      "0.10.75"
+     ]
+    }
+   },
+   {
+    "library": "rust-ring",
+    "version": "0.17.14",
+    "path": "sgl-workspace/sglang/sgl-model-gateway/bindings/python/target/release/build/ring-85cf8d57b86064e2/build-script-build",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {
+     "ring": [
+      "0.17.14"
+     ]
+    }
+   },
+   {
+    "library": "rust-ring",
+    "version": "0.17.14",
+    "path": "sgl-workspace/sglang/sgl-model-gateway/bindings/python/target/release/build/ring-e7f88aa1fb4f9250/out/00c879ee3285a50d-montgomery.o",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {
+     "ring": [
+      "0.17.14"
+     ]
+    }
+   },
+   {
+    "library": "rust-ring",
+    "version": "0.17.14",
+    "path": "sgl-workspace/sglang/sgl-model-gateway/bindings/python/target/release/build/ring-e7f88aa1fb4f9250/out/00c879ee3285a50d-montgomery_inv.o",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {
+     "ring": [
+      "0.17.14"
+     ]
+    }
+   },
+   {
+    "library": "rust-ring",
+    "version": "0.17.14",
+    "path": "sgl-workspace/sglang/sgl-model-gateway/bindings/python/target/release/build/ring-e7f88aa1fb4f9250/out/0bbbd18bda93c05b-aes_nohw.o",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {
+     "ring": [
+      "0.17.14"
+     ]
+    }
+   },
+   {
+    "library": "rust-ring",
+    "version": "0.17.14",
+    "path": "sgl-workspace/sglang/sgl-model-gateway/bindings/python/target/release/build/ring-e7f88aa1fb4f9250/out/25ac62e5b3c53843-curve25519.o",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {
+     "ring": [
+      "0.17.14"
+     ]
+    }
+   },
+   {
+    "library": "rust-ring",
+    "version": "0.17.14",
+    "path": "sgl-workspace/sglang/sgl-model-gateway/bindings/python/target/release/build/ring-e7f88aa1fb4f9250/out/25ac62e5b3c53843-curve25519_64_adx.o",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {
+     "ring": [
+      "0.17.14"
+     ]
+    }
+   },
+   {
+    "library": "rust-ring",
+    "version": "0.17.14",
+    "path": "sgl-workspace/sglang/sgl-model-gateway/bindings/python/target/release/build/ring-e7f88aa1fb4f9250/out/a0330e891e733f4e-ecp_nistz.o",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {
+     "ring": [
+      "0.17.14"
+     ]
+    }
+   },
+   {
+    "library": "rust-ring",
+    "version": "0.17.14",
+    "path": "sgl-workspace/sglang/sgl-model-gateway/bindings/python/target/release/build/ring-e7f88aa1fb4f9250/out/a0330e891e733f4e-gfp_p256.o",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {
+     "ring": [
+      "0.17.14"
+     ]
+    }
+   },
+   {
+    "library": "rust-ring",
+    "version": "0.17.14",
+    "path": "sgl-workspace/sglang/sgl-model-gateway/bindings/python/target/release/build/ring-e7f88aa1fb4f9250/out/a0330e891e733f4e-gfp_p384.o",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {
+     "ring": [
+      "0.17.14"
+     ]
+    }
+   },
+   {
+    "library": "rust-ring",
+    "version": "0.17.14",
+    "path": "sgl-workspace/sglang/sgl-model-gateway/bindings/python/target/release/build/ring-e7f88aa1fb4f9250/out/a0330e891e733f4e-p256-nistz.o",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {
+     "ring": [
+      "0.17.14"
+     ]
+    }
+   },
+   {
+    "library": "rust-ring",
+    "version": "0.17.14",
+    "path": "sgl-workspace/sglang/sgl-model-gateway/bindings/python/target/release/build/ring-e7f88aa1fb4f9250/out/a0330e891e733f4e-p256.o",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {
+     "ring": [
+      "0.17.14"
+     ]
+    }
+   },
+   {
+    "library": "rust-ring",
+    "version": "0.17.14",
+    "path": "sgl-workspace/sglang/sgl-model-gateway/bindings/python/target/release/build/ring-e7f88aa1fb4f9250/out/a4019cc0736b0423-constant_time_test.o",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {
+     "ring": [
+      "0.17.14"
+     ]
+    }
+   },
+   {
+    "library": "rust-ring",
+    "version": "0.17.14",
+    "path": "sgl-workspace/sglang/sgl-model-gateway/bindings/python/target/release/build/ring-e7f88aa1fb4f9250/out/a4019cc0736b0423-cpu_intel.o",
+    "path_class": "other",
+    "implementation_marker": true,
+    "pq_markers": [],
+    "rust_crates": {
+     "ring": [
+      "0.17.14"
+     ]
+    }
+   },
+   {
+    "library": "rust-ring",
+    "version": "0.17.14",
+    "path": "sgl-workspace/sglang/sgl-model-gateway/bindings/python/target/release/build/ring-e7f88aa1fb4f9250/out/a4019cc0736b0423-crypto.o",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {
+     "ring": [
+      "0.17.14"
+     ]
+    }
+   },
+   {
+    "library": "rust-ring",
+    "version": "0.17.14",
+    "path": "sgl-workspace/sglang/sgl-model-gateway/bindings/python/target/release/build/ring-e7f88aa1fb4f9250/out/a4019cc0736b0423-mem.o",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {
+     "ring": [
+      "0.17.14"
+     ]
+    }
+   },
+   {
+    "library": "rust-ring",
+    "version": "0.17.14",
+    "path": "sgl-workspace/sglang/sgl-model-gateway/bindings/python/target/release/build/ring-e7f88aa1fb4f9250/out/aaa1ba3e455ee2e1-limbs.o",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {
+     "ring": [
+      "0.17.14"
+     ]
+    }
+   },
+   {
+    "library": "rust-ring",
+    "version": "0.17.14",
+    "path": "sgl-workspace/sglang/sgl-model-gateway/bindings/python/target/release/build/ring-e7f88aa1fb4f9250/out/c322a0bcc369f531-aes-gcm-avx2-x86_64-elf.o",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {
+     "ring": [
+      "0.17.14"
+     ]
+    }
+   },
+   {
+    "library": "rust-ring",
+    "version": "0.17.14",
+    "path": "sgl-workspace/sglang/sgl-model-gateway/bindings/python/target/release/build/ring-e7f88aa1fb4f9250/out/c322a0bcc369f531-aesni-gcm-x86_64-elf.o",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {
+     "ring": [
+      "0.17.14"
+     ]
+    }
+   },
+   {
+    "library": "rust-ring",
+    "version": "0.17.14",
+    "path": "sgl-workspace/sglang/sgl-model-gateway/bindings/python/target/release/build/ring-e7f88aa1fb4f9250/out/c322a0bcc369f531-aesni-x86_64-elf.o",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {
+     "ring": [
+      "0.17.14"
+     ]
+    }
+   },
+   {
+    "library": "rust-ring",
+    "version": "0.17.14",
+    "path": "sgl-workspace/sglang/sgl-model-gateway/bindings/python/target/release/build/ring-e7f88aa1fb4f9250/out/c322a0bcc369f531-chacha-x86_64-elf.o",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {
+     "ring": [
+      "0.17.14"
+     ]
+    }
+   },
+   {
+    "library": "rust-ring",
+    "version": "0.17.14",
+    "path": "sgl-workspace/sglang/sgl-model-gateway/bindings/python/target/release/build/ring-e7f88aa1fb4f9250/out/c322a0bcc369f531-chacha20_poly1305_x86_64-elf.o",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {
+     "ring": [
+      "0.17.14"
+     ]
+    }
+   },
+   {
+    "library": "rust-ring",
+    "version": "0.17.14",
+    "path": "sgl-workspace/sglang/sgl-model-gateway/bindings/python/target/release/build/ring-e7f88aa1fb4f9250/out/c322a0bcc369f531-ghash-x86_64-elf.o",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {
+     "ring": [
+      "0.17.14"
+     ]
+    }
+   },
+   {
+    "library": "rust-ring",
+    "version": "0.17.14",
+    "path": "sgl-workspace/sglang/sgl-model-gateway/bindings/python/target/release/build/ring-e7f88aa1fb4f9250/out/c322a0bcc369f531-p256-x86_64-asm-elf.o",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {
+     "ring": [
+      "0.17.14"
+     ]
+    }
+   },
+   {
+    "library": "rust-ring",
+    "version": "0.17.14",
+    "path": "sgl-workspace/sglang/sgl-model-gateway/bindings/python/target/release/build/ring-e7f88aa1fb4f9250/out/c322a0bcc369f531-sha256-x86_64-elf.o",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {
+     "ring": [
+      "0.17.14"
+     ]
+    }
+   },
+   {
+    "library": "rust-ring",
+    "version": "0.17.14",
+    "path": "sgl-workspace/sglang/sgl-model-gateway/bindings/python/target/release/build/ring-e7f88aa1fb4f9250/out/c322a0bcc369f531-sha512-x86_64-elf.o",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {
+     "ring": [
+      "0.17.14"
+     ]
+    }
+   },
+   {
+    "library": "rust-ring",
+    "version": "0.17.14",
+    "path": "sgl-workspace/sglang/sgl-model-gateway/bindings/python/target/release/build/ring-e7f88aa1fb4f9250/out/c322a0bcc369f531-vpaes-x86_64-elf.o",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {
+     "ring": [
+      "0.17.14"
+     ]
+    }
+   },
+   {
+    "library": "rust-ring",
+    "version": "0.17.14",
+    "path": "sgl-workspace/sglang/sgl-model-gateway/bindings/python/target/release/build/ring-e7f88aa1fb4f9250/out/c322a0bcc369f531-x86_64-mont-elf.o",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {
+     "ring": [
+      "0.17.14"
+     ]
+    }
+   },
+   {
+    "library": "rust-ring",
+    "version": "0.17.14",
+    "path": "sgl-workspace/sglang/sgl-model-gateway/bindings/python/target/release/build/ring-e7f88aa1fb4f9250/out/c322a0bcc369f531-x86_64-mont5-elf.o",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {
+     "ring": [
+      "0.17.14"
+     ]
+    }
+   },
+   {
+    "library": "rust-ring",
+    "version": "0.17.14",
+    "path": "sgl-workspace/sglang/sgl-model-gateway/bindings/python/target/release/build/ring-e7f88aa1fb4f9250/out/d5a9841f3dc6e253-poly1305.o",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {
+     "ring": [
+      "0.17.14"
+     ]
+    }
+   },
+   {
+    "library": "rust-ring",
+    "version": "0.17.14",
+    "path": "sgl-workspace/sglang/sgl-model-gateway/bindings/python/target/release/build/ring-e7f88aa1fb4f9250/out/e165cd818145c705-fiat_curve25519_adx_mul.o",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {
+     "ring": [
+      "0.17.14"
+     ]
+    }
+   },
+   {
+    "library": "rust-ring",
+    "version": "0.17.14",
+    "path": "sgl-workspace/sglang/sgl-model-gateway/bindings/python/target/release/build/ring-e7f88aa1fb4f9250/out/e165cd818145c705-fiat_curve25519_adx_square.o",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {
+     "ring": [
+      "0.17.14"
+     ]
+    }
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.4",
+    "path": "sgl-workspace/sglang/sgl-model-gateway/bindings/python/target/release/deps/libsglang_router_rs.so",
+    "path_class": "other",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "ring": [
+      "0.17.14"
+     ],
+     "rustls": [
+      "0.23.35"
+     ],
+     "openssl": [
+      "0.10.75"
+     ],
+     "tokio-rustls": [
+      "0.26.4"
+     ],
+     "openssl-sys": [
+      "0.9.111"
+     ],
+     "hyper-rustls": [
+      "0.27.7"
+     ],
+     "native-tls": [
+      "0.2.14"
+     ]
+    }
+   },
+   {
+    "library": "rust-rustls",
+    "version": "0.23.35",
+    "path": "sgl-workspace/sglang/sgl-model-gateway/bindings/python/target/release/deps/libsglang_router_rs.so",
+    "path_class": "other",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "ring": [
+      "0.17.14"
+     ],
+     "rustls": [
+      "0.23.35"
+     ],
+     "openssl": [
+      "0.10.75"
+     ],
+     "tokio-rustls": [
+      "0.26.4"
+     ],
+     "openssl-sys": [
+      "0.9.111"
+     ],
+     "hyper-rustls": [
+      "0.27.7"
+     ],
+     "native-tls": [
+      "0.2.14"
+     ]
+    }
+   },
+   {
+    "library": "rust-ring",
+    "version": "0.17.14",
+    "path": "sgl-workspace/sglang/sgl-model-gateway/bindings/python/target/release/deps/libsglang_router_rs.so",
+    "path_class": "other",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "ring": [
+      "0.17.14"
+     ],
+     "rustls": [
+      "0.23.35"
+     ],
+     "openssl": [
+      "0.10.75"
+     ],
+     "tokio-rustls": [
+      "0.26.4"
+     ],
+     "openssl-sys": [
+      "0.9.111"
+     ],
+     "hyper-rustls": [
+      "0.27.7"
+     ],
+     "native-tls": [
+      "0.2.14"
+     ]
+    }
+   },
+   {
+    "library": "rust-openssl",
+    "version": "0.10.75",
+    "path": "sgl-workspace/sglang/sgl-model-gateway/bindings/python/target/release/deps/libsglang_router_rs.so",
+    "path_class": "other",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "ring": [
+      "0.17.14"
+     ],
+     "rustls": [
+      "0.23.35"
+     ],
+     "openssl": [
+      "0.10.75"
+     ],
+     "tokio-rustls": [
+      "0.26.4"
+     ],
+     "openssl-sys": [
+      "0.9.111"
+     ],
+     "hyper-rustls": [
+      "0.27.7"
+     ],
+     "native-tls": [
+      "0.2.14"
+     ]
+    }
+   },
+   {
+    "library": "openssl",
+    "version": "3.0.13",
+    "path": "usr/bin/openssl",
+    "path_class": "system-binary",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.0.13",
+    "path": "usr/lib/python3/dist-packages/cryptography/hazmat/bindings/_rust.abi3.so",
+    "path_class": "python-package",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {
+     "openssl": [
+      "0.10.57"
+     ],
+     "openssl-sys": [
+      "0.9.93"
+     ]
+    }
+   },
+   {
+    "library": "rust-openssl",
+    "version": "0.10.57",
+    "path": "usr/lib/python3/dist-packages/cryptography/hazmat/bindings/_rust.abi3.so",
+    "path_class": "python-package",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {
+     "openssl": [
+      "0.10.57"
+     ],
+     "openssl-sys": [
+      "0.9.93"
+     ]
+    }
+   },
+   {
+    "library": "openssl",
+    "version": "3.0.13",
+    "path": "usr/lib/x86_64-linux-gnu/libcrypto.so.3",
+    "path_class": "system-library",
+    "implementation_marker": true,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "gnutls",
+    "version": "3.8.3",
+    "path": "usr/lib/x86_64-linux-gnu/libgnutls.so.30.37.1",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.0.13",
+    "path": "usr/lib/x86_64-linux-gnu/libssh.so.4.9.6",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "gnutls",
+    "version": "3.8.9",
+    "path": "usr/local/lib/python3.12/dist-packages/decord2.libs/libgnutls-cd598300.so.30.40.3",
+    "path_class": "python-package",
+    "implementation_marker": false,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "boringssl",
+    "version": null,
+    "path": "usr/local/lib/python3.12/dist-packages/grpc/_cython/cygrpc.cpython-312-x86_64-linux-gnu.so",
+    "path_class": "python-package",
+    "implementation_marker": true,
+    "pq_markers": [
+     "Kyber_draft_hybrid",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.4.0",
+    "path": "usr/local/lib/python3.12/dist-packages/hf_transfer/hf_transfer.abi3.so",
+    "path_class": "python-package",
+    "implementation_marker": true,
+    "pq_markers": [],
+    "rust_crates": {
+     "openssl": [
+      "0.10.68"
+     ],
+     "native-tls": [
+      "0.2.12"
+     ],
+     "openssl-sys": [
+      "0.9.104"
+     ]
+    }
+   },
+   {
+    "library": "rust-openssl",
+    "version": "0.10.68",
+    "path": "usr/local/lib/python3.12/dist-packages/hf_transfer/hf_transfer.abi3.so",
+    "path_class": "python-package",
+    "implementation_marker": true,
+    "pq_markers": [],
+    "rust_crates": {
+     "openssl": [
+      "0.10.68"
+     ],
+     "native-tls": [
+      "0.2.12"
+     ],
+     "openssl-sys": [
+      "0.9.104"
+     ]
+    }
+   },
+   {
+    "library": "rust-rustls",
+    "version": "0.23.31",
+    "path": "usr/local/lib/python3.12/dist-packages/hf_xet/hf_xet.abi3.so",
+    "path_class": "python-package",
+    "implementation_marker": false,
+    "pq_markers": [
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "ring": [
+      "0.17.14"
+     ],
+     "rustls": [
+      "0.23.31"
+     ],
+     "tokio-rustls": [
+      "0.26.2"
+     ],
+     "hyper-rustls": [
+      "0.27.7"
+     ]
+    }
+   },
+   {
+    "library": "rust-ring",
+    "version": "0.17.14",
+    "path": "usr/local/lib/python3.12/dist-packages/hf_xet/hf_xet.abi3.so",
+    "path_class": "python-package",
+    "implementation_marker": false,
+    "pq_markers": [
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "ring": [
+      "0.17.14"
+     ],
+     "rustls": [
+      "0.23.31"
+     ],
+     "tokio-rustls": [
+      "0.26.2"
+     ],
+     "hyper-rustls": [
+      "0.27.7"
+     ]
+    }
+   },
+   {
+    "library": "go-crypto-tls",
+    "version": "go1.24.9",
+    "go_links_crypto_tls": true,
+    "path": "usr/local/lib/python3.12/dist-packages/mooncake_transfer_engine.libs/libetcd_wrapper-4342c4b4.so",
+    "path_class": "python-package",
+    "implementation_marker": false,
+    "pq_markers": [
+     "ML-KEM_algorithm",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "rust-rustls",
+    "version": "0.23.27",
+    "path": "usr/local/lib/python3.12/dist-packages/openai_harmony/openai_harmony.abi3.so",
+    "path_class": "python-package",
+    "implementation_marker": false,
+    "pq_markers": [
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "rustls": [
+      "0.23.27"
+     ],
+     "tokio-rustls": [
+      "0.26.2"
+     ],
+     "hyper-rustls": [
+      "0.27.5"
+     ],
+     "ring": [
+      "0.17.14"
+     ]
+    }
+   },
+   {
+    "library": "rust-ring",
+    "version": "0.17.14",
+    "path": "usr/local/lib/python3.12/dist-packages/openai_harmony/openai_harmony.abi3.so",
+    "path_class": "python-package",
+    "implementation_marker": false,
+    "pq_markers": [
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "rustls": [
+      "0.23.27"
+     ],
+     "tokio-rustls": [
+      "0.26.2"
+     ],
+     "hyper-rustls": [
+      "0.27.5"
+     ],
+     "ring": [
+      "0.17.14"
+     ]
+    }
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.2",
+    "path": "usr/local/lib/python3.12/dist-packages/pyarrow/libarrow.so.2200",
+    "path_class": "python-package",
+    "implementation_marker": true,
+    "pq_markers": [
+     "Kyber_draft_hybrid",
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.2",
+    "path": "usr/local/lib/python3.12/dist-packages/pyarrow/libarrow_flight.so.2200",
+    "path_class": "python-package",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.4",
+    "path": "usr/local/lib/python3.12/dist-packages/sglang_router/sglang_router_rs.abi3.so",
+    "path_class": "python-package",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "ring": [
+      "0.17.14"
+     ],
+     "rustls": [
+      "0.23.35"
+     ],
+     "openssl": [
+      "0.10.75"
+     ],
+     "tokio-rustls": [
+      "0.26.4"
+     ],
+     "openssl-sys": [
+      "0.9.111"
+     ],
+     "hyper-rustls": [
+      "0.27.7"
+     ],
+     "native-tls": [
+      "0.2.14"
+     ]
+    }
+   },
+   {
+    "library": "rust-rustls",
+    "version": "0.23.35",
+    "path": "usr/local/lib/python3.12/dist-packages/sglang_router/sglang_router_rs.abi3.so",
+    "path_class": "python-package",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "ring": [
+      "0.17.14"
+     ],
+     "rustls": [
+      "0.23.35"
+     ],
+     "openssl": [
+      "0.10.75"
+     ],
+     "tokio-rustls": [
+      "0.26.4"
+     ],
+     "openssl-sys": [
+      "0.9.111"
+     ],
+     "hyper-rustls": [
+      "0.27.7"
+     ],
+     "native-tls": [
+      "0.2.14"
+     ]
+    }
+   },
+   {
+    "library": "rust-ring",
+    "version": "0.17.14",
+    "path": "usr/local/lib/python3.12/dist-packages/sglang_router/sglang_router_rs.abi3.so",
+    "path_class": "python-package",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "ring": [
+      "0.17.14"
+     ],
+     "rustls": [
+      "0.23.35"
+     ],
+     "openssl": [
+      "0.10.75"
+     ],
+     "tokio-rustls": [
+      "0.26.4"
+     ],
+     "openssl-sys": [
+      "0.9.111"
+     ],
+     "hyper-rustls": [
+      "0.27.7"
+     ],
+     "native-tls": [
+      "0.2.14"
+     ]
+    }
+   },
+   {
+    "library": "rust-openssl",
+    "version": "0.10.75",
+    "path": "usr/local/lib/python3.12/dist-packages/sglang_router/sglang_router_rs.abi3.so",
+    "path_class": "python-package",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "ring": [
+      "0.17.14"
+     ],
+     "rustls": [
+      "0.23.35"
+     ],
+     "openssl": [
+      "0.10.75"
+     ],
+     "tokio-rustls": [
+      "0.26.4"
+     ],
+     "openssl-sys": [
+      "0.9.111"
+     ],
+     "hyper-rustls": [
+      "0.27.7"
+     ],
+     "native-tls": [
+      "0.2.14"
+     ]
+    }
+   }
+  ],
+  "pq_marker_files": [
+   {
+    "path": "opt/nvidia/nsight-compute/2025.3.1/host/linux-desktop-glibc_2_11_3-x64/libQt6WebEngineCore.so.6",
+    "pq_markers": [
+     "Kyber_draft_hybrid"
+    ]
+   },
+   {
+    "path": "sgl-workspace/sglang/sgl-model-gateway/bindings/python/target/release/build/aws-lc-sys-fafa77fd9636f194/out/7ac4c9359514b807-obj.o",
+    "pq_markers": [
+     "Kyber_draft_hybrid",
+     "MLKEM_standalone_group",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ]
+   },
+   {
+    "path": "usr/local/lib/python3.12/dist-packages/nixl_cu12.libs/libs2n-172fa82a.so.1.0.0",
+    "pq_markers": [
+     "Kyber_draft_hybrid",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ]
+   },
+   {
+    "path": "usr/local/lib/python3.12/dist-packages/nixl_cu13.libs/libs2n-172fa82a.so.1.0.0",
+    "pq_markers": [
+     "Kyber_draft_hybrid",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ]
+   },
+   {
+    "path": "usr/local/lib/python3.12/dist-packages/pyarrow/libparquet.so.2200",
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ]
+   }
+  ],
+  "os_packages": {
+   "deb:ca-certificates": "20240203",
+   "deb:libgcrypt20": "1.10.3-2build1",
+   "deb:libgnutls30t64": "3.8.3-1.1ubuntu3.4",
+   "deb:libssl3t64": "3.0.13-0ubuntu3.6",
+   "deb:openssl": "3.0.13-0ubuntu3.6"
+  },
+  "python_packages": {
+   "cryptography": [
+    "41.0.7"
+   ],
+   "aiohttp": [
+    "3.13.2"
+   ],
+   "certifi": [
+    "2025.11.12"
+   ],
+   "grpcio": [
+    "1.75.1"
+   ],
+   "httpx": [
+    "0.28.1"
+   ],
+   "huggingface-hub": [
+    "0.36.0"
+   ],
+   "pycryptodomex": [
+    "3.23.0"
+   ],
+   "requests": [
+    "2.32.5"
+   ],
+   "safetensors": [
+    "0.7.0"
+   ],
+   "torch": [
+    "2.9.1+cu130"
+   ],
+   "transformers": [
+    "4.57.1"
+   ],
+   "urllib3": [
+    "2.6.2"
+   ]
+  },
+  "java": [],
+  "os_release": {
+   "PRETTY_NAME": "Ubuntu 24.04.3 LTS",
+   "VERSION_ID": "24.04",
+   "ID": "ubuntu"
+  },
+  "private_key_hits": {
+   "other": 15,
+   "test-or-example": 16,
+   "python-package": 54
+  },
+  "python_ssl_modules": [
+   {
+    "path": "usr/lib/python3.12/lib-dynload/_ssl.cpython-312-x86_64-linux-gnu.so",
+    "needed": [
+     "libssl.so.3",
+     "libcrypto.so.3",
+     "libc.so.6"
+    ],
+    "runpath": []
+   }
+  ],
+  "scanner_version": 4,
+  "layer_file_counts": [
+   2585,
+   363,
+   55,
+   1,
+   1,
+   148,
+   5,
+   7,
+   1,
+   8619,
+   5,
+   38,
+   12584,
+   1468,
+   70657,
+   10984,
+   0,
+   0,
+   5,
+   9,
+   0,
+   0
+  ]
+ },
+ "scan_seconds": 124.0
+}

@@ -1,0 +1,196 @@
+{
+ "repository": "vllm/vllm-openai",
+ "tag": "v0.3.0",
+ "scanned_utc": "2026-12-09T11:39:09Z",
+ "index_digest": "sha256:a2191dbbfaf746e2ebcf16e8e328ddbeb1e1887188b1e59e2f513bf0c31618e0",
+ "ratelimit_remaining_after": null,
+ "attestations": null,
+ "manifest_digest": "sha256:a2191dbbfaf746e2ebcf16e8e328ddbeb1e1887188b1e59e2f513bf0c31618e0",
+ "config_created": "2024-01-31T18:41:58.002720569Z",
+ "env": [
+  "PATH=/usr/local/nvidia/bin:/usr/local/cuda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+  "CUDA_VERSION=12.1.0"
+ ],
+ "layers": [
+  {
+   "digest": "sha256:aece8493d3972efa43bfd4ee3cdba659c0f787f8f59c82fb3e48c87cbb22a12e",
+   "size": 29537387,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:45f7ea5367fe9dcee002e55e45a888af03a36523d11d2213ef9c6fc0088f6e96",
+   "size": 4622528,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:3d97a47c3c73a9f0e95e65070cfd89d749b89b490846c2a7ab0b796097d3c12b",
+   "size": 55728774,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:12cd4d19752f10fb4ec393dc915c62c18895ce0090f0db7773b2426f9059df16",
+   "size": 185,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:da5a484f9d74b1673c155ea49073a322875f9a48118d0d5656c60224c7f8094e",
+   "size": 6886,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:c2a0bbc6ebb2220ca57dae1c6640d005e720e5215b00cfc138c3a5052695533b",
+   "size": 163017532,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:e9262aea533caf392c83f9d5ada9c1751ba17c076f7b29cd6df20191cdcbbdf8",
+   "size": 132,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:d7b031430692784a0664652b205c776ec5cf7e9f202a9762e3105004c2541460",
+   "size": 359,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:2b32d895322c9841d207fedad36673fb1445c27109583a63d87d4ff280db63eb",
+   "size": 3056789445,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:09a6d94ce1a72c3f2fa7f668e0c306652245bb92274b3f167454a80505dda506",
+   "size": 507587,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:92f1515d4ca2bb91d9c5c1456e1e6318d5c18a214af008ad76ac878c0400ee84",
+   "size": 51126175,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:436548e4d0aa5fc31ba9cf412d2101d2431adef93241474840df093fa0a8d250",
+   "size": 408537,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  }
+ ],
+ "compressed_bytes": 3361745527,
+ "cosign_signature_tag_present": false,
+ "inventory": {
+  "library_instances": [
+   {
+    "library": "openssl",
+    "version": "3.0.2",
+    "path": "usr/bin/openssl",
+    "path_class": "system-binary",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.0.2",
+    "path": "usr/lib/x86_64-linux-gnu/libcrypto.so.3",
+    "path_class": "system-library",
+    "implementation_marker": true,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "gnutls",
+    "version": "3.7.3",
+    "path": "usr/lib/x86_64-linux-gnu/libgnutls.so.30.31.0",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   }
+  ],
+  "pq_marker_files": [
+   {
+    "path": "usr/local/lib/python3.10/dist-packages/ray/_raylet.so",
+    "pq_markers": [
+     "Kyber_draft_hybrid"
+    ]
+   },
+   {
+    "path": "usr/local/lib/python3.10/dist-packages/ray/core/src/ray/gcs/gcs_server",
+    "pq_markers": [
+     "Kyber_draft_hybrid"
+    ]
+   },
+   {
+    "path": "usr/local/lib/python3.10/dist-packages/ray/core/src/ray/raylet/raylet",
+    "pq_markers": [
+     "Kyber_draft_hybrid"
+    ]
+   }
+  ],
+  "os_packages": {
+   "deb:ca-certificates": "20230311ubuntu0.22.04.1",
+   "deb:libgcrypt20": "1.9.4-3ubuntu3",
+   "deb:libgnutls30": "3.7.3-4ubuntu1.2",
+   "deb:libssl3": "3.0.2-0ubuntu1.10",
+   "deb:openssl": "3.0.2-0ubuntu1.12"
+  },
+  "python_packages": {
+   "certifi": [
+    "2023.11.17"
+   ],
+   "huggingface-hub": [
+    "0.20.3"
+   ],
+   "aiohttp": [
+    "3.9.1"
+   ],
+   "requests": [
+    "2.31.0"
+   ],
+   "safetensors": [
+    "0.4.2"
+   ],
+   "torch": [
+    "2.1.2"
+   ],
+   "transformers": [
+    "4.37.2"
+   ],
+   "urllib3": [
+    "2.2.0"
+   ]
+  },
+  "java": [],
+  "os_release": {
+   "PRETTY_NAME": "Ubuntu 22.04.3 LTS",
+   "VERSION_ID": "22.04",
+   "ID": "ubuntu"
+  },
+  "private_key_hits": {},
+  "python_ssl_modules": [
+   {
+    "path": "usr/lib/python3.10/lib-dynload/_ssl.cpython-310-x86_64-linux-gnu.so",
+    "needed": [
+     "libssl.so.3",
+     "libcrypto.so.3",
+     "libc.so.6"
+    ],
+    "runpath": []
+   }
+  ],
+  "scanner_version": 4,
+  "layer_file_counts": [
+   2626,
+   394,
+   51,
+   1,
+   1,
+   9218,
+   0,
+   1,
+   27517,
+   156,
+   2,
+   220
+  ]
+ },
+ "scan_seconds": 85.8
+}

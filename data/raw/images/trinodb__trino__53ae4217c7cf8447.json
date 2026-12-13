@@ -1,0 +1,293 @@
+{
+ "repository": "trinodb/trino",
+ "tag": "latest",
+ "scanned_utc": "2026-12-09T10:34:32Z",
+ "index_digest": "sha256:0d22d9d4333a49dbb3194118d9a14e6726ed90f7eb76afdfe883df90a8b6ece1",
+ "ratelimit_remaining_after": "75;w=3600",
+ "attestations": null,
+ "manifest_digest": "sha256:53ae4217c7cf8447d620ac5d84c3d1f5b1f60677d1fd369ee5b6572fb08bceae",
+ "config_created": "2026-11-30T19:46:55.509830277Z",
+ "env": [
+  "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/lib/jvm/25.0.5.1.2/bin"
+ ],
+ "layers": [
+  {
+   "digest": "sha256:2f960253370245560bdcba15969ca2b62aa40b71778d8f29015b2887bc4803d8",
+   "size": 17024,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:3bdc0178e7289b1f14de7ccffe9e1e4e523d212e42afc0898bdb3805a8a07baf",
+   "size": 412971,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:d6cb21c85cb58cf7d50f0452bfbbf01f73f024bf533f9875752327e8fcab1699",
+   "size": 24702,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:e89efa9060da76d8b2cba53f34e6aff37ad7d2dd23fb6964643583777ee56671",
+   "size": 311676,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:ffdb85ca39fa66d6b8db239773c241d385c620d4bf121a1ad19174b12f027361",
+   "size": 10277,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:4fe5c26f47551b8a790335458cb04a7ffa3e94c80b141859520a21738730136e",
+   "size": 65538,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:2db39d1d53721bf7d90cdedd9eedb4dc0b909d15d63e1ec784929954845a34e1",
+   "size": 508245,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:ed089a11a7c1c75bf89634c7ff634db4576eed353863eb599372173991d2a7b8",
+   "size": 20815,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:36efde46b08632bd3f97a654c4863f18589443e036c86b1445fc8fbc9e4e1f8f",
+   "size": 816115,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:3caca0ccbc81e90888ef38766667fab12bb312e9a464870ce6392e68a485aeed",
+   "size": 45335,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:d48e12e9d3cd9a7e546c77482d7cd7f37ae030c088b8d1269fae4629565f79c1",
+   "size": 2778,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:5dd62e3fd3612af33a6822571deb15e4ac0d38ed509b415d3eeefe277cb2a382",
+   "size": 1306671,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:b5cb8c0cb760fe7d1e9c29974a0b0e803ec1c35da1aafc9f1cd2c3886fe0ea26",
+   "size": 106107,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:f25bac8cf9c1a34336ff82eb744315c2067bf780b7764e8d6734d6037979d32c",
+   "size": 92656,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:d264f8a36f2990a8bf6e0e4381c8f6493837ce4105837a10580d0123e495b92b",
+   "size": 1177726,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:a464b200f2a5b3f8880f58d9028688bd5278b4e97a4ebff240811e81de5446c8",
+   "size": 148615,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:1a1ca57565518c8ecc01d4ef9ac1fd962d9de14cc59594c3bab1d96e38d4102c",
+   "size": 812175,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:809d1ee7d6bc6d5a557ded2a092b335416258b69b75a08459d10bcb28384aaf9",
+   "size": 157398,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:faf6b87fa735744057c22f2d0fecc8d6d883e813aa953857620519ba648bb980",
+   "size": 16407,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:409ccac2565be811a385303265bf4b064098d0189fb3d6e10179075ae1068fbc",
+   "size": 3769156,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:42d73a63c7a9a16613c34d72b3a3f811fc8bd9ff367bac3091966be7b3630d8d",
+   "size": 1334550,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:23ce2c81277c984e72dec4a1084d634f595acaf0a4a760993a5a56b2be14219c",
+   "size": 1232922,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:ae90a8dbdb38772ae8413badfeb4087413689791dee6af808b43802ffe5ac505",
+   "size": 7996,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:1cebf2c8fa90b7e632521dfd87692b99b5eb3acd078a5e45278507da165d0aee",
+   "size": 228991196,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:5e576233da8de062a8970a348002bcc714a75a2c385c632cada8f5acf2ee7ce7",
+   "size": 106163,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:7a12a841f681c55dda57e144abb56a350953044fe3f912fdbc501d1419498654",
+   "size": 12871169,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:a3ab21cd38bade7c17e020520518641a6b77054ffe65b4840d9c5d4accc3a860",
+   "size": 227857,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:5116a4f59aa5b05ababd0937ca664323fe45e6609b4eaed84897261f10f85a49",
+   "size": 119043,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:dff1a3421378dac405467881235640f970fcc87188ceccda971382fe6e1926fe",
+   "size": 703,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:f093efa6e2c52040a1ea0fcb90b4ad15e4ae248111bd595be4f72a6b401f774e",
+   "size": 14637989,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:9874f27f9b9c89dd2a4de373f05ffd004624eb6eff17582f181619413cbc22b0",
+   "size": 852380347,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:1706952b2e4c2439bacba027567e8421ebd7548f74ddcc754970894b61d31e44",
+   "size": 1832020,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:6643be0c3e51bf1c04e221e742434d23782f6b66f28798258dca62e6a1b34429",
+   "size": 949,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:12bee241b1cc8ee094f1020962155cf14b0988440a7db7b7e0b39993aaa57ed8",
+   "size": 2757,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  }
+ ],
+ "compressed_bytes": 1123568048,
+ "cosign_signature_tag_present": false,
+ "inventory": {
+  "library_instances": [
+   {
+    "library": "go-crypto-tls",
+    "version": "go1.26.5",
+    "go_links_crypto_tls": true,
+    "path": "usr/lib/trino/bin/linux-amd64/launcher",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [
+     "ML-KEM_algorithm"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.9",
+    "path": "usr/lib64/libcrypto.so.3.5.9",
+    "path_class": "system-library",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   }
+  ],
+  "pq_marker_files": [
+   {
+    "path": "usr/lib64/libssl.so.3.5.9",
+    "pq_markers": [
+     "Kyber_draft_hybrid",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ]
+   },
+   {
+    "path": "usr/lib64/ossl-modules/fips.so",
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ]
+   }
+  ],
+  "os_packages": {},
+  "python_packages": {},
+  "java": [
+   {
+    "version": "25.0.5.1",
+    "path": "usr/lib/jvm/25.0.5.1.2/release"
+   }
+  ],
+  "os_release": {
+   "VERSION_ID": "20251124",
+   "ID": "hummingbird",
+   "PRETTY_NAME": "Hummingbird OS 20251124"
+  },
+  "private_key_hits": {},
+  "python_ssl_modules": [],
+  "scanner_version": 4,
+  "layer_file_counts": [
+   8,
+   1,
+   1,
+   2,
+   2,
+   7,
+   143,
+   1,
+   20,
+   3,
+   0,
+   5,
+   2,
+   1,
+   131,
+   4,
+   107,
+   33,
+   2,
+   57,
+   12,
+   1,
+   13,
+   476,
+   1,
+   89,
+   1,
+   1,
+   2,
+   1,
+   929,
+   2,
+   9,
+   1
+  ]
+ },
+ "scan_seconds": 10.8
+}

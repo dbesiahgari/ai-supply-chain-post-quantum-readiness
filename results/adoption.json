@@ -1,0 +1,247 @@
+{
+ "window_days": 7,
+ "replicates": 2000,
+ "seed": 9092,
+ "census": "2026-12-09",
+ "source": "PyPI download dataset (Python Software Foundation, CC BY 4.0) via ClickPy, user play",
+ "projects": {
+  "hf-xet": {
+   "threshold": "1.3.0",
+   "released": "2026-02-24",
+   "meaning": "offers X25519MLKEM768 by default",
+   "share_at_census": 0.9539,
+   "installs_in_census_week": 64522204,
+   "t50_first": {
+    "days": 4,
+    "date": "2026-02-28",
+    "years": 0.011,
+    "lowest_share_after": 0.5681,
+    "bootstrap_reached": "2000/2000",
+    "bootstrap_95ci_days": [
+     1,
+     5
+    ]
+   },
+   "t50_sustained": {
+    "days": 4,
+    "date": "2026-02-28",
+    "years": 0.011,
+    "lowest_share_after": 0.5681,
+    "bootstrap_reached": "2000/2000",
+    "bootstrap_95ci_days": [
+     2,
+     6
+    ]
+   },
+   "t90_first": {
+    "days": 71,
+    "date": "2026-05-06",
+    "years": 0.194,
+    "lowest_share_after": 0.866,
+    "bootstrap_reached": "2000/2000",
+    "bootstrap_95ci_days": [
+     61,
+     71
+    ]
+   },
+   "t90_sustained": {
+    "days": 94,
+    "date": "2026-05-29",
+    "years": 0.257,
+    "lowest_share_after": 0.904,
+    "bootstrap_reached": "2000/2000",
+    "bootstrap_95ci_days": [
+     92,
+     98
+    ]
+   },
+   "sensitivity": {
+    "pip only": {
+     "t50_first_days": 3,
+     "t50_sustained_days": 3,
+     "t90_first_days": 6,
+     "t90_sustained_days": 6,
+     "share_at_census": 0.9874,
+     "installs_share": 0.3706
+    },
+    "uv only": {
+     "t50_first_days": 5,
+     "t50_sustained_days": 5,
+     "t90_first_days": 100,
+     "t90_sustained_days": 100,
+     "share_at_census": 0.9411,
+     "installs_share": 0.6081
+    },
+    "without mirrors and proxies": {
+     "t50_first_days": 4,
+     "t50_sustained_days": 4,
+     "t90_first_days": 71,
+     "t90_sustained_days": 94,
+     "share_at_census": 0.9539,
+     "installs_share": 0.9996
+    },
+    "Linux only": {
+     "t50_first_days": 4,
+     "t50_sustained_days": 4,
+     "t90_first_days": 72,
+     "t90_sustained_days": 94,
+     "share_at_census": 0.952,
+     "installs_share": 0.9439
+    }
+   },
+   "window_sensitivity": {
+    "1": {
+     "t50_first_days": 0,
+     "t50_sustained_days": 0,
+     "t90_first_days": 46,
+     "t90_sustained_days": 94
+    },
+    "14": {
+     "t50_first_days": 8,
+     "t50_sustained_days": 8,
+     "t90_first_days": 72,
+     "t90_sustained_days": 99
+    },
+    "28": {
+     "t50_first_days": 16,
+     "t50_sustained_days": 16,
+     "t90_first_days": 102,
+     "t90_sustained_days": 102
+    }
+   },
+   "installer_mix_last_365_days": {
+    "mirror": 0.0005,
+    "other": 0.0209,
+    "pip": 0.3706,
+    "uv": 0.608
+   },
+   "first_day_in_data": "2025-01-10",
+   "days_in_data": 699,
+   "days_without_rows": 2,
+   "installs_total": 2704379581,
+   "days_version_sum_differs_from_daily_total": 13,
+   "max_relative_difference": 0.01
+  },
+  "huggingface-hub": {
+   "threshold": "0.31.0",
+   "released": "2025-05-07",
+   "meaning": "installs hf_xet by default on x86-64 and ARM64",
+   "share_at_census": 0.9532,
+   "installs_in_census_week": 76277517,
+   "t50_first": {
+    "days": 55,
+    "date": "2025-07-01",
+    "years": 0.151,
+    "lowest_share_after": 0.5004,
+    "bootstrap_reached": "2000/2000",
+    "bootstrap_95ci_days": [
+     4,
+     48
+    ]
+   },
+   "t50_sustained": {
+    "days": 55,
+    "date": "2025-07-01",
+    "years": 0.151,
+    "lowest_share_after": 0.5004,
+    "bootstrap_reached": "2000/2000",
+    "bootstrap_95ci_days": [
+     54,
+     80
+    ]
+   },
+   "t90_first": {
+    "days": 356,
+    "date": "2026-04-28",
+    "years": 0.975,
+    "lowest_share_after": 0.9026,
+    "bootstrap_reached": "2000/2000",
+    "bootstrap_95ci_days": [
+     345,
+     357
+    ]
+   },
+   "t90_sustained": {
+    "days": 356,
+    "date": "2026-04-28",
+    "years": 0.975,
+    "lowest_share_after": 0.9026,
+    "bootstrap_reached": "2000/2000",
+    "bootstrap_95ci_days": [
+     354,
+     372
+    ]
+   },
+   "share_range_day7_to_t50_first": [
+    0.4581,
+    0.4984
+   ],
+   "sensitivity": {
+    "pip only": {
+     "t50_first_days": 62,
+     "t50_sustained_days": 82,
+     "t90_first_days": 425,
+     "t90_sustained_days": null,
+     "share_at_census": 0.8928,
+     "installs_share": 0.4743
+    },
+    "uv only": {
+     "t50_first_days": 5,
+     "t50_sustained_days": 5,
+     "t90_first_days": 202,
+     "t90_sustained_days": 226,
+     "share_at_census": 0.993,
+     "installs_share": 0.5097
+    },
+    "without mirrors and proxies": {
+     "t50_first_days": 55,
+     "t50_sustained_days": 55,
+     "t90_first_days": 356,
+     "t90_sustained_days": 356,
+     "share_at_census": 0.9534,
+     "installs_share": 0.9993
+    },
+    "Linux only": {
+     "t50_first_days": 58,
+     "t50_sustained_days": 58,
+     "t90_first_days": 357,
+     "t90_sustained_days": 357,
+     "share_at_census": 0.9515,
+     "installs_share": 0.9469
+    }
+   },
+   "window_sensitivity": {
+    "1": {
+     "t50_first_days": 1,
+     "t50_sustained_days": 118,
+     "t90_first_days": 318,
+     "t90_sustained_days": 372
+    },
+    "14": {
+     "t50_first_days": 58,
+     "t50_sustained_days": 58,
+     "t90_first_days": 358,
+     "t90_sustained_days": 358
+    },
+    "28": {
+     "t50_first_days": 61,
+     "t50_sustained_days": 61,
+     "t90_first_days": 364,
+     "t90_sustained_days": 364
+    }
+   },
+   "installer_mix_last_365_days": {
+    "mirror": 0.0007,
+    "other": 0.0153,
+    "pip": 0.4743,
+    "uv": 0.5097
+   },
+   "first_day_in_data": "2025-01-01",
+   "days_in_data": 708,
+   "days_without_rows": 0,
+   "installs_total": 4506783834,
+   "days_version_sum_differs_from_daily_total": 13,
+   "max_relative_difference": 0.01
+  }
+ }
+}

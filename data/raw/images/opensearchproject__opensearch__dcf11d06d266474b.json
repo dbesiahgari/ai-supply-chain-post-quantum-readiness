@@ -1,0 +1,131 @@
+{
+ "repository": "opensearchproject/opensearch",
+ "tag": "latest",
+ "scanned_utc": "2026-12-09T10:31:53Z",
+ "index_digest": "sha256:02358b2be62b268a404a54581184d027ac0dfa8f875be15fe4c4fa3f8884f464",
+ "ratelimit_remaining_after": "92;w=3600",
+ "attestations": null,
+ "manifest_digest": "sha256:dcf11d06d266474b17529d0357d137f7a5823695f5f44c51ba203b40ff5a8edb",
+ "config_created": "2026-11-24T20:20:43.92075768Z",
+ "env": [
+  "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/share/opensearch/jdk/bin:/usr/share/opensearch/bin"
+ ],
+ "layers": [
+  {
+   "digest": "sha256:88cafb2c9567db642a80315f76be36da2bd56094bdf8c8155ad2f5c3345fb5f4",
+   "size": 54565169,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:a1e8c016d72240e0553f46fb22142b9798f38e5a1e5fe86e029ba8a68a27d84f",
+   "size": 4380174,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:95612abce516ca8967045b120db4276c5f3cf5cabd7409fdb2b788d66868e974",
+   "size": 1565,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:876789dabce26a4c235e1986eae6f57ce7dcd8be0056c13d03798e906d0bbde2",
+   "size": 1101695008,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+   "size": 32,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:972e7edd021d4b1c6368a9d0245724a8b63d028e9066fa1d16c1303fd15bc186",
+   "size": 228,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:bf728c1de4434dfbcd2cf45650ce124a4069e1696311471fc5cbf6a7b127ea01",
+   "size": 2046,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  }
+ ],
+ "compressed_bytes": 1160644222,
+ "cosign_signature_tag_present": false,
+ "inventory": {
+  "library_instances": [
+   {
+    "library": "openssl",
+    "version": "3.5.8",
+    "path": "usr/lib64/libcrypto.so.3.5.8",
+    "path_class": "system-library",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   }
+  ],
+  "pq_marker_files": [
+   {
+    "path": "usr/lib64/libssl.so.3.5.8",
+    "pq_markers": [
+     "Kyber_draft_hybrid",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ]
+   },
+   {
+    "path": "usr/lib64/ossl-modules/fips.so",
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ]
+   }
+  ],
+  "os_packages": {},
+  "python_packages": {},
+  "java": [
+   {
+    "version": "25.0.5.1",
+    "path": "usr/share/opensearch/jdk/release"
+   }
+  ],
+  "os_release": {
+   "ID": "amzn",
+   "VERSION_ID": "2023",
+   "PRETTY_NAME": "Amazon Linux 2023.12.20261120"
+  },
+  "private_key_hits": {
+   "other": 1
+  },
+  "python_ssl_modules": [
+   {
+    "path": "usr/lib64/python3.9/lib-dynload/_ssl.cpython-39-x86_64-linux-gnu.so",
+    "needed": [
+     "libssl.so.3",
+     "libcrypto.so.3",
+     "libc.so.6"
+    ],
+    "runpath": []
+   }
+  ],
+  "scanner_version": 4,
+  "layer_file_counts": [
+   5173,
+   457,
+   17,
+   3650,
+   0,
+   1,
+   2
+  ]
+ },
+ "scan_seconds": 11.6
+}

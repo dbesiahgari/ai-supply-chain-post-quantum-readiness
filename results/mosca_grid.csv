@@ -1,0 +1,8 @@
+asset,x_years,y_years_lower,y_basis,E_z5,E_z10,E_z15,E_z20,x_plus_y
+"Model signature, median-age model",1.8,2.32,lower bound,0.0,0.0,0.0,0.0,4.13
+"Model signature, 75th-percentile-age model",3.5,2.32,lower bound,0.82,0.0,0.0,0.0,5.82
+"Model signature, archived 10 years",10.0,2.32,lower bound,7.32,2.32,0.0,0.0,12.32
+"TLS, inference traffic",1.0,1.67,lower bound,0.0,0.0,0.0,0.0,2.67
+"TLS, training data in transit",10.0,1.67,lower bound,6.67,1.67,0.0,0.0,11.67
+"TLS via hf_xet, inference traffic",1.0,1.79,"measured, client only",0.0,0.0,0.0,0.0,2.79
+"TLS via hf_xet, training data in transit",10.0,1.79,"measured, client only",6.79,1.79,0.0,0.0,11.79

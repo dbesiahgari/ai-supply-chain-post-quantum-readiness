@@ -1,0 +1,15 @@
+client,server,result
+Go 1.22.12 crypto/tls (default config),hybrid-only,FAIL remote error: tls: handshake failure
+Go 1.22.12 crypto/tls (default config),classical-only,OK version=304
+Go 1.23.12 crypto/tls (default config),hybrid-only,FAIL remote error: tls: handshake failure
+Go 1.23.12 crypto/tls (default config),classical-only,OK version=304
+Go 1.24.13 crypto/tls (default config),hybrid-only,OK version=304
+Go 1.24.13 crypto/tls (default config),classical-only,OK version=304
+Node.js v20.19.0 tls (default),hybrid-only,FAIL ERR_SSL_SSLV3_ALERT_HANDSHAKE_FAILURE 3.0.15+quic
+Node.js v20.19.0 tls (default),classical-only,OK TLSv1.3 3.0.15+quic
+Node.js v24.24.0 tls (default),hybrid-only,OK TLSv1.3 3.5.10
+Node.js v24.24.0 tls (default),classical-only,OK TLSv1.3 3.5.10
+uv 0.9.0 (rustls),hybrid-only,"unclear: error: No interpreter found in virtual environments, managed installations, or search path"
+uv 0.9.0 (rustls),classical-only,"unclear: error: No interpreter found in virtual environments, managed installations, or search path"
+uv 0.13.13 (rustls),hybrid-only,"unclear: error: No interpreter found for Python 3.12 in virtual environments, managed installations, or search path"
+uv 0.13.13 (rustls),classical-only,"unclear: error: No interpreter found for Python 3.12 in virtual environments, managed installations, or search path"

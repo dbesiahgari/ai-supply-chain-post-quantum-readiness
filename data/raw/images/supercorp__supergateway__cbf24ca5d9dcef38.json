@@ -1,0 +1,128 @@
+{
+ "repository": "supercorp/supergateway",
+ "tag": "latest",
+ "scanned_utc": "2026-12-09T11:00:56Z",
+ "index_digest": "sha256:eff194bad4cf99ad1e5dff0de47ce526b2f1af0eaaf6a4033fa45033ca340e36",
+ "ratelimit_remaining_after": "99;w=3600",
+ "attestations": null,
+ "manifest_digest": "sha256:cbf24ca5d9dcef38e97119fafd5d36f059979842b6abe4f4ff8b20652825bd17",
+ "config_created": "2026-12-01T19:05:36.995660243Z",
+ "env": [
+  "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+  "NODE_VERSION=24.23.0"
+ ],
+ "layers": [
+  {
+   "digest": "sha256:74c614fb2c68574f50c582dcc9c18c46618bd6ff2019768190aacfb861ce51d2",
+   "size": 3852589,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:6974169e0930183dca4195b876d8ca8a8627cd24f8bd54897a2d019ccd8b3e1a",
+   "size": 57487325,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:402972cecff60ce6a6cdaca7e114312932206ef48bcd0902fc812c0444209e4c",
+   "size": 1262410,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:faf49e56c9cb46670b7ad6c08c2f3b25003fd05576b87e92d7e4744be584d4b0",
+   "size": 443,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:4d884e5ef47685b356c41ff0dd948e014ad086464de6d35f65bd94b0ff9bd597",
+   "size": 3358680,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:1f1ef42539dc4ce8f127b7def7ccbc4fd807ae863a10c9c491f331f42aeea6df",
+   "size": 128836,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:5a434b8b9d33b587de0bba1988c57e9f03f7594a68be6289868f80628aa5a497",
+   "size": 8269489,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  }
+ ],
+ "compressed_bytes": 74359772,
+ "cosign_signature_tag_present": false,
+ "inventory": {
+  "library_instances": [
+   {
+    "library": "openssl",
+    "version": "3.5.9",
+    "path": "usr/lib/libcrypto.so.3",
+    "path_class": "system-library",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.9",
+    "path": "usr/local/bin/node",
+    "path_class": "system-binary",
+    "implementation_marker": true,
+    "pq_markers": [
+     "Kyber_draft_hybrid",
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   }
+  ],
+  "pq_marker_files": [
+   {
+    "path": "usr/lib/libssl.so.3",
+    "pq_markers": [
+     "Kyber_draft_hybrid",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ]
+   }
+  ],
+  "os_packages": {
+   "apk:ca-certificates-bundle": "20261020-r0",
+   "apk:libcrypto3": "3.5.9-r0",
+   "apk:libssl3": "3.5.9-r0"
+  },
+  "python_packages": {},
+  "java": [],
+  "os_release": {
+   "ID": "alpine",
+   "VERSION_ID": "3.23.8",
+   "PRETTY_NAME": "Alpine Linux v3.23"
+  },
+  "private_key_hits": {
+   "other": 1,
+   "node-module": 5
+  },
+  "python_ssl_modules": [],
+  "scanner_version": 4,
+  "layer_file_counts": [
+   84,
+   2463,
+   16,
+   1,
+   2586,
+   1,
+   4735
+  ]
+ },
+ "scan_seconds": 4.2
+}

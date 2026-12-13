@@ -1,0 +1,108 @@
+{
+ "repository": "ollama/ollama",
+ "tag": "0.40.14",
+ "scanned_utc": "2026-12-09T11:54:17Z",
+ "index_digest": "sha256:ebaef4f4c5d93660e1f25f8ad085a112f51ccfb0e8458073e71793959dba91c9",
+ "ratelimit_remaining_after": null,
+ "attestations": null,
+ "manifest_digest": "sha256:bdf98cbc256dd2152d074bee07dc788745026eaa8a8667498a9a5cf237772ea4",
+ "config_created": "2026-11-03T06:37:47.223605435Z",
+ "env": [
+  "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+ ],
+ "layers": [
+  {
+   "digest": "sha256:7a48b8f0e5c73d0cc2a85b008978396aa19d253dc1b96fdb0b769ee6dcbeca4a",
+   "size": 29767612,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:72361324323545cf957bd2ab0e4c6b9e259770388f5aafda9419f5a5e5f41db5",
+   "size": 102388054,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:de78a6ef04068df8593f5cf656dceb5f32c3e24439d372988d99bedc260a1460",
+   "size": 16056059,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:2c0c796eb468fa521fc1aeeadc43d955084889fc50e86ed5336cf47e6139d1c8",
+   "size": 3246044825,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  }
+ ],
+ "compressed_bytes": 3394256550,
+ "cosign_signature_tag_present": false,
+ "inventory": {
+  "library_instances": [
+   {
+    "library": "go-crypto-tls",
+    "version": "go1.26.10",
+    "go_links_crypto_tls": true,
+    "path": "usr/bin/ollama",
+    "path_class": "system-binary",
+    "implementation_marker": false,
+    "pq_markers": [
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.0.13",
+    "path": "usr/bin/openssl",
+    "path_class": "system-binary",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.0.13",
+    "path": "usr/lib/x86_64-linux-gnu/libcrypto.so.3",
+    "path_class": "system-library",
+    "implementation_marker": true,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "gnutls",
+    "version": "3.8.3",
+    "path": "usr/lib/x86_64-linux-gnu/libgnutls.so.30.37.1",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   }
+  ],
+  "pq_marker_files": [],
+  "os_packages": {
+   "deb:ca-certificates": "20260816ubuntu0.24.04.1",
+   "deb:libgcrypt20": "1.10.3-2ubuntu0.2",
+   "deb:libgnutls30t64": "3.8.3-1.1ubuntu3.6",
+   "deb:libssl3t64": "3.0.13-0ubuntu3.16",
+   "deb:openssl": "3.0.13-0ubuntu3.16"
+  },
+  "python_packages": {},
+  "java": [],
+  "os_release": {
+   "PRETTY_NAME": "Ubuntu 24.04.5 LTS",
+   "VERSION_ID": "24.04",
+   "ID": "ubuntu"
+  },
+  "private_key_hits": {},
+  "python_ssl_modules": [],
+  "scanner_version": 4,
+  "layer_file_counts": [
+   2585,
+   602,
+   1,
+   5316
+  ]
+ },
+ "scan_seconds": 61.6
+}

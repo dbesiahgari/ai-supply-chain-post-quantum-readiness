@@ -1,0 +1,144 @@
+{
+ "image_t0": {
+  "repository": "pytorch/pytorch",
+  "tag": "latest",
+  "digest": "sha256:11691e035a3651d25a87116b4f6adc113a27a29d8f5a6a583f8569e0ee5ff897",
+  "pushed": "2024-02-22",
+  "level": "T0",
+  "system_openssl": "3.0.2",
+  "python_ssl_openssl": "3.0.13",
+  "instances": [
+   {
+    "family": "gnutls",
+    "version": "3.6.15",
+    "status": "none",
+    "files": 2
+   },
+   {
+    "family": "gnutls",
+    "version": "3.7.3",
+    "status": "none",
+    "files": 1
+   },
+   {
+    "family": "openssl",
+    "version": "3.0.13",
+    "status": "none",
+    "files": 2
+   },
+   {
+    "family": "openssl",
+    "version": "3.0.2",
+    "status": "none",
+    "files": 1
+   }
+  ]
+ },
+ "image_t2": {
+  "repository": "vllm/vllm-openai",
+  "tag": "v0.27.0-ubuntu2404",
+  "digest": "sha256:489d47af6fc9f787a271069a291559391bab75cc422b307f82844a5490c1849f",
+  "pushed": "2026-08-10",
+  "level": "T2",
+  "system_openssl": "3.0.13",
+  "python_ssl_openssl": "3.0.13",
+  "instances": [
+   {
+    "family": "aws-lc",
+    "version": "5.0.0",
+    "status": "compiled-in",
+    "files": 1
+   },
+   {
+    "family": "boringssl",
+    "version": "",
+    "status": "compiled-in",
+    "files": 1
+   },
+   {
+    "family": "boringssl",
+    "version": "",
+    "status": "draft-hybrid",
+    "files": 1
+   },
+   {
+    "family": "gnutls",
+    "version": "3.8.3",
+    "status": "none",
+    "files": 1
+   },
+   {
+    "family": "go",
+    "version": "go1.25.9",
+    "status": "default-hybrid",
+    "files": 4
+   },
+   {
+    "family": "mbedtls",
+    "version": "2.28.8",
+    "status": "none",
+    "files": 1
+   },
+   {
+    "family": "openssl",
+    "version": "3.0.13",
+    "status": "none",
+    "files": 1
+   },
+   {
+    "family": "openssl",
+    "version": "3.5.0",
+    "status": "default-hybrid",
+    "files": 2
+   },
+   {
+    "family": "openssl",
+    "version": "3.5.5",
+    "status": "default-hybrid",
+    "files": 1
+   },
+   {
+    "family": "rustls/aws-lc-rs",
+    "version": "0.23.37",
+    "status": "default-hybrid",
+    "files": 1
+   },
+   {
+    "family": "rustls/aws-lc-rs",
+    "version": "0.23.42",
+    "status": "default-hybrid",
+    "files": 1
+   },
+   {
+    "family": "rustls/ring",
+    "version": "0.23.27",
+    "status": "none",
+    "files": 1
+   },
+   {
+    "family": "rustls/ring",
+    "version": "0.23.36",
+    "status": "none",
+    "files": 1
+   }
+  ]
+ },
+ "hf_r3": {
+  "id": "HoldChorus/chorus-flash",
+  "path": "slices.json.sig",
+  "format": "raw_signature",
+  "algorithm": "ML-DSA (by length)"
+ },
+ "hf_r2": {
+  "id": "mbestavros/merlinite-signature-testing",
+  "path": "merlinite-7b-lab-Q4_K_M.gguf.sigstore.json",
+  "format": "sigstore_bundle",
+  "algorithm": "ECDSA-P256",
+  "has_tlog": true
+ },
+ "hf_candidate_rejected": {
+  "id": "Sam199834/lobe_bin_model",
+  "path": "signature.json",
+  "name_rule": "signature_named_json"
+ }
+}

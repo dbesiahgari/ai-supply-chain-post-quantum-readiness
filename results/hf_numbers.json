@@ -1,0 +1,174 @@
+{
+ "census_models": 3312316,
+ "census_downloads_30d": 2871427756,
+ "census_cutoff_utc": "2026-12-09T08:22:48Z",
+ "signature_candidate_files": 20041,
+ "signature_candidate_repos": 7088,
+ "signature_candidates_not_fetchable": 497,
+ "signature_candidates_not_fetchable_repos": 148,
+ "confirmed_signature_files": 6934,
+ "confirmed_signature_repos": 3099,
+ "confirmed_signature_authors": 222,
+ "name_rule_precision_overall": 0.3547891936144085,
+ "length_only_files": 269,
+ "length_only_repos": 125,
+ "length_only_raw_files": 266,
+ "length_only_der_files": 3,
+ "pq_by_length_files": 1,
+ "pq_signature_files": 0,
+ "pq_signature_repos": 0,
+ "sigstore_bundle_files": 868,
+ "sigstore_bundle_repos": 321,
+ "sigstore_with_tlog_files": 542,
+ "top_author_share_of_signed_repos": 0.8180058083252663,
+ "top_author": "Thireus",
+ "top3_author_share_of_signed_repos": 0.8718941594062601,
+ "checksum_sample_fetched": 935,
+ "checksum_sample_with_digest": 935,
+ "checksum_sample_kinds": {
+  "sha256": 749,
+  "md5": 185,
+  "sha512": 1
+ },
+ "checksum_sample_name_md5_content_md5": 184,
+ "checksum_sample_name_md5": 184,
+ "levels": {
+  "R0": {
+   "repos": 3289430,
+   "share_repos": 0.9930906350722576,
+   "share_downloads": 0.978444929401177
+  },
+  "R1": {
+   "repos": 19787,
+   "share_repos": 0.0059737657880467926,
+   "share_downloads": 0.018630842753475145
+  },
+  "R2": {
+   "repos": 3099,
+   "share_repos": 0.0009355991396956088,
+   "share_downloads": 0.0029242278453478878
+  },
+  "R3": {
+   "repos": 0,
+   "share_repos": 0.0,
+   "share_downloads": 0.0
+  }
+ },
+ "signed_repo_share": 0.0009355991396956088,
+ "signed_download_share": 0.0029242278453478878,
+ "checksum_repo_share": 0.006000031397970483,
+ "publisher_crypto_repo_share": 0.0069093649277424014,
+ "signed_excluding_top_author": 564,
+ "format_shares": {
+  "safetensors": 0.5350558340448194,
+  "pytorch_pickle": 0.3200639673267889,
+  "pickle_other": 0.0515298057310957,
+  "gguf": 0.06943872504918008,
+  "onnx": 0.020950597708672723,
+  "keras_h5": 0.010144261598229154,
+  "tensorflow_savedmodel": 0.0023874533709947964,
+  "tflite": 0.0007991387295173528,
+  "flax_msgpack": 0.0034800423631078676,
+  "numpy": 0.005878666165909291,
+  "coreml": 0.000667206872774216
+ },
+ "pickle_any_share": 0.3620617718840835,
+ "safetensors_only_share": 0.3476223283044251,
+ "key_or_cert_by_name_repos": 800,
+ "licence_none_share": 0.6195480745194601,
+ "model_age": {
+  "download_share_age_ge_1y": 0.6811785467744849,
+  "download_share_age_ge_2y": 0.4793899000675398,
+  "download_share_age_ge_3y": 0.3247511925213834,
+  "download_share_age_ge_4y": 0.22026449583431554,
+  "download_weighted_median_age_years": 1.8042436687200547,
+  "download_weighted_p75_age_years": 3.5017111567419574,
+  "oldest_createdAt_in_census": "2022-03-02 23:29:04+00:00",
+  "note": "createdAt starts at the Hub's 2022-03-02 migration for older models, so ages are lower bounds"
+ },
+ "sample": {
+  "drawn": 2400,
+  "usable": 2400,
+  "content_scanned": 2371,
+  "fetch_outcomes": {
+   "ok": 2371,
+   "gated_metadata_only": 29
+  },
+  "has_lfs": [
+   0.8219948376000358,
+   0.801032375186307,
+   0.8429573000137646
+  ],
+  "all_lfs_files_have_sha256_among_has_lfs": 1.0,
+  "has_xet": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pem_hit": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pem_hit_repos_unweighted": 0,
+  "pem_headers_total_unweighted": 0,
+  "text_files_scanned": 24129,
+  "safetensors_headers_read": 1231,
+  "safetensors_metadata_nonempty": [
+   0.8950645461707146,
+   0.8691355507355085,
+   0.9209935416059207
+  ],
+  "safetensors_metadata_hash_or_signature_key": [
+   0.14694612562438897,
+   0.1102959022055611,
+   0.18359634904321684
+  ],
+  "safetensors_metadata_keys_top": {
+   "format": 988,
+   "": 175,
+   "sshs_legacy_hash": 68,
+   "sshs_model_hash": 68,
+   "ss_output_name": 64,
+   "ss_base_model_version": 62,
+   "ss_tag_frequency": 54,
+   "ss_network_module": 39,
+   "ss_network_alpha": 38,
+   "ss_network_dim": 38
+  }
+ },
+ "xet_enabled": {
+  "checked": 2400,
+  "share": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "by_tier": {
+   "0": [
+    400,
+    400
+   ],
+   "1-9": [
+    400,
+    400
+   ],
+   "10-99": [
+    400,
+    400
+   ],
+   "100-999": [
+    400,
+    400
+   ],
+   "1k-99k": [
+    400,
+    400
+   ],
+   ">=100k": [
+    400,
+    400
+   ]
+  }
+ }
+}

@@ -1,0 +1,37 @@
+path,truth_signature,truth_family,name_rule_hit,confirmed,detected_algorithm,family_ok,note
+model-ecp256/model.sig,True,ECDSA,True,True,ECDSA-P256,True,sigstore bundle with certificate
+model-ecp256/weights.safetensors.sigstore.json,True,ECDSA,True,True,ECDSA-P256,True,
+model-rsa/model.sig,True,RSA,True,True,RSA,True,sigstore bundle with certificate
+model-rsa/weights.safetensors.sigstore.json,True,RSA,True,True,RSA,True,
+model-ed25519/model.sig,True,EdDSA,True,True,Ed25519,True,sigstore bundle with certificate
+model-ed25519/weights.safetensors.sigstore.json,True,EdDSA,True,True,Ed25519,True,
+model-mldsa65/model.sig,True,ML-DSA,True,True,ML-DSA-65,True,sigstore bundle with certificate
+model-mldsa65/weights.safetensors.sigstore.json,True,ML-DSA,True,True,ML-DSA-65,True,
+model-slhdsa/model.sig,True,SLH-DSA,True,True,SLH-DSA,True,sigstore bundle with certificate
+model-slhdsa/weights.safetensors.sigstore.json,True,SLH-DSA,True,True,SLH-DSA,True,
+model-key/model.sig,True,unknown,True,True,public-key (hint present; algorithm not in bundle),True,"sigstore bundle, public-key method"
+model-dsse/lineage.intoto.jsonl,True,unknown,True,True,unknown (key not in envelope),True,DSSE envelope
+model-pgp/model.safetensors.sig,True,RSA,True,True,RSA,True,
+model-pgp/model.safetensors.asc,True,RSA,True,True,RSA,True,
+model-pgp-ed/model.gguf.sig,True,EdDSA,True,True,EdDSA-legacy,True,
+model-pgp-ed/model.gguf.asc,True,EdDSA,True,True,EdDSA-legacy,True,
+model-cms/SHA256SUMS.p7s,True,RSA,True,True,RSA,True,
+model-raw/model.bin.sig,True,RSA,True,True,RSA (by length),True,raw RSA-2048 signature
+model-raw/cosign.sig,True,ECDSA,True,True,ECDSA-P256 (by length),True,base64 DER ECDSA (cosign)
+model-raw/ed.sig,True,EdDSA,True,True,Ed25519 or ECDSA raw (by length),True,"raw Ed25519, 64 bytes"
+model-raw/mldsa.sig,True,ML-DSA,True,True,ML-DSA (by length),True,raw ML-DSA-65
+model-raw/slhdsa.sig,True,SLH-DSA,True,True,SLH-DSA (by length),True,raw SLH-DSA-SHA2-128s
+model-minisign/app.minisig.sig,True,EdDSA,True,True,Ed25519,True,minisign text
+model-tauri/app.AppImage.sig,True,EdDSA,True,True,Ed25519,True,minisign wrapped in base64
+model-unusual/signature.bin,True,RSA,False,False,,,signature under a name the rule does not match
+model-unusual/model.cosign.bundle,True,ECDSA,False,False,,,sigstore bundle under a name the rule does not match
+run-1/provenance.json,False,,True,False,,,experiment metadata
+signatures.json,False,,True,False,,,
+signature.json,False,,True,False,,,
+ecg/101.asc,False,,True,False,,,numeric data in .asc
+random/odd.sig,False,,True,False,,,"random bytes, 300"
+random/rsa_sized.sig,False,,True,True,RSA (by length),,random bytes of RSA-2048 signature size (known blind spot)
+src/sigmoid.py,False,,False,False,,,name decoy
+SHA256SUMS,False,checksum:sha256,True,,sha256,True,checksum manifest
+weights.md5,False,checksum:md5,True,,md5,True,checksum manifest
+checksums.txt,False,checksum:no_hex_digest,True,,no_hex_digest,True,checksum manifest

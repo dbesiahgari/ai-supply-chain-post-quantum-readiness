@@ -1,0 +1,60 @@
+{
+ "repository": "scaleway/cli",
+ "tag": "latest",
+ "scanned_utc": "2026-12-09T10:42:01Z",
+ "index_digest": "sha256:60eb035da9d67616f806476f1fe858c2aec4c0e0c809c96bf64ca4c545cc65f9",
+ "ratelimit_remaining_after": "87;w=3600",
+ "attestations": null,
+ "manifest_digest": "sha256:17bc336fe43cb3b0ee994b251d6efb9229f0097c59377ecd8efb8f1acd239e2a",
+ "config_created": "2026-11-30T10:52:22.997384267Z",
+ "env": [
+  "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+ ],
+ "layers": [
+  {
+   "digest": "sha256:80696db7f1d5bd8198b4f120a35abeaaee42c348b111813a77875b4849f7cd60",
+   "size": 104531,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:e064cf55fc46b2a0149ea73257a91efffea09f7fb1efe2da2bf6f61e31a4ad92",
+   "size": 19475147,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  }
+ ],
+ "compressed_bytes": 19579678,
+ "cosign_signature_tag_present": false,
+ "inventory": {
+  "library_instances": [
+   {
+    "library": "go-crypto-tls",
+    "version": "go1.27.4",
+    "go_links_crypto_tls": true,
+    "path": "usr/bin/scw",
+    "path_class": "system-binary",
+    "implementation_marker": false,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   }
+  ],
+  "pq_marker_files": [],
+  "os_packages": {},
+  "python_packages": {},
+  "java": [],
+  "os_release": null,
+  "private_key_hits": {},
+  "python_ssl_modules": [],
+  "scanner_version": 4,
+  "layer_file_counts": [
+   1,
+   1
+  ]
+ },
+ "scan_seconds": 3.7
+}

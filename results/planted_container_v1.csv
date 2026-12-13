@@ -1,0 +1,33 @@
+path,family,version,present,pq_marker_expect,go_tls_expect,note,detected,detected_version,family_ok,version_ok,pq_marker_ok,go_tls_ok
+usr/lib/planted/v3.16/libcrypto.so.1.1,openssl,1.1.1w,True,,,,True,1.1.1w,True,True,,
+usr/lib/planted/v3.16/libcrypto.so.3,openssl,3.0.11,True,,,,True,3.0.11,True,True,,
+usr/lib/planted/v3.19/libcrypto.so.3,openssl,3.1.8,True,,,,True,3.1.8,True,True,,
+usr/lib/planted/v3.21/libcrypto.so.3,openssl,3.3.7,True,,,,True,3.3.7,True,True,,
+usr/lib/planted/v3.21/libssl.so.3,openssl-libssl,3.3.7,True,False,,libssl carries the TLS group table,True,,,,True,
+usr/lib/planted/v3.23/libcrypto.so.3,openssl,3.5.10,True,,,,True,3.5.10,True,True,,
+usr/lib/planted/v3.23/libssl.so.3,openssl-libssl,3.5.10,True,True,,libssl carries the TLS group table,True,,,,True,
+usr/lib/planted/v3.16/libgnutls.so.30.34.1,gnutls,3.7.7,True,,,,True,3.7.7,True,True,,
+usr/lib/planted/v3.23/libgnutls.so.30.43.0,gnutls,3.8.14,True,,,,True,3.8.14,True,True,,
+usr/lib/planted/v3.19/libnss3.so.99,nss,3.99,True,,,,False,,False,,,
+usr/lib/planted/v3.23/libnss3.so.123,nss,3.123.1,True,,,,False,,False,,,
+usr/lib/planted/v3.16/libmbedcrypto.so.2.28.8,mbedtls,2.28.8,True,,,,True,2.28.8,True,True,,
+usr/lib/planted/v3.23/libmbedcrypto.so.3.6.8,mbedtls,3.6.8,True,,,,True,3.6.8,True,True,,
+usr/lib/planted/v3.23/libwolfssl.so.44.2.0,wolfssl,5.9.1,True,,,,False,,False,,,
+opt/app/libhidden.so,openssl,3.5.10,True,,,renamed library,True,3.5.10,True,True,,
+usr/lib/removed/libcrypto.so.3,openssl,3.0.11,False,,,removed by whiteout in layer 2,False,,True,,,
+opt/vendor/lib/libcrypto.so.3,openssl,3.1.8,False,,,hidden by opaque whiteout in layer 2,False,,True,,,
+usr/lib/overwritten/libcrypto.so.3,openssl,3.3.7,False,,,overwritten by a text file in layer 2,False,,True,,,
+usr/share/doc/README.txt,openssl,3.5.0,False,,,text decoy (not an ELF file),False,,True,,,
+usr/local/go1.22.12/bin/go,go-crypto-tls,go1.22.12,True,none,True,,True,go1.22.12,True,True,True,True
+usr/local/go1.22.12/bin/gofmt,go-crypto-tls,go1.22.12,True,none,False,Go binary without crypto/tls,True,go1.22.12,True,True,True,True
+usr/local/go1.23.12/bin/go,go-crypto-tls,go1.23.12,True,Kyber_draft_hybrid,True,,True,go1.23.12,True,True,True,True
+usr/local/go1.23.12/bin/gofmt,go-crypto-tls,go1.23.12,True,none,False,Go binary without crypto/tls,True,go1.23.12,True,True,True,True
+usr/local/go1.24.13/bin/go,go-crypto-tls,go1.24.13,True,X25519MLKEM768,True,,True,go1.24.13,True,True,True,True
+usr/local/go1.24.13/bin/gofmt,go-crypto-tls,go1.24.13,True,none,False,Go binary without crypto/tls,True,go1.24.13,True,True,True,True
+usr/local/node-v20.19.0/bin/node,openssl,3.0.15,True,,,OpenSSL statically linked in Node.js v20.19.0 (nodejs.org index: 3.0.15+quic),True,3.0.15,True,True,,
+usr/local/node-v24.24.0/bin/node,openssl,3.5.10,True,,,OpenSSL statically linked in Node.js v24.24.0 (nodejs.org index: 3.5.10),True,3.5.10,True,True,,
+usr/lib/python3/site-packages/cryptography-42.0.8/_rust.abi3.so,openssl,3.2.2,True,,,OpenSSL static in cryptography-42.0.8-cp37-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl,True,3.2.2,True,True,,
+usr/lib/python3/site-packages/cryptography-45.0.7/_rust.abi3.so,openssl,3.5.2,True,,,OpenSSL static in cryptography-45.0.7-cp311-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl,True,3.5.2,True,True,,
+usr/lib/python3/site-packages/grpcio-1.68.1/cygrpc.so,boringssl,,True,,,BoringSSL static in grpcio-1.68.1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl,False,,False,,,
+usr/local/uv-0.4.30/uv,rust-rustls,0.23.16,True,,,rustls with ring provider (uv Cargo.lock),True,0.23.16,True,True,,
+usr/local/uv-0.9.0/uv,rust-rustls,0.23.29,True,,,rustls with ring provider (uv Cargo.lock),True,0.23.29,True,True,,

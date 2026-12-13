@@ -1,0 +1,9 @@
+{
+ "lab_image_id": "sha256:3f33828b309e6a0858c317260b2494346c0666b1176b60b0580c7d9daa4cc603",
+ "host_python_openssl": "OpenSSL 3.0.16 11 Feb 2025",
+ "servers": 11,
+ "labels_correct": 11,
+ "prefers_hybrid_checked": 5,
+ "prefers_hybrid_correct": 5,
+ "run_utc": "2026-12-09T15:07:30Z"
+}

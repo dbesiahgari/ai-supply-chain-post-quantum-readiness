@@ -1,0 +1,239 @@
+{
+ "repository": "qdrant/qdrant",
+ "tag": "latest",
+ "scanned_utc": "2026-12-09T10:33:53Z",
+ "index_digest": "sha256:688a2aad51c5d5321b475f797ba54d706c712988b80a20d4a56bc70b321f3649",
+ "ratelimit_remaining_after": "91;w=3600",
+ "attestations": null,
+ "manifest_digest": "sha256:8429213d813aadfb69405529ed613147837a092610f25f73624403b5bc929182",
+ "config_created": "2026-12-01T11:56:54.597340184Z",
+ "env": [
+  "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+ ],
+ "layers": [
+  {
+   "digest": "sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861",
+   "size": 29842182,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:e759cd13815900f2d147e6180cfdedec5d72359ce37e0f7f7b6faa1d1ab76fec",
+   "size": 874370,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+   "size": 32,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+   "size": 32,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+   "size": 32,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+   "size": 32,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+   "size": 32,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:5d78db884261e69ad7d8c5125db946b94ec37b5970bb7379a8a325d4e5df83f1",
+   "size": 36477808,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:daad4568c0f7b2942bab5639d15c4b1222c3725346abfaf9646e908bd894703b",
+   "size": 88295,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:6f48ebc2b9a106c6a6b02b7c022a0067a29806702d28e6439d43db6a7a104684",
+   "size": 9444,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:f4c2ca0d42dedd4cdbe6e5ea9ae822860102cf0af3d3fb56e16c25e3cc934506",
+   "size": 912,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:709d7d2d514609c6c847a4c8537618b12801806be524acc18b793444f63f0bbc",
+   "size": 7115065,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+   "size": 32,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  }
+ ],
+ "compressed_bytes": 74408268,
+ "cosign_signature_tag_present": true,
+ "inventory": {
+  "library_instances": [
+   {
+    "library": "rust-rustls",
+    "version": "0.23.46",
+    "path": "qdrant/qdrant",
+    "path_class": "other",
+    "implementation_marker": true,
+    "pq_markers": [
+     "MLKEM_standalone_group",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "rustls": [
+      "0.23.46"
+     ],
+     "aws-lc-rs": [
+      "1.18.1"
+     ],
+     "ring": [
+      "0.17.14"
+     ],
+     "hyper-rustls": [
+      "0.27.7"
+     ],
+     "tokio-rustls": [
+      "0.26.4"
+     ]
+    }
+   },
+   {
+    "library": "rust-aws-lc-rs",
+    "version": "1.18.1",
+    "path": "qdrant/qdrant",
+    "path_class": "other",
+    "implementation_marker": true,
+    "pq_markers": [
+     "MLKEM_standalone_group",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "rustls": [
+      "0.23.46"
+     ],
+     "aws-lc-rs": [
+      "1.18.1"
+     ],
+     "ring": [
+      "0.17.14"
+     ],
+     "hyper-rustls": [
+      "0.27.7"
+     ],
+     "tokio-rustls": [
+      "0.26.4"
+     ]
+    }
+   },
+   {
+    "library": "rust-ring",
+    "version": "0.17.14",
+    "path": "qdrant/qdrant",
+    "path_class": "other",
+    "implementation_marker": true,
+    "pq_markers": [
+     "MLKEM_standalone_group",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "rustls": [
+      "0.23.46"
+     ],
+     "aws-lc-rs": [
+      "1.18.1"
+     ],
+     "ring": [
+      "0.17.14"
+     ],
+     "hyper-rustls": [
+      "0.27.7"
+     ],
+     "tokio-rustls": [
+      "0.26.4"
+     ]
+    }
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.9",
+    "path": "usr/bin/openssl",
+    "path_class": "system-binary",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.9",
+    "path": "usr/lib/x86_64-linux-gnu/libcrypto.so.3",
+    "path_class": "system-library",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   }
+  ],
+  "pq_marker_files": [
+   {
+    "path": "usr/lib/x86_64-linux-gnu/libssl.so.3",
+    "pq_markers": [
+     "Kyber_draft_hybrid",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ]
+   }
+  ],
+  "os_packages": {
+   "deb:ca-certificates": "20250419+deb13u1",
+   "deb:libssl3t64": "3.5.9-1~deb13u1",
+   "deb:openssl": "3.5.9-1~deb13u1"
+  },
+  "python_packages": {},
+  "java": [],
+  "os_release": {
+   "PRETTY_NAME": "Debian GNU/Linux 13 (trixie)",
+   "VERSION_ID": "13",
+   "ID": "debian"
+  },
+  "private_key_hits": {},
+  "python_ssl_modules": [],
+  "scanner_version": 4,
+  "layer_file_counts": [
+   2677,
+   193,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   1,
+   4,
+   1,
+   226,
+   0
+  ]
+ },
+ "scan_seconds": 2.4
+}

@@ -1,0 +1,96 @@
+{
+ "container": {
+  "boringssl": {
+   "tp": 0,
+   "fn": 1,
+   "fp": 0,
+   "tn": 0,
+   "version_correct": "0/0",
+   "pq_marker_correct": "0/0",
+   "go_crypto_tls_flag_correct": ""
+  },
+  "gnutls": {
+   "tp": 2,
+   "fn": 0,
+   "fp": 0,
+   "tn": 0,
+   "version_correct": "2/2",
+   "pq_marker_correct": "0/0",
+   "go_crypto_tls_flag_correct": ""
+  },
+  "go-crypto-tls": {
+   "tp": 6,
+   "fn": 0,
+   "fp": 0,
+   "tn": 0,
+   "version_correct": "6/6",
+   "pq_marker_correct": "6/6",
+   "go_crypto_tls_flag_correct": "6/6"
+  },
+  "mbedtls": {
+   "tp": 2,
+   "fn": 0,
+   "fp": 0,
+   "tn": 0,
+   "version_correct": "2/2",
+   "pq_marker_correct": "0/0",
+   "go_crypto_tls_flag_correct": ""
+  },
+  "nss": {
+   "tp": 0,
+   "fn": 2,
+   "fp": 0,
+   "tn": 0,
+   "version_correct": "0/0",
+   "pq_marker_correct": "0/0",
+   "go_crypto_tls_flag_correct": ""
+  },
+  "openssl": {
+   "tp": 10,
+   "fn": 0,
+   "fp": 0,
+   "tn": 4,
+   "version_correct": "10/10",
+   "pq_marker_correct": "0/0",
+   "go_crypto_tls_flag_correct": ""
+  },
+  "openssl-libssl": {
+   "tp": 2,
+   "fn": 0,
+   "fp": 0,
+   "tn": 0,
+   "version_correct": "0/0",
+   "pq_marker_correct": "2/2",
+   "go_crypto_tls_flag_correct": ""
+  },
+  "rust-rustls": {
+   "tp": 2,
+   "fn": 0,
+   "fp": 0,
+   "tn": 0,
+   "version_correct": "2/2",
+   "pq_marker_correct": "0/0",
+   "go_crypto_tls_flag_correct": ""
+  },
+  "wolfssl": {
+   "tp": 0,
+   "fn": 1,
+   "fp": 0,
+   "tn": 0,
+   "version_correct": "0/0",
+   "pq_marker_correct": "0/0",
+   "go_crypto_tls_flag_correct": ""
+  }
+ },
+ "hf": {
+  "signature_tp": 24,
+  "signature_fn": 2,
+  "signature_fp": 1,
+  "signature_tn": 6,
+  "name_rule_recall": "24/26",
+  "family_correct_among_confirmed": "24/24",
+  "checksum_rows_correct": "3/3"
+ },
+ "private_key_headers_expected": 3,
+ "private_key_headers_found": 3
+}

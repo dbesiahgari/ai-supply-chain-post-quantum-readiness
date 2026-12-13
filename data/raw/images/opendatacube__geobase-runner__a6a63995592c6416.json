@@ -1,0 +1,128 @@
+{
+ "repository": "opendatacube/geobase-runner",
+ "tag": "latest",
+ "scanned_utc": "2026-12-09T11:12:18Z",
+ "index_digest": "sha256:a6a63995592c64163f02431ea04274426f0bdf87bf6c8e3e410db1c8e379fefb",
+ "ratelimit_remaining_after": null,
+ "attestations": null,
+ "manifest_digest": "sha256:a6a63995592c64163f02431ea04274426f0bdf87bf6c8e3e410db1c8e379fefb",
+ "config_created": "2021-09-27T02:35:16.302495783Z",
+ "env": [
+  "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+ ],
+ "layers": [
+  {
+   "digest": "sha256:35807b77a593c1147d13dc926a91dcc3015616ff7307cc30442c5a8e07546283",
+   "size": 28570074,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:99bd7532d2e60abe88ce8f2c655543c70f013c7e0d7639d50c2f6d9a25b1d15c",
+   "size": 31541568,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:f8e71e9b1a770f263093aaf63cf77f1abbe3b5d9fc6638e37679bdbefd215fbe",
+   "size": 40040720,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:70407fad7133832c09970e2f9080f01070869f1bba2a66456222f4bdadb3fda7",
+   "size": 13415764,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+   "size": 32,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  }
+ ],
+ "compressed_bytes": 113568158,
+ "cosign_signature_tag_present": false,
+ "inventory": {
+  "library_instances": [
+   {
+    "library": "openssl",
+    "version": "1.1.1f",
+    "path": "usr/bin/openssl",
+    "path_class": "system-binary",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "1.1.1f",
+    "path": "usr/lib/x86_64-linux-gnu/libcrypto.so.1.1",
+    "path_class": "system-library",
+    "implementation_marker": true,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "gnutls",
+    "version": "3.6.13",
+    "path": "usr/lib/x86_64-linux-gnu/libgnutls.so.30.27.0",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "1.1.1f",
+    "path": "usr/lib/x86_64-linux-gnu/libssh.so.4.8.4",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "1.1.1f",
+    "path": "usr/lib/x86_64-linux-gnu/libssl.so.1.1",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   }
+  ],
+  "pq_marker_files": [],
+  "os_packages": {
+   "deb:ca-certificates": "20210119~20.04.2",
+   "deb:libgcrypt20": "1.8.5-5ubuntu1",
+   "deb:libgnutls30": "3.6.13-2ubuntu1.6",
+   "deb:libssl1.1": "1.1.1f-1ubuntu2.8",
+   "deb:openssl": "1.1.1f-1ubuntu2.8"
+  },
+  "python_packages": {},
+  "java": [],
+  "os_release": {
+   "ID": "ubuntu",
+   "PRETTY_NAME": "Ubuntu 20.04.3 LTS",
+   "VERSION_ID": "20.04"
+  },
+  "private_key_hits": {},
+  "python_ssl_modules": [
+   {
+    "path": "usr/lib/python3.8/lib-dynload/_ssl.cpython-38-x86_64-linux-gnu.so",
+    "needed": [
+     "libssl.so.1.1",
+     "libcrypto.so.1.1",
+     "libpthread.so.0",
+     "libc.so.6"
+    ],
+    "runpath": []
+   }
+  ],
+  "scanner_version": 4,
+  "layer_file_counts": [
+   2500,
+   3845,
+   1811,
+   269,
+   0
+  ]
+ },
+ "scan_seconds": 2.2
+}

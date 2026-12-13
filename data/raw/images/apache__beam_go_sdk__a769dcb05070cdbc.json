@@ -1,0 +1,75 @@
+{
+ "repository": "apache/beam_go_sdk",
+ "tag": "latest",
+ "scanned_utc": "2026-12-09T10:50:24Z",
+ "index_digest": "sha256:6290be71b91b975153ed86ffe7e05f3d36376c3e46ece68ea08de366fba17fab",
+ "ratelimit_remaining_after": null,
+ "attestations": null,
+ "manifest_digest": "sha256:a769dcb05070cdbcdbe3c1eecb056bad4681de7e7876a404c4be41487a1da456",
+ "config_created": "2026-11-13T15:32:46.285659567Z",
+ "env": [
+  "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+ ],
+ "layers": [
+  {
+   "digest": "sha256:64affc823a3c7ceed44be0cd3674f129818ab25a16a37e7b410b9fc09c270e92",
+   "size": 4550614,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+zstd"
+  },
+  {
+   "digest": "sha256:7913b9ab3c0e325233da7337155828e45ea55b814bc1157270e9f9d3ae490936",
+   "size": 21204060,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+zstd"
+  },
+  {
+   "digest": "sha256:0b559d6db4a1dca5a3cb37e758be41bd98aa8ade3308e4768db28dd057680b28",
+   "size": 6692,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+zstd"
+  },
+  {
+   "digest": "sha256:d89405f546d0e5b77475fcc3e9541414341183994ef692cbf0979b6ff30290a2",
+   "size": 12371,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+zstd"
+  }
+ ],
+ "compressed_bytes": 25773737,
+ "cosign_signature_tag_present": false,
+ "inventory": {
+  "library_instances": [
+   {
+    "library": "go-crypto-tls",
+    "version": "go1.26.2",
+    "go_links_crypto_tls": true,
+    "path": "opt/apache/beam/boot",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   }
+  ],
+  "pq_marker_files": [],
+  "os_packages": {},
+  "python_packages": {},
+  "java": [],
+  "os_release": {
+   "PRETTY_NAME": "Distroless",
+   "ID": "debian",
+   "VERSION_ID": "13"
+  },
+  "private_key_hits": {},
+  "python_ssl_modules": [],
+  "scanner_version": 4,
+  "layer_file_counts": [
+   1247,
+   1,
+   2,
+   52
+  ]
+ },
+ "scan_seconds": 1.9
+}

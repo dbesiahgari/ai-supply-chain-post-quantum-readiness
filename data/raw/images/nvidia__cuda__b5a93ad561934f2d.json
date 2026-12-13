@@ -1,0 +1,173 @@
+{
+ "repository": "nvidia/cuda",
+ "tag": "13.5.0-runtime-suse16",
+ "scanned_utc": "2026-12-09T12:30:42Z",
+ "index_digest": "sha256:2e38227a430def3c861fdf9a612a515d9c410c38eb0e1dd316be92d528051c7c",
+ "ratelimit_remaining_after": "88;w=3600",
+ "attestations": null,
+ "manifest_digest": "sha256:b5a93ad561934f2d766afc9194a0632385fa57f4ee64e360e7752b2ac859e81f",
+ "config_created": "2026-11-04T17:50:49.964340843Z",
+ "env": [
+  "PATH=/usr/local/nvidia/bin:/usr/local/cuda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+  "CUDA_VERSION=13.5.0"
+ ],
+ "layers": [
+  {
+   "digest": "sha256:6f81540c77243dd92a8b118405863e6e7eab0218bcf1f1846a4cad06dfb3150a",
+   "size": 42408491,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:c409e71e65c842b370fb849212fad865048cf3eb1aecd63b498cafd45d959261",
+   "size": 78600055,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:789a1e762ee4edbd1692ebecc9e95284141931096a5315b95644a53d13c4aeb7",
+   "size": 308,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+   "size": 32,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:77ae5e8b892efcba2d22ce37540a0af2a0278ab90514ab001a91f6934e4e456a",
+   "size": 171745963,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:071a4af0658f37d8d41942941ec93f38421dbe908ee71ee46b94f2878116357d",
+   "size": 182,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:61913d361b867bde8133062f6d92f1e9aab0e033e9fbf0fff656d484b2639dce",
+   "size": 6886,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:0a2ab610291cbe9d51f303944922bac46dd4b2ba9ed06c72fbbffceb71624798",
+   "size": 1758002031,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:b32bd233a71b6a6994db159c76fb1ebf7f4c4bf1e8d18911666baad2f92ce66d",
+   "size": 1687,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:e99113e53b0662c1c87e847412041feb6c94a139aa1563e8f67d4a03e7c63819",
+   "size": 1525,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  }
+ ],
+ "compressed_bytes": 2050767160,
+ "cosign_signature_tag_present": false,
+ "inventory": {
+  "library_instances": [
+   {
+    "library": "openssl",
+    "version": "3.5.0",
+    "path": "usr/bin/openssl",
+    "path_class": "system-binary",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.0",
+    "path": "usr/lib64/libcrypto.so.3.5.0",
+    "path_class": "system-library",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.0",
+    "path": "usr/lib64/libssh.so.4.10.5",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   }
+  ],
+  "pq_marker_files": [
+   {
+    "path": "usr/lib64/libssl.so.3.5.0",
+    "pq_markers": [
+     "Kyber_draft_hybrid",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ]
+   },
+   {
+    "path": "usr/lib64/ossl-modules/fips.so",
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ]
+   },
+   {
+    "path": "usr/local/cuda-13.5/targets/x86_64-linux/lib/libnvJitLink.so.13.5.37",
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ]
+   },
+   {
+    "path": "usr/local/cuda-13.5/targets/x86_64-linux/lib/libnvrtc.so.13.5.37",
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ]
+   }
+  ],
+  "os_packages": {},
+  "python_packages": {},
+  "java": [],
+  "os_release": {
+   "ID": "opensuse-leap",
+   "VERSION_ID": "16.0",
+   "PRETTY_NAME": "openSUSE Leap 16.0"
+  },
+  "private_key_hits": {},
+  "python_ssl_modules": [],
+  "scanner_version": 4,
+  "layer_file_counts": [
+   2349,
+   3447,
+   1,
+   0,
+   22,
+   1,
+   1,
+   108,
+   7,
+   1
+  ]
+ },
+ "scan_seconds": 22.9
+}

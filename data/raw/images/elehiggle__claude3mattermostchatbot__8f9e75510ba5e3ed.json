@@ -1,0 +1,252 @@
+{
+ "repository": "elehiggle/claude3mattermostchatbot",
+ "tag": "latest",
+ "scanned_utc": "2026-12-09T11:12:33Z",
+ "index_digest": "sha256:aa9ae97526b349e1a05417d997b084e8063455fe5804fe436ed358901e0ee683",
+ "ratelimit_remaining_after": "97;w=3600",
+ "attestations": null,
+ "manifest_digest": "sha256:8f9e75510ba5e3ed0a89cec249361953399e20d354fad3771724ce2f7e4d220b",
+ "config_created": "2025-03-13T13:57:07.362696941Z",
+ "env": [
+  "PATH=/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+  "PYTHON_VERSION=3.12.8"
+ ],
+ "layers": [
+  {
+   "digest": "sha256:c29f5b76f736a8b555fd191c48d6581bb918bcd605a7cbcc76205dd6acff3260",
+   "size": 28212303,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:098e41244522393883cbb93f62147db2c32f26de2185e5db78284907a6b85a9e",
+   "size": 3511569,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:4e22988d3ed333790f3231e5e3c87c57623c492221db601eebc5f5c2e41b37b0",
+   "size": 13648868,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:260bd0d7f5c096e7d750ac73b0a8cdd5cd6de93b69a62e0df930681effe9a539",
+   "size": 249,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:343b854017992fefcdb42c9479a7fa16f9dd2d28c9c7ab7c03493eb74d963173",
+   "size": 93,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:5fe944af2cc6edd447fd2af8304a0aa27ecd54e7ec6287377b6decbf183e504d",
+   "size": 527644,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:6bc5daae8704ac61f89c0c37057a86d3268a6dbdbf3ed1aa9137eb0c760aa4de",
+   "size": 425176054,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:d9d65df1178e4ae1058ac7c5475f414145fea01c9b3f9a5b9caf89c1ed31ffc4",
+   "size": 86472,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:12a315b9915cab25d28cc2d48ffbed0cc32a1febd9c81a59bb83819c4abb42f1",
+   "size": 164613790,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+   "size": 32,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:bc7e32618a5a994dbf19b50f4dfb6583b8ee70f8b51f44b2f37bd67c4a662398",
+   "size": 312570332,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  }
+ ],
+ "compressed_bytes": 948347406,
+ "cosign_signature_tag_present": false,
+ "inventory": {
+  "library_instances": [
+   {
+    "library": "openssl",
+    "version": "3.0.15",
+    "path": "usr/bin/openssl",
+    "path_class": "system-binary",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.0.15",
+    "path": "usr/lib/x86_64-linux-gnu/libcrypto.so.3",
+    "path_class": "system-library",
+    "implementation_marker": true,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "nss",
+    "version": "3.87.1",
+    "path": "usr/lib/x86_64-linux-gnu/libfreeblpriv3.so",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "gnutls",
+    "version": "3.7.9",
+    "path": "usr/lib/x86_64-linux-gnu/libgnutls.so.30.34.3",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "nss",
+    "version": "3.87.1",
+    "path": "usr/lib/x86_64-linux-gnu/libnss3.so",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "nss",
+    "version": "3.87.1",
+    "path": "usr/lib/x86_64-linux-gnu/libnssdbm3.so",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "nss",
+    "version": "3.87.1",
+    "path": "usr/lib/x86_64-linux-gnu/libnssutil3.so",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "nss",
+    "version": "3.87.1",
+    "path": "usr/lib/x86_64-linux-gnu/libsmime3.so",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "nss",
+    "version": "3.87.1",
+    "path": "usr/lib/x86_64-linux-gnu/libsoftokn3.so",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "nss",
+    "version": "3.87.1",
+    "path": "usr/lib/x86_64-linux-gnu/libssl3.so",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "1.1.1w",
+    "path": "usr/local/lib/python3.12/site-packages/opencv_python_headless.libs/libcrypto-8c1ab3ad.so.1.1",
+    "path_class": "python-package",
+    "implementation_marker": true,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "1.1.1w",
+    "path": "usr/local/lib/python3.12/site-packages/opencv_python_headless.libs/libssl-28bef1ac.so.1.1",
+    "path_class": "python-package",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   }
+  ],
+  "pq_marker_files": [
+   {
+    "path": "usr/lib/chromium/chromium",
+    "pq_markers": [
+     "Kyber_draft_hybrid",
+     "X25519MLKEM768"
+    ]
+   }
+  ],
+  "os_packages": {
+   "deb:ca-certificates": "20230311",
+   "deb:libgcrypt20": "1.10.1-3",
+   "deb:libgnutls30": "3.7.9-2+deb12u3",
+   "deb:libnss3": "2:3.87.1-1+deb12u1",
+   "deb:libssl3": "3.0.15-1~deb12u1",
+   "deb:openssl": "3.0.15-1~deb12u1"
+  },
+  "python_packages": {
+   "aiohttp": [
+    "3.11.10"
+   ],
+   "certifi": [
+    "2025.1.31"
+   ],
+   "httpx": [
+    "0.28.1"
+   ],
+   "requests": [
+    "2.32.3"
+   ],
+   "urllib3": [
+    "2.3.0"
+   ]
+  },
+  "java": [],
+  "os_release": {
+   "PRETTY_NAME": "Debian GNU/Linux 12 (bookworm)",
+   "VERSION_ID": "12",
+   "ID": "debian"
+  },
+  "private_key_hits": {},
+  "python_ssl_modules": [
+   {
+    "path": "usr/local/lib/python3.12/lib-dynload/_ssl.cpython-312-x86_64-linux-gnu.so",
+    "needed": [
+     "libssl.so.3",
+     "libcrypto.so.3",
+     "libc.so.6"
+    ],
+    "runpath": []
+   }
+  ],
+  "scanner_version": 4,
+  "layer_file_counts": [
+   3259,
+   204,
+   1601,
+   0,
+   0,
+   61,
+   9717,
+   55,
+   1,
+   0,
+   21920
+  ]
+ },
+ "scan_seconds": 13.8
+}

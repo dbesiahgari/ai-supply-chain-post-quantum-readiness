@@ -1,0 +1,293 @@
+{
+ "repository": "hcltechaiforce/aiforce-mcs",
+ "tag": "v2.4.50",
+ "scanned_utc": "2026-12-09T11:01:43Z",
+ "index_digest": "sha256:591aa08d0c4ea052f24e3891e92e6602abbc4548286a7c1174b55b497ab4bcfd",
+ "ratelimit_remaining_after": "96;w=3600",
+ "attestations": null,
+ "manifest_digest": "sha256:ca7c8ec300b0643edc22429b8afca569fbefcc0944b9741082fb53f6537a1315",
+ "config_created": "2026-12-09T08:06:28.242461263Z",
+ "env": [
+  "PATH=/aiforce/aiforce_venv/bin:/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+  "PYTHON_VERSION=3.14.7"
+ ],
+ "layers": [
+  {
+   "digest": "sha256:6b37362b3da78869050b894b799ad4df04f1f3b52774087db0d81151570244c8",
+   "size": 29830418,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:5c21337b2448c4a8923205ad1e092a6464c809780ac426755a2065a39c03369d",
+   "size": 1294128,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:8def98961a31d91a4dc44e69faedbed1efdc1fd5e756d5d4c7c42dd6c8e24f62",
+   "size": 12363879,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:ad232412d02ef04c3744a3b575ed85f8ce49361d8c38bb81b2b6a9fbbe014dcf",
+   "size": 249,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:6499f599cf8bf6f947283bc5a2b58692ed92ddbc29cd7d5972b74f5ef06ee63e",
+   "size": 12434614,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:8c1ae4d13dfbff0048df0b30f813a49aba47c92b6974c924775e4a8be194795a",
+   "size": 7944666,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:31b57c719317d2497d656b54a7ea31727e630ba80b105fa18b9ac6760e055d88",
+   "size": 97,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:18cbf3cd0ed9c1f62d6a9edbb035a4153af93450fd167d09a0bc73187f25521b",
+   "size": 161420909,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:9917443c2bf78515beb720c16fb9864c8e86089e515ccc35a7f1337b6d3bff6e",
+   "size": 781,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+   "size": 32,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  }
+ ],
+ "compressed_bytes": 225289773,
+ "cosign_signature_tag_present": false,
+ "inventory": {
+  "library_instances": [
+   {
+    "library": "openssl",
+    "version": "4.0.3",
+    "path": "aiforce/aiforce_venv/lib/python3.14/site-packages/cryptography/hazmat/bindings/_rust.abi3.so",
+    "path_class": "python-package",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "openssl": [
+      "0.10.81"
+     ],
+     "openssl-sys": [
+      "0.9.117"
+     ]
+    }
+   },
+   {
+    "library": "rust-openssl",
+    "version": "0.10.81",
+    "path": "aiforce/aiforce_venv/lib/python3.14/site-packages/cryptography/hazmat/bindings/_rust.abi3.so",
+    "path_class": "python-package",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "openssl": [
+      "0.10.81"
+     ],
+     "openssl-sys": [
+      "0.9.117"
+     ]
+    }
+   },
+   {
+    "library": "boringssl",
+    "version": null,
+    "path": "aiforce/aiforce_venv/lib/python3.14/site-packages/grpc/_cython/cygrpc.cpython-314-x86_64-linux-gnu.so",
+    "path_class": "python-package",
+    "implementation_marker": true,
+    "pq_markers": [
+     "Kyber_draft_hybrid",
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.6.5",
+    "path": "aiforce/aiforce_venv/lib/python3.14/site-packages/pyarrow/libarrow.so.2600",
+    "path_class": "python-package",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.6.5",
+    "path": "aiforce/aiforce_venv/lib/python3.14/site-packages/pyarrow/libarrow_flight.so.2600",
+    "path_class": "python-package",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.6.5",
+    "path": "aiforce/aiforce_venv/lib/python3.14/site-packages/pyarrow/libarrow_s3.so.2600",
+    "path_class": "python-package",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.10",
+    "path": "usr/bin/openssl",
+    "path_class": "system-binary",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.10",
+    "path": "usr/lib/x86_64-linux-gnu/libcrypto.so.3",
+    "path_class": "system-library",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   }
+  ],
+  "pq_marker_files": [
+   {
+    "path": "aiforce/aiforce_venv/lib/python3.14/site-packages/pyarrow/libparquet.so.2600",
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ]
+   },
+   {
+    "path": "usr/lib/x86_64-linux-gnu/libssl.so.3",
+    "pq_markers": [
+     "Kyber_draft_hybrid",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ]
+   }
+  ],
+  "os_packages": {
+   "deb:ca-certificates": "20250419",
+   "deb:libssl3t64": "3.5.10-1~deb13u1",
+   "deb:openssl": "3.5.10-1~deb13u1"
+  },
+  "python_packages": {
+   "boto3": [
+    "1.43.103"
+   ],
+   "botocore": [
+    "1.43.127"
+   ],
+   "certifi": [
+    "2026.11.20"
+   ],
+   "cryptography": [
+    "50.0.2"
+   ],
+   "grpcio": [
+    "1.86.0"
+   ],
+   "httpx": [
+    "0.28.1"
+   ],
+   "requests": [
+    "2.34.2"
+   ],
+   "urllib3": [
+    "2.8.0"
+   ]
+  },
+  "java": [],
+  "os_release": {
+   "PRETTY_NAME": "Debian GNU/Linux 13 (trixie)",
+   "VERSION_ID": "13",
+   "ID": "debian"
+  },
+  "private_key_hits": {
+   "python-package": 11
+  },
+  "python_ssl_modules": [
+   {
+    "path": "usr/local/lib/python3.14/lib-dynload/_ssl.cpython-314-x86_64-linux-gnu.so",
+    "needed": [
+     "libssl.so.3",
+     "libcrypto.so.3",
+     "libc.so.6"
+    ],
+    "runpath": []
+   }
+  ],
+  "scanner_version": 4,
+  "layer_file_counts": [
+   2677,
+   204,
+   1635,
+   0,
+   426,
+   1145,
+   0,
+   15199,
+   1,
+   0
+  ]
+ },
+ "scan_seconds": 8.4
+}

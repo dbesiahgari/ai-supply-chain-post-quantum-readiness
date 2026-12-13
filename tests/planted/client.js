@@ -1,0 +1,1 @@
+const tls=require('tls');const s=tls.connect({host:'127.0.0.1',port:+process.argv[2],rejectUnauthorized:false},()=>{console.log('OK',s.getProtocol(),process.versions.openssl);s.end()});s.on('error',e=>console.log('FAIL',e.code||e.message,process.versions.openssl));

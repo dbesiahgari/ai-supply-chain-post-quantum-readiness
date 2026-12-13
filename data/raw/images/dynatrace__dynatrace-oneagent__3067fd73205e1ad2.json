@@ -1,0 +1,541 @@
+{
+ "repository": "dynatrace/dynatrace-oneagent",
+ "tag": "1.335.97.20261123-122546",
+ "scanned_utc": "2026-12-09T10:48:21Z",
+ "index_digest": "sha256:78257ca09dcb13ab7b814ca3037055c04d32c2b7a2e1b863843dc899938450b1",
+ "ratelimit_remaining_after": null,
+ "attestations": null,
+ "manifest_digest": "sha256:3067fd73205e1ad2976cb13c8657a293ee0c645b47e00fcccae1fde9ecd12d4e",
+ "config_created": "2026-11-23T18:04:43.41271325Z",
+ "env": [
+  "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+ ],
+ "layers": [
+  {
+   "digest": "sha256:130735c348da72c28752422e897effcd5b0f175452d0b87109388f857b492686",
+   "size": 7268797,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:64100d8aa0fabdc2c2334b1597144c0f341620e79ba8f6c6e51e4338e5faf8ed",
+   "size": 386322422,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:2461186223aa891b7bef67399c9b5192226d3a1c0149eeff125643fc61479335",
+   "size": 36016,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:e6aca3f2eddcffa4325cb357c94a027b3db929bfe9e5b81894fbc2e852778781",
+   "size": 4161,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:48e0fde894899f34db6ec6bea8017d230cc5ef7f1c7eddc980c1ed9bd91de11f",
+   "size": 48966006,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:a2cb71502bafa3925c7b3081ef70fbb022f06aefc3061611903966b04e54939b",
+   "size": 7391,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  }
+ ],
+ "compressed_bytes": 442604793,
+ "cosign_signature_tag_present": true,
+ "inventory": {
+  "library_instances": [
+   {
+    "library": "openssl",
+    "version": "3.5.5",
+    "path": "opt/dynatrace/oneagent/agent/bin/1.335.97.20261123-122546/linux-musl-x86-64/liboneagentapache.so",
+    "path_class": "other",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "SLH-DSA_algorithm",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.5",
+    "path": "opt/dynatrace/oneagent/agent/bin/1.335.97.20261123-122546/linux-musl-x86-64/liboneagentdotnet.so",
+    "path_class": "other",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "SLH-DSA_algorithm",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.5",
+    "path": "opt/dynatrace/oneagent/agent/bin/1.335.97.20261123-122546/linux-musl-x86-64/liboneagentgo.so",
+    "path_class": "other",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "SLH-DSA_algorithm",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.5",
+    "path": "opt/dynatrace/oneagent/agent/bin/1.335.97.20261123-122546/linux-musl-x86-64/liboneagentjava.so",
+    "path_class": "other",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "SLH-DSA_algorithm",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.5",
+    "path": "opt/dynatrace/oneagent/agent/bin/1.335.97.20261123-122546/linux-musl-x86-64/liboneagentnginx.so",
+    "path_class": "other",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "SLH-DSA_algorithm",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.5",
+    "path": "opt/dynatrace/oneagent/agent/bin/1.335.97.20261123-122546/linux-musl-x86-64/liboneagentphpng.so",
+    "path_class": "other",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "SLH-DSA_algorithm",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.5",
+    "path": "opt/dynatrace/oneagent/agent/bin/1.335.97.20261123-122546/linux-musl-x86-64/liboneagentpython.so",
+    "path_class": "other",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "SLH-DSA_algorithm",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.5",
+    "path": "opt/dynatrace/oneagent/agent/bin/1.335.97.20261123-122546/linux-musl-x86-64/oneagentnode.node",
+    "path_class": "other",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "SLH-DSA_algorithm",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.5",
+    "path": "opt/dynatrace/oneagent/agent/bin/1.335.97.20261123-122546/linux-x86-32/liboneagentapache.so",
+    "path_class": "other",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "SLH-DSA_algorithm",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.5",
+    "path": "opt/dynatrace/oneagent/agent/bin/1.335.97.20261123-122546/linux-x86-32/liboneagentjava.so",
+    "path_class": "other",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "SLH-DSA_algorithm",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.5",
+    "path": "opt/dynatrace/oneagent/agent/bin/1.335.97.20261123-122546/linux-x86-32/liboneagentphpng.so",
+    "path_class": "other",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "SLH-DSA_algorithm",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.5",
+    "path": "opt/dynatrace/oneagent/agent/bin/1.335.97.20261123-122546/linux-x86-32/liboneagentsdk.so",
+    "path_class": "other",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "SLH-DSA_algorithm",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.5",
+    "path": "opt/dynatrace/oneagent/agent/bin/1.335.97.20261123-122546/linux-x86-64/liboneagentapache.so",
+    "path_class": "other",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "SLH-DSA_algorithm",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.5",
+    "path": "opt/dynatrace/oneagent/agent/bin/1.335.97.20261123-122546/linux-x86-64/liboneagentdotnet.so",
+    "path_class": "other",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "SLH-DSA_algorithm",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.5",
+    "path": "opt/dynatrace/oneagent/agent/bin/1.335.97.20261123-122546/linux-x86-64/liboneagentgo.so",
+    "path_class": "other",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "SLH-DSA_algorithm",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.5",
+    "path": "opt/dynatrace/oneagent/agent/bin/1.335.97.20261123-122546/linux-x86-64/liboneagentjava.so",
+    "path_class": "other",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "SLH-DSA_algorithm",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.5",
+    "path": "opt/dynatrace/oneagent/agent/bin/1.335.97.20261123-122546/linux-x86-64/liboneagentmb.lel",
+    "path_class": "other",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "SLH-DSA_algorithm",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.5",
+    "path": "opt/dynatrace/oneagent/agent/bin/1.335.97.20261123-122546/linux-x86-64/liboneagentnginx.so",
+    "path_class": "other",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "SLH-DSA_algorithm",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.5",
+    "path": "opt/dynatrace/oneagent/agent/bin/1.335.97.20261123-122546/linux-x86-64/liboneagentopentracing.so",
+    "path_class": "other",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "SLH-DSA_algorithm",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.5",
+    "path": "opt/dynatrace/oneagent/agent/bin/1.335.97.20261123-122546/linux-x86-64/liboneagentphpng.so",
+    "path_class": "other",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "SLH-DSA_algorithm",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.5",
+    "path": "opt/dynatrace/oneagent/agent/bin/1.335.97.20261123-122546/linux-x86-64/liboneagentpython.so",
+    "path_class": "other",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "SLH-DSA_algorithm",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.5",
+    "path": "opt/dynatrace/oneagent/agent/bin/1.335.97.20261123-122546/linux-x86-64/liboneagentsdk.so",
+    "path_class": "other",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "SLH-DSA_algorithm",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.5",
+    "path": "opt/dynatrace/oneagent/agent/bin/1.335.97.20261123-122546/linux-x86-64/oneagentnode.node",
+    "path_class": "other",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "SLH-DSA_algorithm",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.5",
+    "path": "opt/dynatrace/oneagent/agent/lib/oneagentdumpproc",
+    "path_class": "other",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "SLH-DSA_algorithm",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.5",
+    "path": "opt/dynatrace/oneagent/agent/lib64/oneagentdumpproc",
+    "path_class": "other",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "SLH-DSA_algorithm",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.5",
+    "path": "opt/dynatrace/oneagent/agent/lib64/oneagentextensions",
+    "path_class": "other",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "SLH-DSA_algorithm",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.5",
+    "path": "opt/dynatrace/oneagent/agent/lib64/oneagentloganalytics",
+    "path_class": "other",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "SLH-DSA_algorithm",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.5",
+    "path": "opt/dynatrace/oneagent/agent/lib64/oneagentos",
+    "path_class": "other",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "SLH-DSA_algorithm",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.5",
+    "path": "opt/dynatrace/oneagent/agent/tools/lib64/dynatrace_ingest",
+    "path_class": "other",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "SLH-DSA_algorithm",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.5",
+    "path": "usr/bin/container-bootstrapper64",
+    "path_class": "system-binary",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "SLH-DSA_algorithm",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   }
+  ],
+  "pq_marker_files": [
+   {
+    "path": "opt/dynatrace/oneagent/agent/lib/oneagentinstallaction",
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "SLH-DSA_algorithm"
+    ]
+   },
+   {
+    "path": "opt/dynatrace/oneagent/agent/lib64/oneagentdmidecode",
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "SLH-DSA_algorithm"
+    ]
+   },
+   {
+    "path": "opt/dynatrace/oneagent/agent/lib64/oneagentinstallaction",
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "SLH-DSA_algorithm"
+    ]
+   },
+   {
+    "path": "opt/dynatrace/oneagent/agent/lib64/oneagentnetwork",
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "SLH-DSA_algorithm"
+    ]
+   },
+   {
+    "path": "opt/dynatrace/oneagent/agent/lib64/oneagentwatchdog",
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "SLH-DSA_algorithm"
+    ]
+   },
+   {
+    "path": "opt/dynatrace/oneagent/agent/tools/lib64/oneagentctl",
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "SLH-DSA_algorithm"
+    ]
+   }
+  ],
+  "os_packages": {},
+  "python_packages": {},
+  "java": [],
+  "os_release": {
+   "ID": "rhel",
+   "VERSION_ID": "9.7",
+   "PRETTY_NAME": "Red Hat Enterprise Linux 9.7 (Plow)"
+  },
+  "private_key_hits": {},
+  "python_ssl_modules": [],
+  "scanner_version": 4,
+  "layer_file_counts": [
+   433,
+   1413,
+   12,
+   1,
+   2,
+   1
+  ]
+ },
+ "scan_seconds": 49.6
+}

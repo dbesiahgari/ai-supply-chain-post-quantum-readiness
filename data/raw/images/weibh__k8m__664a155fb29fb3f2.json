@@ -1,0 +1,185 @@
+{
+ "repository": "weibh/k8m",
+ "tag": "latest",
+ "scanned_utc": "2026-12-09T11:13:03Z",
+ "index_digest": "sha256:71e80afdb08f0a815146a1f46dc44b48bc78028b9a4adf7dafbeddce581337cf",
+ "ratelimit_remaining_after": "96;w=3600",
+ "attestations": null,
+ "manifest_digest": "sha256:664a155fb29fb3f263ac56d3a6d80374497dfb03154f10086b5c0c3b8098d63d",
+ "config_created": "2026-11-07T11:34:47.533663326Z",
+ "env": [
+  "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+ ],
+ "layers": [
+  {
+   "digest": "sha256:871d48e9bf6b789a439a4a19c1e152009924d818e60f7c51e498573223cd7cda",
+   "size": 3625402,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:de698d9e61ecfce58de989101a4f792b1d432b7fa1aa4a33e4611b4cb34904c4",
+   "size": 93,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:9d8959dab08034105bde010a8c69f3ca9915a53265f621e8a60a02135bcce530",
+   "size": 930,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:9dff899cf61a6cd7abe05c6f47023ddf73ee8934127726c982f106ca68dafb3d",
+   "size": 37294313,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:1c50262dd6d07acd5524f28ecabbecd46fe5d1909b412bb7d428a7577850d196",
+   "size": 67063068,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  }
+ ],
+ "compressed_bytes": 107983806,
+ "cosign_signature_tag_present": false,
+ "inventory": {
+  "library_instances": [
+   {
+    "library": "go-crypto-tls",
+    "version": "go-unknown",
+    "go_links_crypto_tls": false,
+    "path": "app/k8m",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "go-crypto-tls",
+    "version": "go1.23.9",
+    "go_links_crypto_tls": true,
+    "path": "usr/bin/helm",
+    "path_class": "system-binary",
+    "implementation_marker": false,
+    "pq_markers": [
+     "Kyber_draft_hybrid"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.3.2",
+    "path": "usr/lib/libaws-c-cal.so.1.0.0",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.3.7",
+    "path": "usr/lib/libcrypto.so.3",
+    "path_class": "system-library",
+    "implementation_marker": true,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "boringssl",
+    "version": null,
+    "path": "usr/lib/libs2n.so.1.0.0",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [
+     "Kyber_draft_hybrid",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.3.2",
+    "path": "usr/lib/python3.12/site-packages/cryptography/hazmat/bindings/_rust.abi3.so",
+    "path_class": "python-package",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {
+     "openssl-sys": [
+      "0.9.104"
+     ],
+     "openssl": [
+      "0.10.68"
+     ]
+    }
+   },
+   {
+    "library": "rust-openssl",
+    "version": "0.10.68",
+    "path": "usr/lib/python3.12/site-packages/cryptography/hazmat/bindings/_rust.abi3.so",
+    "path_class": "python-package",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {
+     "openssl-sys": [
+      "0.9.104"
+     ],
+     "openssl": [
+      "0.10.68"
+     ]
+    }
+   }
+  ],
+  "pq_marker_files": [
+   {
+    "path": "usr/lib/libssl.so.3",
+    "pq_markers": [
+     "Kyber_draft_hybrid"
+    ]
+   }
+  ],
+  "os_packages": {
+   "apk:ca-certificates": "20261020-r0",
+   "apk:ca-certificates-bundle": "20261020-r0",
+   "apk:libcrypto3": "3.3.7-r2",
+   "apk:libssl3": "3.3.7-r2"
+  },
+  "python_packages": {
+   "certifi": [
+    "2026.10.23"
+   ],
+   "cryptography": [
+    "44.0.0"
+   ],
+   "urllib3": [
+    "1.26.20"
+   ]
+  },
+  "java": [],
+  "os_release": {
+   "ID": "alpine",
+   "VERSION_ID": "3.21.10",
+   "PRETTY_NAME": "Alpine Linux v3.21"
+  },
+  "private_key_hits": {
+   "python-package": 2
+  },
+  "python_ssl_modules": [
+   {
+    "path": "usr/lib/python3.12/lib-dynload/_ssl.cpython-312-x86_64-linux-musl.so",
+    "needed": [
+     "libssl.so.3",
+     "libcrypto.so.3",
+     "libc.musl-x86_64.so.1"
+    ],
+    "runpath": []
+   }
+  ],
+  "scanner_version": 4,
+  "layer_file_counts": [
+   88,
+   0,
+   1,
+   1,
+   5462
+  ]
+ },
+ "scan_seconds": 3.6
+}

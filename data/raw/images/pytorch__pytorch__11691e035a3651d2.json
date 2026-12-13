@@ -1,0 +1,213 @@
+{
+ "repository": "pytorch/pytorch",
+ "tag": "latest",
+ "scanned_utc": "2026-12-09T10:36:44Z",
+ "index_digest": "sha256:11691e035a3651d25a87116b4f6adc113a27a29d8f5a6a583f8569e0ee5ff897",
+ "ratelimit_remaining_after": null,
+ "attestations": null,
+ "manifest_digest": "sha256:11691e035a3651d25a87116b4f6adc113a27a29d8f5a6a583f8569e0ee5ff897",
+ "config_created": "2024-02-22T21:02:15.122023841Z",
+ "env": [
+  "PATH=/opt/conda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+  "PYTORCH_VERSION=2.2.1"
+ ],
+ "layers": [
+  {
+   "digest": "sha256:d66d6a6a368713979f9d00fad193991ae1af18b8efd3abf4d70ade192807c1bd",
+   "size": 30450077,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:3ad96c6a423ac845ca1c88befd37f33e5cee0f9c46f6a8c8e73004e5420b19e9",
+   "size": 7231780,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:3d552c93e873f61562c7bc8d1e0a9436c890cb44d1a9c97c9a69b864dfb91277",
+   "size": 3622341513,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+   "size": 32,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:42a8919f2ed9b95dfec4eeccf36b869098966254946e137778fbe04025efa338",
+   "size": 99,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  }
+ ],
+ "compressed_bytes": 3660023501,
+ "cosign_signature_tag_present": false,
+ "inventory": {
+  "library_instances": [
+   {
+    "library": "openssl",
+    "version": "3.0.13",
+    "path": "opt/conda/bin/openssl",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.0.13",
+    "path": "opt/conda/lib/libcrypto.so.3",
+    "path_class": "other",
+    "implementation_marker": true,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "gnutls",
+    "version": "3.6.15",
+    "path": "opt/conda/lib/libgnutls.so.30.28.1",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.0.13",
+    "path": "opt/conda/lib/python3.10/site-packages/cryptography/hazmat/bindings/_rust.cpython-310-x86_64-linux-gnu.so",
+    "path_class": "python-package",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {
+     "openssl-sys": [
+      "0.9.99"
+     ],
+     "openssl": [
+      "0.10.63"
+     ]
+    }
+   },
+   {
+    "library": "rust-openssl",
+    "version": "0.10.63",
+    "path": "opt/conda/lib/python3.10/site-packages/cryptography/hazmat/bindings/_rust.cpython-310-x86_64-linux-gnu.so",
+    "path_class": "python-package",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {
+     "openssl-sys": [
+      "0.9.99"
+     ],
+     "openssl": [
+      "0.10.63"
+     ]
+    }
+   },
+   {
+    "library": "gnutls",
+    "version": "3.6.15",
+    "path": "opt/conda/pkgs/gnutls-3.6.15-he1e5248_0/lib/libgnutls.so.30.28.1",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.0.13",
+    "path": "opt/conda/pkgs/openssl-3.0.13-h7f8727e_0/lib/libcrypto.so.3",
+    "path_class": "other",
+    "implementation_marker": true,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.0.2",
+    "path": "usr/bin/openssl",
+    "path_class": "system-binary",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.0.2",
+    "path": "usr/lib/x86_64-linux-gnu/libcrypto.so.3",
+    "path_class": "system-library",
+    "implementation_marker": true,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "gnutls",
+    "version": "3.7.3",
+    "path": "usr/lib/x86_64-linux-gnu/libgnutls.so.30.31.0",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   }
+  ],
+  "pq_marker_files": [],
+  "os_packages": {
+   "deb:ca-certificates": "20230311ubuntu0.22.04.1",
+   "deb:libgcrypt20": "1.9.4-3ubuntu3",
+   "deb:libgnutls30": "3.7.3-4ubuntu1.4",
+   "deb:libssl3": "3.0.2-0ubuntu1.14",
+   "deb:openssl": "3.0.2-0ubuntu1.14"
+  },
+  "python_packages": {
+   "certifi": [
+    "2024.2.2"
+   ],
+   "cryptography": [
+    "42.0.2"
+   ],
+   "pyopenssl": [
+    "24.0.0"
+   ],
+   "requests": [
+    "2.31.0"
+   ],
+   "torch": [
+    "2.2.1"
+   ],
+   "urllib3": [
+    "2.1.0"
+   ]
+  },
+  "java": [],
+  "os_release": {
+   "PRETTY_NAME": "Ubuntu 22.04.3 LTS",
+   "VERSION_ID": "22.04",
+   "ID": "ubuntu"
+  },
+  "private_key_hits": {
+   "other": 1,
+   "python-package": 2,
+   "test-or-example": 9
+  },
+  "python_ssl_modules": [
+   {
+    "path": "opt/conda/lib/python3.10/lib-dynload/_ssl.cpython-310-x86_64-linux-gnu.so",
+    "needed": [
+     "libssl.so.3",
+     "libcrypto.so.3",
+     "libpthread.so.0",
+     "libc.so.6"
+    ],
+    "runpath": [
+     "$ORIGIN/../.."
+    ]
+   }
+  ],
+  "scanner_version": 4,
+  "layer_file_counts": [
+   2626,
+   1786,
+   46321,
+   0,
+   0
+  ]
+ },
+ "scan_seconds": 90.6
+}

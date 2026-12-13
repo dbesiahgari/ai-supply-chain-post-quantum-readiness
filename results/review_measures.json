@@ -1,0 +1,189 @@
+{
+ "download_A1": {
+  "images": 89,
+  "with_huggingface_hub": 9,
+  "with_hfxet": 9,
+  "hub_with_hfxet": 9,
+  "hfxet_offers_hybrid": 8,
+  "hfxet_hybrid_key_share_first": 0,
+  "hub_python_ssl_default_hybrid": 6,
+  "hub_python_ssl_known": 9
+ },
+ "download_A2": {
+  "images": 35,
+  "with_huggingface_hub": 6,
+  "with_hfxet": 6,
+  "hub_with_hfxet": 6,
+  "hfxet_offers_hybrid": 4,
+  "hfxet_hybrid_key_share_first": 0,
+  "hub_python_ssl_default_hybrid": 1,
+  "hub_python_ssl_known": 5
+ },
+ "download_frameB": {
+  "images": 47,
+  "with_huggingface_hub": 13,
+  "with_hfxet": 9,
+  "hub_with_hfxet": 9,
+  "hfxet_offers_hybrid": 4,
+  "hfxet_hybrid_key_share_first": 0,
+  "hub_python_ssl_default_hybrid": 0,
+  "hub_python_ssl_known": 13
+ },
+ "download_frameB_by_period": {
+  "2024H1": {
+   "images": 7,
+   "with_huggingface_hub": 2,
+   "with_hfxet": 0,
+   "hub_with_hfxet": 0,
+   "hfxet_offers_hybrid": 0,
+   "hfxet_hybrid_key_share_first": 0,
+   "hub_python_ssl_default_hybrid": 0,
+   "hub_python_ssl_known": 2
+  },
+  "2024H2": {
+   "images": 6,
+   "with_huggingface_hub": 1,
+   "with_hfxet": 0,
+   "hub_with_hfxet": 0,
+   "hfxet_offers_hybrid": 0,
+   "hfxet_hybrid_key_share_first": 0,
+   "hub_python_ssl_default_hybrid": 0,
+   "hub_python_ssl_known": 1
+  },
+  "2025H1": {
+   "images": 7,
+   "with_huggingface_hub": 1,
+   "with_hfxet": 0,
+   "hub_with_hfxet": 0,
+   "hfxet_offers_hybrid": 0,
+   "hfxet_hybrid_key_share_first": 0,
+   "hub_python_ssl_default_hybrid": 0,
+   "hub_python_ssl_known": 1
+  },
+  "2025H2": {
+   "images": 9,
+   "with_huggingface_hub": 4,
+   "with_hfxet": 4,
+   "hub_with_hfxet": 4,
+   "hfxet_offers_hybrid": 0,
+   "hfxet_hybrid_key_share_first": 0,
+   "hub_python_ssl_default_hybrid": 0,
+   "hub_python_ssl_known": 4
+  },
+  "2026H1": {
+   "images": 9,
+   "with_huggingface_hub": 3,
+   "with_hfxet": 3,
+   "hub_with_hfxet": 3,
+   "hfxet_offers_hybrid": 2,
+   "hfxet_hybrid_key_share_first": 0,
+   "hub_python_ssl_default_hybrid": 0,
+   "hub_python_ssl_known": 3
+  },
+  "2026H2": {
+   "images": 9,
+   "with_huggingface_hub": 2,
+   "with_hfxet": 2,
+   "hub_with_hfxet": 2,
+   "hfxet_offers_hybrid": 2,
+   "hfxet_hybrid_key_share_first": 0,
+   "hub_python_ssl_default_hybrid": 0,
+   "hub_python_ssl_known": 2
+  }
+ },
+ "download_all": {
+  "images": 171,
+  "with_huggingface_hub": 28,
+  "with_hfxet": 24,
+  "hub_with_hfxet": 24,
+  "hfxet_offers_hybrid": 16,
+  "hfxet_hybrid_key_share_first": 0,
+  "hub_python_ssl_default_hybrid": 7,
+  "hub_python_ssl_known": 27
+ },
+ "hfxet_stack_counts": {
+  "rustls/aws-lc-rs 0.23.46": 11,
+  "rustls/aws-lc-rs 0.23.37": 5,
+  "rustls/ring 0.23.31": 8
+ },
+ "sensitivity_A1": {
+  "scanned": 89,
+  "any_default_hybrid": 58,
+  "without_go": 50,
+  "without_python_package_copies": 56,
+  "without_go_and_python_copies": 48,
+  "without_go_and_python_or_conda_copies": 45,
+  "without_rustls": 58,
+  "without_go_python_copies_and_rustls": 46,
+  "system_library_or_binary_only": 45,
+  "any_default_hybrid_wilson": [
+   0.5483,
+   0.7425
+  ],
+  "without_go_wilson": [
+   0.4583,
+   0.6602
+  ],
+  "without_python_package_copies_wilson": [
+   0.5255,
+   0.7223
+  ],
+  "without_go_and_python_copies_wilson": [
+   0.4363,
+   0.6391
+  ],
+  "without_go_and_python_or_conda_copies_wilson": [
+   0.4037,
+   0.6071
+  ],
+  "without_rustls_wilson": [
+   0.5483,
+   0.7425
+  ],
+  "without_go_python_copies_and_rustls_wilson": [
+   0.4145,
+   0.6178
+  ],
+  "system_library_or_binary_only_wilson": [
+   0.4037,
+   0.6071
+  ]
+ },
+ "entry_A1": {
+  "classes": {
+   "unresolved": 70,
+   "binary:go": 10,
+   "binary:openssl": 4,
+   "python": 4,
+   "binary:rustls/ring": 1
+  },
+  "resolved": 19,
+  "resolved_default_hybrid": 15,
+  "resolved_status_known": 19
+ },
+ "entry_all": {
+  "classes": {
+   "unresolved": 133,
+   "binary:go": 17,
+   "binary:openssl": 5,
+   "python": 14,
+   "binary:rustls/ring": 1,
+   "binary:rustls/aws-lc-rs": 1
+  },
+  "resolved": 38,
+  "resolved_default_hybrid": 26,
+  "resolved_status_known": 38
+ },
+ "rustls_instances": {
+  "aws_lc_rs": 61,
+  "aws_lc_rs_below_0_23_27": 0,
+  "ring": 82,
+  "aws_lc_rs_inside_hfxet": 16
+ },
+ "openssl_configs": {
+  "images": 61,
+  "with_config_file": 53,
+  "with_group_settings": 0,
+  "settings": []
+ }
+}

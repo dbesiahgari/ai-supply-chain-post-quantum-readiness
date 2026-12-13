@@ -1,0 +1,125 @@
+{
+ "repository": "osgeo/gdal",
+ "tag": "alpine-small-3.6.3",
+ "scanned_utc": "2026-12-09T10:47:54Z",
+ "index_digest": "sha256:4b58dab500d110a850deec1c88ee9a8da1142dafe075a96099ce8251b89814bf",
+ "ratelimit_remaining_after": "69;w=3600",
+ "attestations": null,
+ "manifest_digest": "sha256:cae5256b04c27b4877640e4ff8fc820054f36687d260a497cfdb038c52ec0fa2",
+ "config_created": "2023-03-12T10:49:51.30909293Z",
+ "env": [
+  "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+ ],
+ "layers": [
+  {
+   "digest": "sha256:ef5531b6e74e7865f5d142926b572d742ad47c153211de707903b4f5dd8d9e77",
+   "size": 2807762,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+   "size": 32,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:94e361547b48fbe99e1f264093146d311c190db7ea44c60b6a3dc6f70664cb78",
+   "size": 3398823,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:e2c1cf479a209adc8c2ff9ccbf6077881a8e62cf0b1c424d884d8c1db7c1d0be",
+   "size": 6631142,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:adc0ce9215f937dc54d3a5fb49ab01091b45180863b5447b849647457baff66d",
+   "size": 1729843,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:c343557874880030381890b85690ec304b6f797b7ddff0fc969e7e8fd2c36461",
+   "size": 84039,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:ddd5108c4c693d357b94f218b44cf1fda67823ca839e71f5914706a84f357942",
+   "size": 153739,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:b40fd9ef754f0a61c0a5d0753841ddd598570b86a93220cdbce98a13edda8b50",
+   "size": 1589813,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:10eaa7268d3b16075084910b552d14d0ff9c2c9f69ee10b2b6d5f983a2d7712d",
+   "size": 318840,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:0fc83eeceb2337ca6d757d611bd7a5c21bdf686817a258ea1734ff999909d097",
+   "size": 229538,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:0c663498ce5feb050d5545611f3716d59457b017e3925e5bdc110756fd0483fc",
+   "size": 10249434,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  }
+ ],
+ "compressed_bytes": 27193005,
+ "cosign_signature_tag_present": false,
+ "inventory": {
+  "library_instances": [
+   {
+    "library": "openssl",
+    "version": "1.1.1t",
+    "path": "lib/libcrypto.so.1.1",
+    "path_class": "system-library",
+    "implementation_marker": true,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "1.1.1t",
+    "path": "lib/libssl.so.1.1",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   }
+  ],
+  "pq_marker_files": [],
+  "os_packages": {
+   "apk:ca-certificates-bundle": "20220614-r0",
+   "apk:libcrypto1.1": "1.1.1t-r0",
+   "apk:libssl1.1": "1.1.1t-r0",
+   "apk:ca-certificates": "20220614-r0"
+  },
+  "python_packages": {},
+  "java": [],
+  "os_release": {
+   "ID": "alpine",
+   "VERSION_ID": "3.16.4",
+   "PRETTY_NAME": "Alpine Linux v3.16"
+  },
+  "private_key_hits": {},
+  "python_ssl_modules": [],
+  "scanner_version": 4,
+  "layer_file_counts": [
+   87,
+   0,
+   168,
+   19,
+   15,
+   15,
+   7,
+   14,
+   138,
+   67,
+   35
+  ]
+ },
+ "scan_seconds": 2.6
+}

@@ -1,0 +1,20 @@
+{
+ "sampled_confirmed": 100,
+ "sampled_rejected": 100,
+ "uncertain": 1,
+ "tp": 100,
+ "fp": 0,
+ "fn": 0,
+ "tn": 99,
+ "precision": 1.0,
+ "precision_wilson": [
+  0.963,
+  1.0
+ ],
+ "rejected_correct": 1.0,
+ "rejected_correct_wilson": [
+  0.9626,
+  1.0
+ ],
+ "disagreements": []
+}

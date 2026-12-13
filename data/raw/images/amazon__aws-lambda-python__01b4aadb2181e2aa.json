@@ -1,0 +1,117 @@
+{
+ "repository": "amazon/aws-lambda-python",
+ "tag": "latest",
+ "scanned_utc": "2026-12-09T10:45:09Z",
+ "index_digest": "sha256:01b4aadb2181e2aa473dd7eb8a125de366cbcf77e6aa75cc2b3b719775da49b4",
+ "ratelimit_remaining_after": null,
+ "attestations": null,
+ "manifest_digest": "sha256:01b4aadb2181e2aa473dd7eb8a125de366cbcf77e6aa75cc2b3b719775da49b4",
+ "config_created": "2025-01-14T17:34:46Z",
+ "env": [
+  "PATH=/var/lang/bin:/usr/local/bin:/usr/bin/:/bin:/opt/bin"
+ ],
+ "layers": [
+  {
+   "digest": "sha256:bb8873ed50ce7d380ecb2c935ca04302f467df06e5029c21232a52697b858a90",
+   "size": 35825347,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:190fb044eab714607458432d2db551860148c81310eea5777e1929466d47c49d",
+   "size": 88119,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:119236082e8be6f02e28e5162f9b1f8b3d80513cbc35d5c6dbac822868f9a496",
+   "size": 418,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:35e8cd243a506790d0fe4ac7e61c71ab19aa4b83441559be52d388b93be5fe78",
+   "size": 2676877,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:89dfd4e6a6685a90421f0bbd278910c6e147e8668d89d632076cbdf3932f7153",
+   "size": 151877724,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:3f868e7c1b75e66d742948293760389dd2a777f4b5dce8d00658d99cda8d5348",
+   "size": 14184,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  }
+ ],
+ "compressed_bytes": 190482669,
+ "cosign_signature_tag_present": false,
+ "inventory": {
+  "library_instances": [
+   {
+    "library": "openssl",
+    "version": "3.0.8",
+    "path": "usr/lib64/libcrypto.so.3.0.8",
+    "path_class": "system-library",
+    "implementation_marker": true,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "go-crypto-tls",
+    "version": "go1.22.7",
+    "go_links_crypto_tls": true,
+    "path": "usr/local/bin/aws-lambda-rie",
+    "path_class": "system-binary",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   }
+  ],
+  "pq_marker_files": [],
+  "os_packages": {},
+  "python_packages": {
+   "boto3": [
+    "1.35.92"
+   ],
+   "botocore": [
+    "1.35.92"
+   ],
+   "urllib3": [
+    "1.26.19"
+   ]
+  },
+  "java": [],
+  "os_release": {
+   "ID": "amzn",
+   "VERSION_ID": "2023",
+   "PRETTY_NAME": "Amazon Linux 2023.6.20241031"
+  },
+  "private_key_hits": {
+   "other": 1,
+   "python-package": 1,
+   "test-or-example": 17
+  },
+  "python_ssl_modules": [
+   {
+    "path": "var/lang/lib/python3.13/lib-dynload/_ssl.cpython-313-x86_64-linux-gnu.so",
+    "needed": [
+     "libssl.so.3",
+     "libcrypto.so.3",
+     "libc.so.6"
+    ],
+    "runpath": [
+     "/var/lang/lib"
+    ]
+   }
+  ],
+  "scanner_version": 4,
+  "layer_file_counts": [
+   2935,
+   1,
+   1,
+   1,
+   11011,
+   5
+  ]
+ },
+ "scan_seconds": 5.3
+}

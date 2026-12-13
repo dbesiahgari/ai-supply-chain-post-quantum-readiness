@@ -1,0 +1,7 @@
+name_rule,sum,count,precision
+detached_sig,6395,6680,0.9573353293413174
+in_toto_attestation,25,32,0.78125
+pgp_signature,23,1606,0.014321295143212951
+pkcs7_signature,1,1,1.0
+signature_named_json,0,10727,0.0
+sigstore_bundle,490,498,0.9839357429718876

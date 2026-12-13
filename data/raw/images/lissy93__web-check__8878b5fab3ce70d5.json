@@ -1,0 +1,232 @@
+{
+ "repository": "lissy93/web-check",
+ "tag": "latest",
+ "scanned_utc": "2026-12-09T10:50:44Z",
+ "index_digest": "sha256:174953cdc2f3200835f31e9b9c35a208ecf244eeea755af55d7eb79ac852d1b7",
+ "ratelimit_remaining_after": "68;w=3600",
+ "attestations": null,
+ "manifest_digest": "sha256:8878b5fab3ce70d5fb8cbc9715ee785b01ea6c83b86d07aa3101c24de33f79c9",
+ "config_created": "2026-12-06T04:06:16.113000704Z",
+ "env": [
+  "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+  "NODE_VERSION=22.23.5"
+ ],
+ "layers": [
+  {
+   "digest": "sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4",
+   "size": 28247960,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:a91b0b7a87666b52e2c664aeb242d0c929b898fe8c4bc5ee8493095c175dd00a",
+   "size": 3305,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:39c6e77e2b8aaac8c41e361d47146661fa582ed40100519f225c9ad04fe27c79",
+   "size": 49903742,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:f1ba352bd2d94c2e4431afde1b4b13e4769ae9d655d8008a076f5098a62a08e1",
+   "size": 1713023,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:6ab344e3c84533fcae757b7e9524cd91782fb54b556b1c646fbed525c778fb21",
+   "size": 445,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:8105db1e2b42122f8adc3985e246557e95a2954854a7cf091e40c529fb5419e6",
+   "size": 92,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:0972a99972864027e4639e912ea2d033dffd7fec94a7ad12be6c7f6947bcbdba",
+   "size": 181306184,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:d87acb5c3969a5ae67ed3409da7719bf102ae1f9e8ae39dd0ea04df9fa567553",
+   "size": 1608684,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:9b82f510ff7e646b768728c0bfee1ada437d42421beea3adc7a8c51366c1c18c",
+   "size": 41772,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:8e33c8cf61abd1c87faf22f17a769d297ead1cb08959d5ccda57f637a3a4f011",
+   "size": 843416,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:46c7b2d5b471e68288b4243d14fa8ed60db26c593034874b1f024842d5472766",
+   "size": 184177,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:13a825d54d74b1c626f9614929425cf3daa1bbaff96204f1e826aa9ac0ba42db",
+   "size": 268967887,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+   "size": 32,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  }
+ ],
+ "compressed_bytes": 532820719,
+ "cosign_signature_tag_present": false,
+ "inventory": {
+  "library_instances": [
+   {
+    "library": "openssl",
+    "version": "3.0.22",
+    "path": "usr/lib/x86_64-linux-gnu/libcrypto.so.3",
+    "path_class": "system-library",
+    "implementation_marker": true,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "nss",
+    "version": "3.87.1",
+    "path": "usr/lib/x86_64-linux-gnu/libfreeblpriv3.so",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "gnutls",
+    "version": "3.7.9",
+    "path": "usr/lib/x86_64-linux-gnu/libgnutls.so.30.34.3",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "nss",
+    "version": "3.87.1",
+    "path": "usr/lib/x86_64-linux-gnu/libnss3.so",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "nss",
+    "version": "3.87.1",
+    "path": "usr/lib/x86_64-linux-gnu/libnssdbm3.so",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "nss",
+    "version": "3.87.1",
+    "path": "usr/lib/x86_64-linux-gnu/libnssutil3.so",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "nss",
+    "version": "3.87.1",
+    "path": "usr/lib/x86_64-linux-gnu/libsmime3.so",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "nss",
+    "version": "3.87.1",
+    "path": "usr/lib/x86_64-linux-gnu/libsoftokn3.so",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "nss",
+    "version": "3.87.1",
+    "path": "usr/lib/x86_64-linux-gnu/libssl3.so",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.9",
+    "path": "usr/local/bin/node",
+    "path_class": "system-binary",
+    "implementation_marker": true,
+    "pq_markers": [
+     "Kyber_draft_hybrid",
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   }
+  ],
+  "pq_marker_files": [
+   {
+    "path": "usr/lib/chromium/chromium",
+    "pq_markers": [
+     "Kyber_draft_hybrid",
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "X25519MLKEM768"
+    ]
+   }
+  ],
+  "os_packages": {
+   "deb:libgcrypt20": "1.10.1-3+deb12u1",
+   "deb:libgnutls30": "3.7.9-2+deb12u7",
+   "deb:libnss3": "2:3.87.1-1+deb12u4",
+   "deb:libssl3": "3.0.22-1~deb12u2"
+  },
+  "python_packages": {},
+  "java": [],
+  "os_release": {
+   "PRETTY_NAME": "Debian GNU/Linux 12 (bookworm)",
+   "VERSION_ID": "12",
+   "ID": "debian"
+  },
+  "private_key_hits": {
+   "node-module": 6
+  },
+  "python_ssl_modules": [],
+  "scanner_version": 4,
+  "layer_file_counts": [
+   3263,
+   15,
+   2500,
+   28,
+   1,
+   0,
+   38591,
+   147,
+   49,
+   41,
+   4,
+   8909,
+   0
+  ]
+ },
+ "scan_seconds": 19.6
+}

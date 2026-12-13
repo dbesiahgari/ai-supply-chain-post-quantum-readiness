@@ -1,0 +1,11 @@
+server,hf_xet,client_stack,hello_retry_request,negotiated_group,first_client_key_share,client_note
+openssl-3.5-default-groups,1.1.2,"OpenSSL 3.4.0 (native-tls, statically linked)",False,ecdh_x25519,ecdh_x25519,client timed out after 40 s
+openssl-3.5-default-groups,1.1.3,"OpenSSL 3.5.0 (native-tls, statically linked)",False,X25519MLKEM768,X25519MLKEM768,client timed out after 40 s
+openssl-3.5-default-groups,1.2.1,rustls 0.23.31 with ring,False,ecdh_x25519,ecdh_x25519,client-error RuntimeError Data processing error: CAS service error : ReqwestMiddleware Error: Request failed after 5 retries
+openssl-3.5-default-groups,1.3.0,rustls 0.23.36 with aws-lc-rs,True,X25519MLKEM768,ecdh_x25519,client timed out after 40 s
+openssl-3.5-default-groups,1.8.2,rustls 0.23.46 with aws-lc-rs,True,X25519MLKEM768,ecdh_x25519,client timed out after 40 s
+openssl-3.5-hybrid-only,1.1.2,"OpenSSL 3.4.0 (native-tls, statically linked)",False,,ecdh_x25519,Data processing error: CAS service error : ReqwestMiddleware Error: Request error: error sending request for url (https://127.0.0.1:24460/reconstruction/0000000
+openssl-3.5-hybrid-only,1.1.3,"OpenSSL 3.5.0 (native-tls, statically linked)",False,X25519MLKEM768,X25519MLKEM768,client timed out after 40 s
+openssl-3.5-hybrid-only,1.2.1,rustls 0.23.31 with ring,False,,ecdh_x25519,client-error RuntimeError Data processing error: CAS service error : ReqwestMiddleware Error: Request failed after 5 retries
+openssl-3.5-hybrid-only,1.3.0,rustls 0.23.36 with aws-lc-rs,True,X25519MLKEM768,ecdh_x25519,client timed out after 40 s
+openssl-3.5-hybrid-only,1.8.2,rustls 0.23.46 with aws-lc-rs,True,X25519MLKEM768,ecdh_x25519,client timed out after 40 s

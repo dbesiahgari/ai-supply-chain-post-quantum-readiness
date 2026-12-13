@@ -1,0 +1,250 @@
+{
+ "repository": "jupyterhub/jupyterhub",
+ "tag": "latest",
+ "scanned_utc": "2026-12-09T10:43:59Z",
+ "index_digest": "sha256:8f00b5a6ad4b6ab07c071ef361157e628944d171fc009ea822288b9fbd8ef687",
+ "ratelimit_remaining_after": "83;w=3600",
+ "attestations": null,
+ "manifest_digest": "sha256:fc57a3ce31f9473073091b0cc36420e346b2753d7b88915667d51cced117f001",
+ "config_created": "2026-12-07T08:44:46.359909345Z",
+ "env": [
+  "PATH=/srv/venv/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+ ],
+ "layers": [
+  {
+   "digest": "sha256:07873f573b71b12308b6c7fe38318dd9970613a2c6bc77b3bfe5cb60a7bee04f",
+   "size": 42167406,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:061e132f606220c8d42ae98242ab863bbc69f6f6c8c843fe203da74664d22264",
+   "size": 407,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:25820ead43e6c2f9437b22cad11dc8aaca27eacd6a911756f831fc3a34b2ad51",
+   "size": 119,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:83c3374c9a80b395cdf37f214bf58243501ed6ebc6928f104806a8549e2c80d8",
+   "size": 38803418,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:a06e34e3e16ffb2e5615ff51b0f215404b40c26cf0e6cedd3b215fdb7dc6f02c",
+   "size": 59531306,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:4fba79b17bf1157002af095add8464ac77bfd6bf8a69bfac32e9d7a67e531ade",
+   "size": 4682,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:edf439d70bc585fe39ede9dc800fd85415d0acb71d452a754614b59b76dcd498",
+   "size": 2393380,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:4985f82fc3ddfa7cfc72149687bdfd65303581bc50c070afcb955e83fe2410ab",
+   "size": 33483458,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:8e263f0445ee69670511e07d3f7e4d06ba376ac21065d23805511dc1897f4f9f",
+   "size": 1881181,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  }
+ ],
+ "compressed_bytes": 178265357,
+ "cosign_signature_tag_present": false,
+ "inventory": {
+  "library_instances": [
+   {
+    "library": "openssl",
+    "version": "4.1.1",
+    "path": "srv/venv/lib/python3.14/site-packages/cryptography/hazmat/bindings/_rust.abi3.so",
+    "path_class": "python-package",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "openssl": [
+      "0.10.82"
+     ],
+     "openssl-sys": [
+      "0.9.118"
+     ]
+    }
+   },
+   {
+    "library": "rust-openssl",
+    "version": "0.10.82",
+    "path": "srv/venv/lib/python3.14/site-packages/cryptography/hazmat/bindings/_rust.abi3.so",
+    "path_class": "python-package",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "openssl": [
+      "0.10.82"
+     ],
+     "openssl-sys": [
+      "0.9.118"
+     ]
+    }
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.5",
+    "path": "usr/bin/openssl",
+    "path_class": "system-binary",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "go-crypto-tls",
+    "version": "go1.27.3",
+    "go_links_crypto_tls": true,
+    "path": "usr/bin/pebble",
+    "path_class": "system-binary",
+    "implementation_marker": false,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.5",
+    "path": "usr/lib/x86_64-linux-gnu/libcrypto.so.3",
+    "path_class": "system-library",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "gnutls",
+    "version": "3.8.12",
+    "path": "usr/lib/x86_64-linux-gnu/libgnutls.so.30.41.1",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.9",
+    "path": "usr/local/bin/node",
+    "path_class": "system-binary",
+    "implementation_marker": true,
+    "pq_markers": [
+     "Kyber_draft_hybrid",
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   }
+  ],
+  "pq_marker_files": [
+   {
+    "path": "usr/lib/x86_64-linux-gnu/libssl.so.3",
+    "pq_markers": [
+     "Kyber_draft_hybrid",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ]
+   }
+  ],
+  "os_packages": {
+   "deb:ca-certificates": "20261130ubuntu0.26.04.1",
+   "deb:libgcrypt20": "1.12.0-2ubuntu1.1",
+   "deb:libgnutls30t64": "3.8.12-2ubuntu1.1",
+   "deb:libssl3t64": "3.5.5-1ubuntu3.8",
+   "deb:openssl": "3.5.5-1ubuntu3.8"
+  },
+  "python_packages": {
+   "aiohttp": [
+    "3.14.5"
+   ],
+   "certifi": [
+    "2026.11.20"
+   ],
+   "cryptography": [
+    "51.0.1"
+   ],
+   "requests": [
+    "2.34.2"
+   ],
+   "urllib3": [
+    "2.8.0"
+   ]
+  },
+  "java": [],
+  "os_release": {
+   "PRETTY_NAME": "Ubuntu 26.04.1 LTS",
+   "VERSION_ID": "26.04",
+   "ID": "ubuntu"
+  },
+  "private_key_hits": {
+   "python-package": 2,
+   "other": 1
+  },
+  "python_ssl_modules": [
+   {
+    "path": "usr/lib/python3.14/lib-dynload/_ssl.cpython-314-x86_64-linux-gnu.so",
+    "needed": [
+     "libssl.so.3",
+     "libcrypto.so.3",
+     "libc.so.6"
+    ],
+    "runpath": []
+   }
+  ],
+  "scanner_version": 4,
+  "layer_file_counts": [
+   5491,
+   1,
+   0,
+   3983,
+   4506,
+   2,
+   1753,
+   10333,
+   1
+  ]
+ },
+ "scan_seconds": 7.1
+}

@@ -1,0 +1,300 @@
+{
+ "repository": "photoprism/photoprism",
+ "tag": "latest",
+ "scanned_utc": "2026-12-09T10:32:59Z",
+ "index_digest": "sha256:9409cf8e5a6ebcbe3170d14537556cbc20997aaa307096d6eeedbfc5eeef6719",
+ "ratelimit_remaining_after": null,
+ "attestations": null,
+ "manifest_digest": "sha256:1d8d62615a815be5a4c140ee95d3d4eb4411cb5313654f610f809613ba150bdc",
+ "config_created": "2026-10-29T21:40:47.136062829Z",
+ "env": [
+  "PATH=/usr/local/sbin:/usr/sbin:/sbin:/usr/local/bin:/usr/bin:/bin:/scripts:/opt/photoprism/bin"
+ ],
+ "layers": [
+  {
+   "digest": "sha256:edafa32f5d9e4d9629f0dbc6c01e63c79ff08133c01cfb7d3363aa8bd8a614cf",
+   "size": 42139920,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:f3f25b84a7d74315d94ee4108231f8f5e0cd2a44725a7204d5dd6ce91c151697",
+   "size": 392,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:50c3040aef0b86fb4aa3dedcc48b0414c7194875d4c5d38d048143881a2e796f",
+   "size": 72049,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:87ebe0bbe13e4107f4f7d545c5836c70acb158651807d9e46e8c339fd0c5b910",
+   "size": 585372748,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+   "size": 32,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:d2010359c86377d2a5e5f4e086dda41c214c6b9ba3160867d4de68ce0ee73d08",
+   "size": 72022,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:0dcaff1938199816ae061188c051ade76d97577d1278de179e06857c461e9661",
+   "size": 169,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:c33f7499d087384e3887653a1e2b9d62e3db903d018229c79a1f6bd240f4bb57",
+   "size": 5205469,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+   "size": 32,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:3f631542af68aad42f1bdc4cc2f33d4b246ebe40d212af98600db0544b903935",
+   "size": 430068982,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  }
+ ],
+ "compressed_bytes": 1062931815,
+ "cosign_signature_tag_present": false,
+ "inventory": {
+  "library_instances": [
+   {
+    "library": "go-crypto-tls",
+    "version": "go1.27.3",
+    "go_links_crypto_tls": true,
+    "path": "opt/photoprism/bin/photoprism",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "go-crypto-tls",
+    "version": "go1.27.3",
+    "go_links_crypto_tls": true,
+    "path": "opt/photoprism/bin/photoprism-debug",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "boringssl",
+    "version": null,
+    "path": "opt/photoprism/lib/libtensorflow.so.2.18.0",
+    "path_class": "other",
+    "implementation_marker": true,
+    "pq_markers": [
+     "Kyber_draft_hybrid"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "boringssl",
+    "version": null,
+    "path": "opt/photoprism/lib/libtensorflow_framework.so.2.18.0",
+    "path_class": "other",
+    "implementation_marker": true,
+    "pq_markers": [
+     "Kyber_draft_hybrid"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.5",
+    "path": "usr/bin/openssl",
+    "path_class": "system-binary",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.5",
+    "path": "usr/lib/x86_64-linux-gnu/libcrypto.so.3",
+    "path_class": "system-library",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "gnutls",
+    "version": "3.8.12",
+    "path": "usr/lib/x86_64-linux-gnu/libgnutls.so.30.41.1",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.5",
+    "path": "usr/lib/x86_64-linux-gnu/libisccfg-9.20.24-1ubuntu0.4-Ubuntu.so",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "nss",
+    "version": "3.120",
+    "path": "usr/lib/x86_64-linux-gnu/libnss3.so",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.5",
+    "path": "usr/lib/x86_64-linux-gnu/libssh.so.4.10.3",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "rust-rustls",
+    "version": "0.23.40",
+    "path": "usr/local/bin/deno",
+    "path_class": "system-binary",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "aws-lc-rs": [
+      "1.18.2"
+     ],
+     "rustls": [
+      "0.23.40"
+     ],
+     "hyper-rustls": [
+      "0.27.2"
+     ],
+     "tokio-rustls": [
+      "0.26.0"
+     ]
+    }
+   },
+   {
+    "library": "rust-aws-lc-rs",
+    "version": "1.18.2",
+    "path": "usr/local/bin/deno",
+    "path_class": "system-binary",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "aws-lc-rs": [
+      "1.18.2"
+     ],
+     "rustls": [
+      "0.23.40"
+     ],
+     "hyper-rustls": [
+      "0.27.2"
+     ],
+     "tokio-rustls": [
+      "0.26.0"
+     ]
+    }
+   }
+  ],
+  "pq_marker_files": [
+   {
+    "path": "usr/lib/x86_64-linux-gnu/libnssutil3.so",
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm"
+    ]
+   },
+   {
+    "path": "usr/lib/x86_64-linux-gnu/libssl.so.3",
+    "pq_markers": [
+     "Kyber_draft_hybrid",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ]
+   }
+  ],
+  "os_packages": {
+   "deb:ca-certificates": "20260816ubuntu0.26.04.1",
+   "deb:libgcrypt20": "1.12.0-2ubuntu1.1",
+   "deb:libgnutls30t64": "3.8.12-2ubuntu1.1",
+   "deb:libnss3": "2:3.120-1ubuntu2.2",
+   "deb:libssl3t64": "3.5.5-1ubuntu3.7",
+   "deb:openssl": "3.5.5-1ubuntu3.7"
+  },
+  "python_packages": {},
+  "java": [],
+  "os_release": {
+   "PRETTY_NAME": "Ubuntu 26.04.1 LTS",
+   "VERSION_ID": "26.04",
+   "ID": "ubuntu"
+  },
+  "private_key_hits": {
+   "system-library": 3
+  },
+  "python_ssl_modules": [],
+  "scanner_version": 4,
+  "layer_file_counts": [
+   5490,
+   1,
+   69,
+   15695,
+   0,
+   69,
+   1,
+   1069,
+   0,
+   2502
+  ]
+ },
+ "scan_seconds": 10.7
+}

@@ -1,0 +1,172 @@
+frame,stratum,repository,tag,manifest_digest,level,huggingface_hub,has_hfxet,hfxet_stack,hfxet_releases,hfxet_offers_hybrid,hfxet_hybrid_key_share_first,python_ssl_openssl,python_default_hybrid,entry_argv0,entry_class,entry_status
+A,A1,apache/airflow,latest,sha256:6a4c781c1cc722250139fa804ccbec0b898d66e9070d432f9ae22dacae6d94d4,T2,2.4.0,True,rustls/aws-lc-rs 0.23.46,1.7.1|1.8.0|1.8.2,True,False,3.5.7,True,/entrypoint,unresolved,
+A,A1,opensearchproject/opensearch,latest,sha256:dcf11d06d266474b17529d0357d137f7a5823695f5f44c51ba203b40ff5a8edb,T2,,False,,,,,3.5.8,True,./opensearch-docker-entrypoint.sh,unresolved,
+A,A1,prefecthq/prefect,latest,sha256:100044e13170771546fcf29d76d8edffa269baf3f452a1cc5fd2fffc176d02cc,T0,,False,,,,,1.1.1n,False,-g,unresolved,
+A,A1,ollama/ollama,latest,sha256:0d86bde2e2f8bb0fd4798d233811601dead1f662d72164283f77e73ba1530fae,T2,,False,,,,,,,/bin/ollama,binary:go,default-hybrid
+A,A1,jupyter/scipy-notebook,latest,sha256:bf4de44b0fa8a422ebc325e695d572d304bd290c055e028a6507921a294213bc,T0,,False,,,,,3.1.3,False,-g,unresolved,
+A,A1,photoprism/photoprism,latest,sha256:1d8d62615a815be5a4c140ee95d3d4eb4411cb5313654f610f809613ba150bdc,T2,,False,,,,,,,/init,unresolved,
+A,A1,apache/tika,latest,sha256:c33c3cf12f4e845463302db469d2e7c723b9be1385a6eee5e79bf1e179bd31da,T2,,False,,,,,,,java,unresolved,
+A,A1,tensorflow/serving,latest,sha256:b09456481317351201fbe0b3c5954273e1b697b4a4a7834dc56f01731137a529,T1,,False,,,,,,,/usr/bin/tf_serving_entrypoint.sh,unresolved,
+A,A1,jupyter/tensorflow-notebook,latest,sha256:57bff49141e6cbb07609f7c56605f9c659094b105b1c4b8925e0cfa5bfd3d51b,T1,,False,,,,,3.1.3,False,-g,unresolved,
+A,A1,jupyter/all-spark-notebook,latest,sha256:9f84a5eb9e7454e7a440a5487d5eb1e8c8c8da452f0bb03d441bec5e06781f16,T0,,False,,,,,3.1.3,False,-g,unresolved,
+A,A1,qdrant/qdrant,latest,sha256:8429213d813aadfb69405529ed613147837a092610f25f73624403b5bc929182,T3,,False,,,,,,,./entrypoint.sh,unresolved,
+A,A1,defectdojo/defectdojo-django,latest,sha256:30f56f30439b3ea7befd8716353b2c2ebacb429cf254783f49552f8ac040bf09,T3,,False,,,,,3.5.7,True,/entrypoint-uwsgi.sh,unresolved,
+A,A1,intel/intel-gpu-plugin,0.37.3,sha256:020e26fc01a9f22431af8e51b97506767a32f7e50599057546611d8399a0b28b,T3,,False,,,,,,,/usr/local/bin/intel_gpu_device_plugin,binary:go,default-hybrid
+A,A1,library/ros,latest,sha256:d7df6116dc7a1e64723c8e5e1b8c2a2eb0bfdd3750a49a924564308ec8a85b7e,T2,,False,,,,,3.5.5,True,/ros_entrypoint.sh,unresolved,
+A,A1,jupyter/datascience-notebook,latest,sha256:989636579136ff077456368ca44aed80cba7de7e9c30d989f23899bd79c9b5bf,T0,,False,,,,,3.1.3,False,-g,unresolved,
+A,A1,semitechnologies/weaviate,latest,sha256:90e11a45d982403db2c29504cea53dc978a563637ef09573c737c8d0b54571f9,T3,,False,,,,,,,/bin/weaviate,binary:go,default-hybrid
+A,A1,typesense/typesense,31.0.rc29,sha256:900b891e3337accf809fb19e86392ef10387260cbee27fd44a01f321e22151ca,T2,,False,,,,,,,/opt/typesense-server,binary:openssl,default-hybrid
+A,A1,trinodb/trino,latest,sha256:53ae4217c7cf8447d620ac5d84c3d1f5b1f60677d1fd369ee5b6572fb08bceae,T2,,False,,,,,,,/usr/lib/trino/bin/launcher,binary:go,default-hybrid
+A,A1,apache/spark,latest,sha256:19e80b60d4f4e94ec15f6b455b402d062b10c17c2fb4b68cc471fa87ba68c17a,T0,,False,,,,,3.0.2,False,/opt/entrypoint.sh,unresolved,
+A,A1,tensorflow/build,2.20-python3.9,sha256:942df4d63b1dd3d21d31c1b7cafadd47b0f941368580352706f38e7db703d368,T1,,False,,,,,3.0.2,False,/bin/bash,unresolved,
+A,A1,pytorch/pytorch,latest,sha256:11691e035a3651d25a87116b4f6adc113a27a29d8f5a6a583f8569e0ee5ff897,T0,,False,,,,,3.0.13,False,/bin/bash,unresolved,
+A,A1,tensorchord/pgvecto-rs,pg17-v0.0.0-nightly.20250227-rootless,sha256:98dfca6323beb89a256df3eb6ec8e130775a86a19194949e1b05263a6405ac89,T0,,False,,,,,,,docker-entrypoint.sh,unresolved,
+A,A1,langfuse/langfuse,latest,sha256:d3c5653232d83f2f913b622c5bb606005c61b111c62eafaa3f9ff28dbafb3475,T2,,False,,,,,,,./web/entrypoint.sh,unresolved,
+A,A1,jupyter/minimal-notebook,latest,sha256:9aef9e53b7d8bdc7bdd9a2824fe6287081131bc02bf03edc1450ab9413646837,T0,,False,,,,,3.1.3,False,-g,unresolved,
+A,A1,nousresearch/hermes-agent,latest,sha256:f990faa486dcc365a8ac2e7751059926aab05c20780c3d13c802895a913a0eb7,T2,,False,,,,,3.5.7,True,/opt/hermes/docker/entrypoint-dispatch.sh,unresolved,
+A,A1,jupyterhub/singleuser,latest,sha256:afd2bef1c6fba6ef3ffd9ee76ac813f8e14cfb9371b70aecd3c1a32e19054235,T2,,False,,,,,3.6.5,True,-g,unresolved,
+A,A1,itisfoundation/director,latest,sha256:bb3cf539a8356ef9a0030ea77eb91617fd8b16d81ec5179b31aa064bd262af07,T0,,False,,,,,1.1.1d,False,services/director/docker/entrypoint.sh,unresolved,
+A,A1,freqtradeorg/freqtrade,latest,sha256:18850cadff718c6e9d274f811c124c247bf16373acb2d6e66650a35985f91f80,T2,,False,,,,,3.5.9,True,freqtrade,unresolved,
+A,A1,vespaengine/vespa,latest,sha256:a5968120aad2e1a4ec3b92d7a027dcfded0f3d605ae9cb63ef87dc73dfc1b435,T2,,False,,,,,,,/usr/local/bin/start-container.sh,unresolved,
+A,A1,jupyter/base-notebook,latest,sha256:0ec801994602a53d3917d0f07ccf4474a1ddf5ae419483b24681a3c42abc4ce5,T0,,False,,,,,3.1.3,False,-g,unresolved,
+A,A1,atlas/athanalysis,latest,sha256:91bb0f89cdf020396fe6b807f4695be3e97f86705cd24a88605179138b554850,T0,,False,,,,,1.0.2k,False,cat,unresolved,
+A,A1,langfuse/langfuse-worker,latest,sha256:1214514fd40020dbf787bd270fdaace577aeef3a7c2bc0fd06ec9741b0dd152b,T2,,False,,,,,,,./worker/entrypoint.sh,unresolved,
+A,A1,deepquestai/deepstack,latest,sha256:8f2923008f6fddd984c5f2fc63fa70b887282dc3480fa14b423e7888681553e2,T0,,False,,,,,1.1.1k,False,/app/server/server,binary:go,none
+A,A1,localai/localai,latest,sha256:5121d066508ffe38db341fc4cb1dfdcc4532264afbe3f8ead58b12087467c34c,T2,,False,,,,,,,/entrypoint.sh,unresolved,
+A,A1,heartexlabs/label-studio,latest,sha256:844f82c5b08de3f77a57c66f480e0036d3c76c6eff53699e8d47686613faa922,T2,,False,,,,,3.5.8,True,./deploy/docker-entrypoint.sh,unresolved,
+A,A1,apache/flink,latest,sha256:0007ce34f5f120049ccfeab2d9908e2d6278e781c796465d6932e0284a1405fd,T0,,False,,,,,,,/docker-entrypoint.sh,unresolved,
+A,A1,appdynamics/machine-agent,latest,sha256:b68e4dc7340c0555af36e2e3814dd8ae4afbf8080e610d796085ed16ed3ebc95,T2,,False,,,,,,,/opt/appdynamics/bin/machine-agent,unresolved,
+A,A1,libretranslate/libretranslate,latest,sha256:459067344fc29940e2749ee8c430779df1bcc02114a9b0eacf3f8ff544eb8795,T0,,False,,,,,3.0.18,False,./scripts/entrypoint.sh,unresolved,
+A,A1,scaleway/cli,latest,sha256:17bc336fe43cb3b0ee994b251d6efb9229f0097c59377ecd8efb8f1acd239e2a,T3,,False,,,,,,,/usr/bin/scw,binary:go,default-hybrid
+A,A1,clusterzx/paperless-ai,latest,sha256:3e77f2d7b6db9306a2e8c9a9cefa6552b109767cb35290369f5b05d9869d0728,T2,,False,,,,,,,docker-entrypoint.sh,unresolved,
+A,A1,arizephoenix/phoenix,latest,sha256:3290add91e0ee817eb2ba891cc9bbcdecc11e86994ba87abf4701ab44dfa1452,T2,,False,,,,,3.5.10,True,/usr/bin/python3.13,python,default-hybrid
+A,A1,bluenviron/mediamtx,latest,sha256:4fcf0f6f8f0dc65133c7b2751259024952a8bde27a20cf864b6c2457cae4e4fa,T3,,False,,,,,,,/mediamtx,binary:go,default-hybrid
+A,A1,flowiseai/flowise,latest,sha256:721c4c0b5bf7f7c82f426365045657eca9fefceb73d48e23bb59e23e614edaf2,T2,,False,,,,,3.5.6,True,flowise,unresolved,
+A,A1,jupyterhub/jupyterhub,latest,sha256:fc57a3ce31f9473073091b0cc36420e346b2753d7b88915667d51cced117f001,T2,,False,,,,,3.5.5,True,jupyterhub,unresolved,
+A,A1,satorinet/satorineuron,latest,sha256:d9ed29578e73236e0a56540b037a7d20f37bc1834b4823975ceb3428af909990,T2,2.4.0,True,rustls/aws-lc-rs 0.23.46,1.7.1|1.8.0|1.8.2,True,False,3.5.7,True,python,python,default-hybrid
+A,A1,triliumnext/trilium,latest,sha256:b97b3ca627049eefe01b4e4370ca1726789e3d5f1db34aa7d2fce92b295f869c,T3,,False,,,,,,,docker-entrypoint.sh,unresolved,
+A,A1,evcc/evcc,latest,sha256:9eb180e3cb86c45e81ff75c9e60d0029b346a17420690dab1a69b8a0d6020067,T3,,False,,,,,,,/app/entrypoint.sh,unresolved,
+A,A1,lobehub/lobe-chat,latest,sha256:8d70e212d1acc4b94397a3b42bae84c8b35fd2bdb3a49b4f340b5f9584395afd,T3,,False,,,,,,,/bin/node,binary:openssl,default-hybrid
+A,A1,warpdotdev/warp-agent,latest,sha256:b3a49aa855998d5fa43d0332c1dbc61e1859d15bad771609c6c6341e1b6ab016,T2,,False,,,,,3.0.22,False,/entrypoint.sh,unresolved,
+A,A1,amazon/aws-lambda-python,latest,sha256:01b4aadb2181e2aa473dd7eb8a125de366cbcf77e6aa75cc2b3b719775da49b4,T0,,False,,,,,3.0.8,False,/lambda-entrypoint.sh,unresolved,
+A,A1,mintplexlabs/anythingllm,latest,sha256:a71d09521042d39f5be23d38aac323e4aeb729577e10ad7fceeefdf884bf275f,T2,,False,,,,,3.0.13,False,/bin/bash,unresolved,
+A,A1,rocm/vllm-ci,latest,sha256:86553d650703d1d74a306808fc1ef8f5d218ac5c75c23de63842733c8f420bfb,T0,,False,,,,,,,/bin/bash,unresolved,
+A,A1,langflowai/langflow,latest,sha256:0b21174fd6f688bc7836b3b3312e4043c3ac37bf50dd5ffec1d2afeaf59c1800,T2,1.33.0,True,rustls/aws-lc-rs 0.23.46,1.7.1|1.8.0|1.8.2,True,False,3.5.9,True,langflow,unresolved,
+A,A1,linuxserver/foldingathome,latest,sha256:9b883797397b2e360d2e096b74e9c154e82b1739f9f41b8a4151c1b5249f9f44,T0,,False,,,,,,,/init,unresolved,
+A,A1,apache/hive,standalone-metastore-nightly,sha256:9848da014c13230212008f7cc878892379ce6e4b89ca97b3264b07765a23aa58,T2,,False,,,,,,,/entrypoint.sh,unresolved,
+A,A1,unclecode/crawl4ai,latest,sha256:14bcdc57464635d7e1467753eb540e438b3f7b21b0423c8b69fa6dbf4f40658f,T2,2.4.0,True,rustls/aws-lc-rs 0.23.46,1.7.1|1.8.0|1.8.2,True,False,3.0.22,False,bash,unresolved,
+A,A1,apache/zeppelin,0.12.1,sha256:9766bd623e38b80bb7ea2bda309184666196e3d2ba493ac6205217ff5a7525ec,T2,,False,,,,,1.1.1w,False,bin/zeppelin.sh,unresolved,
+A,A1,osgeo/gdal,alpine-small-3.6.3,sha256:cae5256b04c27b4877640e4ff8fc820054f36687d260a497cfdb038c52ec0fa2,T0,,False,,,,,,,/bin/sh,unresolved,
+A,A1,infiniflow/ragflow,latest,sha256:e469f9b718d006ca22c92cb8dc6e030a60ca59896411c697797c8d09ffd80b47,T2,,False,,,,,3.0.13,False,./entrypoint.sh,unresolved,
+A,A1,cbioportal/cbioportal,latest,sha256:c0edc0cf3837897af4372c276c84962609f5000b080089a2a593273a5b491cc3,T0,,False,,,,,3.0.13,False,/__cacert_entrypoint.sh,unresolved,
+A,A1,dynatrace/dynatrace-oneagent,1.335.97.20261123-122546,sha256:3067fd73205e1ad2976cb13c8657a293ee0c645b47e00fcccae1fde9ecd12d4e,T3,,False,,,,,,,/usr/bin/container-bootstrapper64,binary:openssl,default-hybrid
+A,A1,mathworks/matlab,latest,sha256:b32ac0c96dc5931b39d46f4a0480d823b577e8acfaf53c08f83e199ab0c7bbdc,T2,,False,,,,,3.5.5,True,/bin/run.sh,unresolved,
+A,A1,apache/beam_go_sdk,latest,sha256:a769dcb05070cdbcdbe3c1eecb056bad4681de7e7876a404c4be41487a1da456,T3,,False,,,,,,,/opt/apache/beam/boot,binary:go,default-hybrid
+A,A1,pragent/pr-agent,latest,sha256:f94507a64d3685bc6cf4df9c457fcf25ac501299c4a096b2ea0aba1db92200d4,T2,1.22.0,True,rustls/aws-lc-rs 0.23.37,1.4.1|1.4.2|1.4.3|1.5.0|1.5.1|1.5.2|1.6.0,True,False,3.5.7,True,python,python,default-hybrid
+A,A1,lissy93/web-check,latest,sha256:8878b5fab3ce70d5fb8cbc9715ee785b01ea6c83b86d07aa3101c24de33f79c9,T2,,False,,,,,,,node,binary:openssl,default-hybrid
+A,A1,dyrnq/open-webui,latest,sha256:db2eb3f650c0007966d6e8076ddb7a7401cef8936e523c99b0f6ac74f1ea7283,T2,1.33.0,True,rustls/aws-lc-rs 0.23.46,1.7.1|1.8.0|1.8.2,True,False,3.5.10,True,bash,unresolved,
+A,A1,onerahmet/openai-whisper-asr-webservice,latest,sha256:82fdb9e357ca65ebe7735849feb63b0082045d19d4282a3244f6f686597fb37f,T2,0.36.2,True,rustls/aws-lc-rs 0.23.46,1.7.1|1.8.0|1.8.2,True,False,3.5.9,True,whisper-asr-webservice,unresolved,
+A,A1,burakince/mlflow,latest,sha256:136684ef6768125d058672f0d6a1249aeb6487c399df3ff973eda2b10bedc343,T3,,False,,,,,3.5.7,True,mlflow,unresolved,
+A,A1,jupyter/nbviewer,latest,sha256:2eb040d822d5953dfb0181d09cdaed34d3c6e9a2a09f798c998784547c486f2c,T0,,False,,,,,1.1.1d,False,python,python,none
+A,A1,maximhq/bifrost,latest,sha256:f5d5d695095abe31bd5b42c20c27930dcc407211b99b889c01e1e14f81a31233,T3,,False,,,,,,,/app/docker-entrypoint.sh,unresolved,
+A,A1,elyra/kernel-r,dev,sha256:26bfc1166622b07a68aebe6e38ac5f87e9da6a31f60f6d60e8b6bbc4531d843f,T2,,False,,,,,3.6.5,True,-g,unresolved,
+A,A1,jupyter/r-notebook,latest,sha256:037fbac4923318026e0e23365e667def5fb0e0baf333b6c90ffa145304c770a1,T0,,False,,,,,3.1.3,False,-g,unresolved,
+A,A1,falkordb/falkordb,latest,sha256:de5c49ed0fb627ac101c7f27bb529641c4b960d04a4abac1ad36dbae079602ee,T2,,False,,,,,,,/var/lib/falkordb/bin/run.sh,unresolved,
+A,A1,jbarlow83/ocrmypdf,latest,sha256:8aff0b34d216958764bb61011ecbd96d2133ea150251710a00571fa4d055b114,T2,,False,,,,,3.5.5,True,/app/.venv/bin/ocrmypdf,unresolved,
+A,A1,nextstrain/nextclade,latest,sha256:780034d3bdf6794276be14ae029ed107769bfb888411abf1e06b2d3ea78ecde1,T2,,False,,,,,,,bash,unresolved,
+A,A1,mgibio/cle,latest,sha256:5705e493b7925aebcfbaabff87c890509b381296e1fcd1594e6a3bf3a4e6f52d,T0,,False,,,,,1.0.2g,False,/bin/bash,unresolved,
+A,A1,amazon/aws-sagemaker-kfp-components,1,sha256:b09f6dc42ab05365ee1ded0389d521bd47c7388553127f2d7deb2ab200e17d61,T0,,False,,,,,1.0.2k,False,bash,unresolved,
+A,A1,condaforge/miniforge3,latest,sha256:69d0e49dbf7aacfe57b47e3b5c1b9ce23e89e5767c4988cd518d63d0b94c5d07,T2,,False,,,,,3.6.5,True,/bin/bash,unresolved,
+A,A1,redislabs/redismod,latest,sha256:f8e639450a5c4c62834e4c5e7643119c9e132ea5e5b65c63ac61e72ceef26ba2,T0,,False,,,,,1.1.1n,False,redis-server,unresolved,
+A,A1,yanwk/comfyui-boot,cu126-slim-20261207,sha256:dab5487932eadd94cc676a6db9066d1487a737f54fa87323c9017319b7187ee6,T2,2.6.0,True,rustls/aws-lc-rs 0.23.46,1.7.1|1.8.0|1.8.2,True,False,3.1.4,False,bash,unresolved,
+A,A1,apache/yunikorn,web-1.10.0,sha256:265b1ed4557b38b8f1249248a33c171082db4c3716e8e41740e1dd12b627fba6,T3,,False,,,,,,,/yunikorn-web,binary:go,default-hybrid
+A,A1,library/sonarqube,latest,sha256:3716d75ab09e213b7147a5cf672e6a47e754aa9d10bcd4f30c6a6af24c1687ac,T0,,False,,,,,,,/opt/sonarqube/docker/entrypoint.sh,unresolved,
+A,A1,livepeer/ai-runner,latest,sha256:ed2c2ce6ef7c80c27660fe3bf1bb77300be09e55632a06ee57ec2a642ae1c00f,T2,0.36.0,True,rustls/ring 0.23.31,1.1.9|1.1.10|1.2.0|1.2.1,False,False,3.0.2,False,uv,binary:rustls/ring,none
+A,A1,elyra/kernel-tf-gpu-py,dev,sha256:9ea90a3fcf93cef28dc4952a5632db5e4cd91c64d2db38499b9b5a231ca50086,T1,,False,,,,,3.0.2,False,/usr/local/bin/bootstrap-kernel.sh,unresolved,
+A,A1,1panel/openclaw,latest,sha256:962de52b0b2f416bac860420b5beaab479e4364ccbd6acff410012b7758fe1b2,T2,,False,,,,,3.0.22,False,-s,unresolved,
+A,A1,blinkospace/blinko,latest,sha256:733a5a941b05115bdab35e20a42fd4efe937bcf8b78430f116ae1b4988fa58ed,T2,,False,,,,,3.5.9,True,docker-entrypoint.sh,unresolved,
+A,A1,apache/beam_python3.8_sdk,latest,sha256:6dd316f90c27057061ea1edd8e6d8b4f773b0c349f16226f99b05d6be4609b8b,T1,,False,,,,,3.0.14,False,/opt/apache/beam/boot,binary:go,draft-hybrid
+A,A1,ultralytics/ultralytics,latest,sha256:63907eb346136beff45aa8844a0615a8c30c73610d953e091da357595c0d5e5d,T2,,False,,,,,3.0.13,False,/bin/bash,unresolved,
+A,A1,opendatacube/datacube-statistician,latest,sha256:69524c0ba54c255c8352b5d20a5de6567142a53514f9408eed345ebf911bcac8,T0,,False,,,,,3.1.2,False,/bin/bash,unresolved,
+A,A2,isokoliuk/mcp-searxng,latest,sha256:2042e18d0bd3b9f18a5346c77a98b834494bfce5e49405f2e5b96db859f2cbf5,T3,,False,,,,,,,node,binary:openssl,default-hybrid
+A,A2,rocker/geospatial,latest,sha256:1de962d026f1db3d97aff35a04220fa2ab52ab390626bd177ce2f98bcfc3705a,T2,,False,,,,,3.5.5,True,/init,unresolved,
+A,A2,elyra/kernel-spark-r,dev,sha256:c4f4bd2eb2f04627207e5610f0dbb2503bedbedb6d9f7fc4cd8684b9f52d9791,T2,,False,,,,,3.6.5,True,/opt/entrypoint.sh,unresolved,
+A,A2,supercorp/supergateway,latest,sha256:cbf24ca5d9dcef38e97119fafd5d36f059979842b6abe4f4ff8b20652825bd17,T3,,False,,,,,,,supergateway,unresolved,
+A,A2,apache/beam_python3.7_sdk,latest,sha256:93829a05704e042764e6cb1dda010d83688ed68386c76c75b48d4be8f6770da1,T1,,False,,,,,1.1.1n,False,/opt/apache/beam/boot,binary:go,none
+A,A2,deepset/haystack,base-main,sha256:63d377a663aea9a3adfabb5388bed3eeced5448f63c73ba2992e67fac5c614b5,T3,,False,,,,,3.5.7,True,python3,python,default-hybrid
+A,A2,souhardyak/mcp-db-server,latest,sha256:eef3a05a583987bf0d12ce512d9aea1e1a3ba32fa7175746de9c7be02609f592,T3,,False,,,,,3.5.8,True,python,python,default-hybrid
+A,A2,asklokesh/loki-mode,latest,sha256:05357c0db14c174790f2b79e9c91e4c8220c1f1dd3e065d53d0b24401cbf17de,T2,2.6.0,True,rustls/aws-lc-rs 0.23.46,1.7.1|1.8.0|1.8.2,True,False,3.0.13,False,loki,unresolved,
+A,A2,boomi/flow,latest,sha256:6661938aa7333ecfc33426fa1e9efccc4010d4fc85102dc528ca951a3b7a0204,T2,,False,,,,,3.5.6,True,dotnet,unresolved,
+A,A2,hcltechaiforce/aiforce-mcs,v2.4.50,sha256:ca7c8ec300b0643edc22429b8afca569fbefcc0944b9741082fb53f6537a1315,T2,,False,,,,,3.5.10,True,docker-entrypoint.sh,unresolved,
+A,A2,unillett/impact,latest,sha256:1fd55702d80741789e827d0a01dbb52f26ec58c67d4bce11df4ba915129407e2,T0,,False,,,,,3.0.17,False,/bin/docker-entrypoint.sh,unresolved,
+A,A2,admonstrator/paperless-ai-next,latest,sha256:465aa33af7deae4e1642c5401df22d6f9d168b49804f0aa4722599c230898bac,T2,,False,,,,,3.5.7,True,./docker-entrypoint.sh,unresolved,
+A,A2,rocm/pytorch-nightly,latest,sha256:4fbfa18df1c02b00e839c131b611f69bef9c99cb1959162d67c3251552186f9c,T0,,False,,,,,3.0.13,False,/bin/bash,unresolved,
+A,A2,ulissigroup/kubeflow,gcr_20240821_195957,sha256:c9cc1ba88a14a2b5059078be146db9eb6e18a62a4ea41e07562fbb974de9aff5,T1,,False,,,,,3.3.1,False,/entrypoint.sh,unresolved,
+A,A2,enterpilot/gomodel,latest,sha256:9f62fc21948ac487e8265e806a4fdd95819e1cf0bf8480348879c38cedc3ff25,T3,,False,,,,,,,/gomodel,binary:go,default-hybrid
+A,A2,cupy/cupy,latest,sha256:b9b7d08848160ab7a467b445885383e83474ba1c0fd6e2a7be9e8da6c0c9e579,T0,,False,,,,,3.0.13,False,,unresolved,
+A,A2,huchukato/comfyui-qwenvl-runpod,mmh3-qwen21,sha256:877ea5693c8d981641a0130568c2c502306999a3c53257a1bbfde4b235d8431f,T2,2.6.0,True,rustls/aws-lc-rs 0.23.46,1.7.1|1.8.0|1.8.2,True,False,3.0.13,False,/usr/local/bin/custom-entrypoint.sh,unresolved,
+A,A2,mgibio/dna-alignment,latest,sha256:4dedfd9e4d8dbcc213d327b037c28d7511e4f5b5e2de1df8102963741d5579e9,T0,,False,,,,,1.0.2g,False,/bin/bash,unresolved,
+A,A2,mcpgate/mcpgate,latest,sha256:3d9ccfeb915d0099ef1888c481f8add902335c8dad8d79ff5fb4ba1bf81712c1,T2,1.33.0,True,rustls/aws-lc-rs 0.23.46,1.7.1|1.8.0|1.8.2,True,False,3.5.10,True,python,python,default-hybrid
+A,A2,seiggy/lucia-agenthost,latest,sha256:0c62acdf2be9a41daff1eafebe102758760b05419d9eb44b81780ae9700e4d30,T2,1.7.2,True,rustls/aws-lc-rs 0.23.46,1.7.1|1.8.0|1.8.2,True,False,3.0.13,False,dotnet,unresolved,
+A,A2,dograhai/dograh-api,latest,sha256:45ab8fdd3b748696be7212a6cd387d813f4bc503abb4118fac2860ca06636ba0,T2,,False,,,,,3.5.9,True,./scripts/start_services_docker.sh,unresolved,
+A,A2,wholelottahoopla/mcp-js,latest,sha256:bad4c515ac623aa51bdb81b98119c05a639e66ebb6def0baa3293de5bef35cbc,T3,,False,,,,,,,mcp-v8,binary:rustls/aws-lc-rs,default-hybrid
+A,A2,mcdaniel0073/smarter,latest,sha256:21190907855fbb3552bb1ff51a6941662aef7f0ba303868eb0ffad09a74437da,T2,,False,,,,,3.5.10,True,uvicorn,unresolved,
+A,A2,davidfuchs/mcp-uptime-kuma,latest,sha256:67eb0a78320409e5bf89c33949a88a8e23c58a2143df5a83993585750141924e,T3,,False,,,,,,,./docker-entrypoint.sh,unresolved,
+A,A2,apache/hadoop-runner,latest,sha256:11844e47624a5b67714b8324d96093180004523822b806dfd6dab7f29c576f39,T0,,False,,,,,1.0.2k,False,/opt/starter.sh,unresolved,
+A,A2,sombi/ollama-open-webui,base-torch2.7.0-cu128,sha256:8acd64ed4f263cb4af684a7fedde431df8d0c265f377207adcb25111bc0db161,T2,0.36.0,True,rustls/ring 0.23.31,1.1.9|1.1.10|1.2.0|1.2.1,False,False,,,/start.sh,unresolved,
+A,A2,opendatacube/geobase-runner,latest,sha256:a6a63995592c64163f02431ea04274426f0bdf87bf6c8e3e410db1c8e379fefb,T0,,False,,,,,1.1.1f,False,bash,unresolved,
+A,A2,library/sentry,latest,sha256:3150da91ef77bf6ec8d3f7cb554bfb201de911b6e1de224e9515d2a2a9953ed2,T0,,False,,,,,1.1.0l,False,/entrypoint.sh,unresolved,
+A,A2,staphb/emm-typing-tool,latest,sha256:de293f51b0e8159cfb79d2bf19d97daea541d02919c7dd2364e80696318a18a2,T0,,False,,,,,1.0.2g,False,/bin/bash,unresolved,
+A,A2,prantlf/ovai,latest,sha256:aba4570fefabde474cdab8603f84f3cfc0586b2185b24ba518c09b787937894e,T3,,False,,,,,,,/ovai,binary:go,default-hybrid
+A,A2,elehiggle/claude3mattermostchatbot,latest,sha256:8f9e75510ba5e3ed0a89cec249361953399e20d354fad3771724ce2f7e4d220b,T0,,False,,,,,3.0.15,False,python,python,none
+A,A2,opencsghq/omnibus-csghub,latest,sha256:34955287582d01969abbebd9e68b3d623f651fa64279fd067df4c0e26c8205fa,T2,,False,,,,,3.0.2,False,/scripts/entrypoint.sh,unresolved,
+A,A2,weibh/k8m,latest,sha256:664a155fb29fb3f263ac56d3a6d80374497dfb03154f10086b5c0c3b8098d63d,T1,,False,,,,,3.3.7,False,/app/reload.sh,unresolved,
+A,A2,openwhisk/python3aiaction,latest,sha256:471c2734f54b2deefa9f29fe4ac4568bc520af60a2ca4f6a48e5345e9bfa9cac,T0,,False,,,,,1.0.2g,False,cd,unresolved,
+A,A2,seemeai/llama-cpp,b7109,sha256:3575e192155aa580d3fa4a7790611f5a3b774d6b999433e72731eb378ba4dc47,T0,0.36.0,True,rustls/ring 0.23.31,1.1.9|1.1.10|1.2.0|1.2.1,False,False,1.1.1n,False,jupyter,unresolved,
+B,2024H1,pytorch/pytorch,2.3.0-cuda12.1-cudnn8-devel,sha256:1bb28822b361bdb2d8cde5a58f08337490bf6e73fc96b0aa1035268c295f3d00,T0,,False,,,,,3.0.13,False,,unresolved,
+B,2024H2,pytorch/pytorch,2.5.1-cuda11.8-cudnn9-runtime,sha256:7aac344854fbc920da85f9abccb8e397a5bf99445553df9f4dfbde18009f4cd3,T0,,False,,,,,3.3.2,False,/bin/bash,unresolved,
+B,2025H1,pytorch/pytorch,2.6.0-cuda11.8-cudnn9-runtime,sha256:2428b92ebbaeceba5572b98c18c8a94e43162bead6e88588ad54471147c58a20,T0,,False,,,,,3.4.0,False,/bin/bash,unresolved,
+B,2025H2,pytorch/pytorch,2.9.0-cuda12.6-cudnn9-runtime,sha256:0f15db5ce60580fec5911b667fe2201db5df5cffbe9bc2e5f69eff61fb2934e7,T2,,False,,,,,3.5.4,True,/bin/bash,unresolved,
+B,2026H1,pytorch/pytorch,2.12.0-cuda12.6-cudnn9-devel,sha256:32df3983bd9e3ce902afea25d92ba07b9823f6edd5f6bcd4338cbdce256947e0,T2,,False,,,,,3.0.13,False,/bin/bash,unresolved,
+B,2026H2,pytorch/pytorch,2.13.0-cuda13.0-cudnn9-devel,sha256:c74b2049d204a55233abace509fdb1f6bdbe2d169bee382ed2f06cac00ba76c4,T2,,False,,,,,3.0.13,False,/bin/bash,unresolved,
+B,2024H1,tensorflow/tensorflow,2.16.2-gpu-jupyter,sha256:91b5c32d03701cf77ec9f544fd30f3dca269b976b846528d0775801d030129ed,T1,,False,,,,,3.0.2,False,source,unresolved,
+B,2024H2,tensorflow/tensorflow,2.17.0,sha256:821b11952acfa67764c1f433a0629747ee49e30a69291811a2dcbef77b67cf33,T1,,False,,,,,3.0.2,False,/bin/bash,unresolved,
+B,2025H1,tensorflow/tensorflow,2.19.0-gpu-jupyter,sha256:5e13bcb08570ceab2ff5978463b8fb3cde12e21a6d781e222cc7b2a37bd5f1a9,T1,,False,,,,,3.0.2,False,source,unresolved,
+B,2025H2,tensorflow/tensorflow,2.20.0-gpu,sha256:ef97f51a830268acdffe8829a348c6d283702df7f30b117d3ed2e72129c28946,T1,,False,,,,,3.0.2,False,/bin/bash,unresolved,
+B,2026H1,tensorflow/tensorflow,2.21.0-gpu-jupyter,sha256:742a91e780b2d1d51a3352d1daf71415a73cc50594a3d7c0110d5f9949b7435b,T1,,False,,,,,3.0.2,False,source,unresolved,
+B,2026H2,tensorflow/tensorflow,latest-gpu-jupyter,sha256:82411f4189710239fe4e456fddc5b1f0ff0df79e43612f60258cf56f8e1e784c,T1,,False,,,,,3.0.2,False,source,unresolved,
+B,2024H1,tensorflow/serving,2.15.1-devel,sha256:bc396609076c7a996bdcb80f23481ba13bce96264daf38764292953cc1424052,T1,,False,,,,,1.1.1f,False,/bin/bash,unresolved,
+B,2024H2,tensorflow/serving,2.17.1-devel,sha256:8b4348df7373719f65a5a3d0282a991fac78c7d6eba5951888c76a06d4c4cbcb,T1,,False,,,,,1.1.1f,False,/bin/bash,unresolved,
+B,2025H1,tensorflow/serving,2.19.0,sha256:289a8ca157c7873098c49484ef6de53940f7443140a66a1cec5613181be18a53,T1,,False,,,,,,,/usr/bin/tf_serving_entrypoint.sh,unresolved,
+B,2026H1,tensorflow/serving,2.20.0-devel,sha256:579aa9607bff4f0156c891ebf92a7e863a85f32f46f4c50c7870705fad034aad,T1,,False,,,,,3.0.2,False,/bin/bash,unresolved,
+B,2026H2,tensorflow/serving,2.21.0-devel,sha256:bb3c8641821b8072960e601746096d7356777b9a81a9a574339d1fafe1e34d13,T1,,False,,,,,3.0.2,False,/bin/bash,unresolved,
+B,2024H1,vllm/vllm-openai,v0.3.0,sha256:a2191dbbfaf746e2ebcf16e8e328ddbeb1e1887188b1e59e2f513bf0c31618e0,T0,0.20.3,False,,,,,3.0.2,False,python3,python,none
+B,2024H2,vllm/vllm-openai,v0.6.1,sha256:0878b3e98977d9fa7a3015d309287871c597f4de2814673f2cc2310f7a3d44d4,T0,0.24.6,False,,,,,1.1.1f,False,python3,python,none
+B,2025H1,vllm/vllm-openai,v0.8.0,sha256:ce29db4955f06749d951cfa0ffd973741dcf9f1957d3166b6b5d75e86ff554ea,T0,0.29.3,False,,,,,3.0.2,False,python3,python,none
+B,2025H2,vllm/vllm-openai,v0.13.0-x86_64,sha256:1ae45c63e0578cf8ea690299c20b6a32a5c3ddf659e92ea15c0ae6b8040ba741,T2,0.36.0,True,rustls/ring 0.23.31,1.1.9|1.1.10|1.2.0|1.2.1,False,False,3.0.2,False,vllm,python,none
+B,2026H1,vllm/vllm-openai,stepfun37-cu129,sha256:037b967b6728830b74d69111ffb65bbfdff37a8f4c8a78f63c03c4c4a002b708,T2,1.16.4,True,rustls/aws-lc-rs 0.23.37,1.4.1|1.4.2|1.4.3|1.5.0|1.5.1|1.5.2|1.6.0,True,False,3.0.2,False,vllm,python,none
+B,2026H2,vllm/vllm-openai,v0.27.0-ubuntu2404,sha256:489d47af6fc9f787a271069a291559391bab75cc422b307f82844a5490c1849f,T2,1.27.0,True,rustls/aws-lc-rs 0.23.37,1.4.1|1.4.2|1.4.3|1.5.0|1.5.1|1.5.2|1.6.0,True,False,3.0.13,False,vllm,python,none
+B,2025H1,ollama/ollama,0.6.7,sha256:d63911ed3ad857ff7bc64c90cc672ac883b1ddd9fdb760ae2043674027398970,T2,,False,,,,,,,/bin/ollama,binary:go,default-hybrid
+B,2025H2,ollama/ollama,0.11.10-rocm,sha256:6327c1a59825f91af656fd32c7c6faa29fd6557fd06de458ffb358302a546553,T2,,False,,,,,,,/bin/ollama,binary:go,default-hybrid
+B,2026H1,ollama/ollama,0.30.0,sha256:17c6fdf679fc5da465ac14132801be16e92d3064dd31be33a41334697729aa36,T2,,False,,,,,,,/bin/ollama,binary:go,default-hybrid
+B,2026H2,ollama/ollama,0.40.14,sha256:bdf98cbc256dd2152d074bee07dc788745026eaa8a8667498a9a5cf237772ea4,T2,,False,,,,,,,/bin/ollama,binary:go,default-hybrid
+B,2025H2,lmsysorg/sglang,v0.5.6.post2-cu130-runtime,sha256:f484f95eee3d691662e16a67d0313b9d59b9653ae1cd209964f7b33d0eb26cf1,T2,0.36.0,True,rustls/ring 0.23.31,1.1.9|1.1.10|1.2.0|1.2.1,False,False,3.0.13,False,/bin/bash,unresolved,
+B,2026H1,lmsysorg/sglang,v0.5.13-cann9.0.0-a3,sha256:b43a5a13c3dd8d0a8e46cc8f5f4dc6c03d5b7dea79d7cd1c2815e4c82c240fbd,T2,1.18.0,True,rustls/aws-lc-rs 0.23.37,1.4.1|1.4.2|1.4.3|1.5.0|1.5.1|1.5.2|1.6.0,True,False,3.0.2,False,source,unresolved,
+B,2026H2,lmsysorg/sglang,v0.5.15.post1-xeon,sha256:c365eb5796b1a1fe42f6833f199cdb4e725bb8a469b9f37f1fadd95cf55d78df,T2,1.23.0,True,rustls/aws-lc-rs 0.23.37,1.4.1|1.4.2|1.4.3|1.5.0|1.5.1|1.5.2|1.6.0,True,False,3.0.13,False,/bin/bash,unresolved,
+B,2024H1,huggingface/transformers-pytorch-gpu,4.41.2,sha256:dba42187fd786ef209aecb92dbf8780bbffd97adffd32ee86cb2fccc448387ec,T1,0.23.0,False,,,,,1.1.1f,False,,unresolved,
+B,2025H2,huggingface/transformers-pytorch-gpu,latest,sha256:5273b08b13dd4e4931e57842c6955a15c752d95db612c70ccc1dd8e71f534636,T2,1.0.0rc6,True,rustls/ring 0.23.31,1.1.9|1.1.10|1.2.0|1.2.1,False,False,3.0.2,False,,unresolved,
+B,2024H1,openvino/model_server,2024.1,sha256:06af2be5425808fe62978b72df04826350f23137e10e3ae377ceefcdccd3d94b,T0,,False,,,,,3.0.2,False,/ovms/bin/ovms,unresolved,
+B,2024H2,openvino/model_server,2024.4,sha256:f2c43b9687bd34af8feb22041c4f29188aa610ab444893f06ce056f563e801d2,T0,,False,,,,,3.0.2,False,/ovms/bin/ovms,unresolved,
+B,2025H1,openvino/model_server,2025.1-gpu,sha256:3680a350fd669018e7e385a3145004cedb7bc2a9bebb1ed2c234e71f222ed440,T0,,False,,,,,3.0.13,False,/ovms/bin/ovms,unresolved,
+B,2025H2,openvino/model_server,2025.3-py,sha256:5431ac5989c3ae548cb8c954f6caf2a2fafa72ab254fbf90ab5db26381ddd9b8,T1,0.32.0,True,rustls/ring 0.23.31,1.1.9|1.1.10|1.2.0|1.2.1,False,False,3.0.13,False,/ovms/bin/ovms,unresolved,
+B,2026H1,openvino/model_server,2025.4.1-py,sha256:bb79c714f690bbfcad15631787f22cf7454f9bd384ae0f2e3c4b476c0b1a6837,T2,0.32.0,True,rustls/ring 0.23.31,1.1.9|1.1.10|1.2.0|1.2.1,False,False,3.0.13,False,/ovms/bin/ovms,unresolved,
+B,2026H2,openvino/model_server,2026.4.0-gpu,sha256:e7a448ec4eb885cab232a5f5ff8b9f41fb3b6f69401633c2af83cac260c40e8e,T0,,False,,,,,3.0.13,False,if,unresolved,
+B,2024H1,rocm/pytorch,rocm6.1.2_ubuntu22.04_py3.10_pytorch_release-2.1.2,sha256:c8b4e8dfcc64e9bf68bf1b38a16fbc5d65b653ec600f98d3290f66e16c8b6078,T1,,False,,,,,3.3.1,False,bash,unresolved,
+B,2024H2,rocm/pytorch,rocm6.2.3_ubuntu22.04_py3.10_pytorch_release_2.3.0,sha256:54422bee895f9e44bc5257ab03011aae532c5b7cfa39dda00a3000c46db81239,T1,,False,,,,,3.3.1,False,bash,unresolved,
+B,2025H1,rocm/pytorch,rocm6.3.2_ubuntu20.04_py3.9_pytorch_release_2.2.1,sha256:ca46ca3b8cf11ac9e7452730cbd54bace84e9851b8372f5d7279f7e3c0788b21,T1,,False,,,,,3.3.1,False,bash,unresolved,
+B,2025H2,rocm/pytorch,rocm7.1_ubuntu22.04_py3.10_pytorch_release_2.7.1,sha256:63046938303e2770b7a6de2a94ffa46f7c9b805a84707b222272f54b8d0be781,T0,,False,,,,,3.0.2,False,/bin/bash,unresolved,
+B,2026H1,rocm/pytorch,rocm7.2.4_ubuntu22.04_py3.10_pytorch_release_2.10.0,sha256:3b71b642af60419cd68156d3ab4114943a6d39b730d4dd6b33e8f6ffdb982f88,T0,,False,,,,,3.0.2,False,/bin/bash,unresolved,
+B,2026H2,rocm/pytorch,rocm10.0_ubuntu24.04_py3.12_pytorch_release_2.13.0,sha256:bbdaba66029f905321be3bbc95206a2d9a56a2bc5300877d146ad24d40db9a12,T0,,False,,,,,3.0.13,False,/bin/bash,unresolved,
+B,2025H2,nvidia/cuda,13.0.2-devel-oraclelinux8,sha256:648561925112027a21b615bbe43e99a5081ef7aa36f13746fe512bbaeb5ca711,T0,,False,,,,,,,,unresolved,
+B,2026H1,nvidia/cuda,13.2.1-cudnn-devel-rockylinux8,sha256:992a1828d5406f3cf80ba08df17de5bc50853be7dd76352583f9b5f82789af75,T0,,False,,,,,,,,unresolved,
+B,2026H2,nvidia/cuda,13.5.0-runtime-suse16,sha256:b5a93ad561934f2d766afc9194a0632385fa57f4ee64e360e7752b2ac859e81f,T3,,False,,,,,,,,unresolved,

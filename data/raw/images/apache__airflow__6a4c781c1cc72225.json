@@ -1,0 +1,728 @@
+{
+ "repository": "apache/airflow",
+ "tag": "latest",
+ "scanned_utc": "2026-12-09T10:31:36Z",
+ "index_digest": "sha256:a8d9d19c563c768b2bc605ef26440f28a9164ea886064e99c599b057432ff572",
+ "ratelimit_remaining_after": null,
+ "attestations": null,
+ "manifest_digest": "sha256:6a4c781c1cc722250139fa804ccbec0b898d66e9070d432f9ae22dacae6d94d4",
+ "config_created": "2026-11-06T12:36:00.321032719Z",
+ "env": [
+  "PATH=/root/bin:/home/airflow/.local/bin:/usr/python/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+  "PYTHON_VERSION=3.13.18"
+ ],
+ "layers": [
+  {
+   "digest": "sha256:d96c629aea05653b27709e03a7d61e18a4e8c3a5182c4dbc967ac459b757961b",
+   "size": 181389,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+zstd"
+  },
+  {
+   "digest": "sha256:7dd375afdfa9478d3ba48e8ada6e8367187577649b11bb297caa9df7cd86f6e7",
+   "size": 39452012,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+zstd"
+  },
+  {
+   "digest": "sha256:2a3a3b117b5735049b50fb5960fe49eaa9de7395318ba3fb1c69d2b64a5914fb",
+   "size": 443,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+zstd"
+  },
+  {
+   "digest": "sha256:122b3d8130d6d1f9cc69207f4f9a1523b76663ccca1728d20bb372b7549fa8dd",
+   "size": 19390,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+zstd"
+  },
+  {
+   "digest": "sha256:14dec0eb9397417e0efdca1509e034b0401beaa2c286385213f88ea3e1435946",
+   "size": 6417,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+zstd"
+  },
+  {
+   "digest": "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+   "size": 32,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:c1b5a06a80a70c06cdbf4ab230c3d70a17fda9f57adcc1c52aa94cd44f84b92e",
+   "size": 10470,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:ec476eeda31b936f508da2b0773c6b70e7b1da067aaf39090ff3871491f8afe7",
+   "size": 97363968,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:d8e30ea1698ac048089d3c8455594a2ba2ee82bd297339633f99d876fcbdaf43",
+   "size": 2664,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:f993bee01a0c7b8c12c5bd775ec9294927947b83baf43ac33d45734f1b7b67e7",
+   "size": 7583,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:b19a6b881c519f87f1c35c0397a5edc3da763e5a422684d50052ad119f40083b",
+   "size": 2607,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:f84e5ac072fa62f6fcc4131b92723f648ff785c57cd3407307d1e3a6702d6e02",
+   "size": 25690494,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:27f90811415c875568dbe009a954a11f48e5b05da78e32d59e2e22ae1727d746",
+   "size": 493144218,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:358d4451bcf8a64fe822ed4628061aadff2a4354c535d5fd082dbbbc945e019c",
+   "size": 7173,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:c559cfd41af02c2e6b91a5acdecfc0983af931c30e05deaab9b0745b7a83d548",
+   "size": 30496,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:62ee21ebdf5ce16242ece9d3aefa1963766fad51c8df92e046c643d35a8a5451",
+   "size": 4157,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:4b3838502dbc4b7f150b103723f6b02f4dc8f8c9404ba20e9caf07ae7ef6cda0",
+   "size": 906,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:8809629c72a2e0b1e26a5ebbd87fb9203c8aa4f5658aa447f0afc6cc7a3938e6",
+   "size": 291,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:c9492c537c9321041f0a29ccecc86921c7cda24e713904cf79485ec7f44b5131",
+   "size": 5914,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:6b9a7beea5b3bbe025465b12b33dedd4e25b1e443845f19784e0492e24e6fb51",
+   "size": 1065,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:46d0fd3752bde24d4a55f21ca8368753d2f0961a3dc8ffc31489283e32e089cd",
+   "size": 114,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:a375fb8a9b8b7c81a67e4668732e5afcc534730df688147005143bc89dc3f823",
+   "size": 431,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:93151ca22bef1d199af7373e36f584bae51b2256cd645f82dcf09e633f38cd7d",
+   "size": 430,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+   "size": 32,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  }
+ ],
+ "compressed_bytes": 655932696,
+ "cosign_signature_tag_present": false,
+ "inventory": {
+  "library_instances": [
+   {
+    "library": "rust-rustls",
+    "version": "0.23.45",
+    "path": "home/airflow/.local/bin/uv",
+    "path_class": "other",
+    "implementation_marker": true,
+    "pq_markers": [
+     "MLKEM_standalone_group",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "rustls": [
+      "0.23.45"
+     ],
+     "aws-lc-rs": [
+      "1.18.0"
+     ],
+     "tokio-rustls": [
+      "0.26.5"
+     ],
+     "hyper-rustls": [
+      "0.27.7"
+     ]
+    }
+   },
+   {
+    "library": "rust-aws-lc-rs",
+    "version": "1.18.0",
+    "path": "home/airflow/.local/bin/uv",
+    "path_class": "other",
+    "implementation_marker": true,
+    "pq_markers": [
+     "MLKEM_standalone_group",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "rustls": [
+      "0.23.45"
+     ],
+     "aws-lc-rs": [
+      "1.18.0"
+     ],
+     "tokio-rustls": [
+      "0.26.5"
+     ],
+     "hyper-rustls": [
+      "0.27.7"
+     ]
+    }
+   },
+   {
+    "library": "openssl",
+    "version": "4.0.3",
+    "path": "home/airflow/.local/lib/python3.13/site-packages/cryptography/hazmat/bindings/_rust.abi3.so",
+    "path_class": "python-package",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "openssl": [
+      "0.10.81"
+     ],
+     "openssl-sys": [
+      "0.9.117"
+     ]
+    }
+   },
+   {
+    "library": "rust-openssl",
+    "version": "0.10.81",
+    "path": "home/airflow/.local/lib/python3.13/site-packages/cryptography/hazmat/bindings/_rust.abi3.so",
+    "path_class": "python-package",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "openssl": [
+      "0.10.81"
+     ],
+     "openssl-sys": [
+      "0.9.117"
+     ]
+    }
+   },
+   {
+    "library": "boringssl",
+    "version": null,
+    "path": "home/airflow/.local/lib/python3.13/site-packages/grpc/_cython/cygrpc.cpython-313-x86_64-linux-gnu.so",
+    "path_class": "python-package",
+    "implementation_marker": true,
+    "pq_markers": [
+     "Kyber_draft_hybrid",
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "rust-rustls",
+    "version": "0.23.46",
+    "path": "home/airflow/.local/lib/python3.13/site-packages/hf_xet/hf_xet.abi3.so",
+    "path_class": "python-package",
+    "implementation_marker": true,
+    "pq_markers": [
+     "MLKEM_standalone_group",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "rustls": [
+      "0.23.46"
+     ],
+     "aws-lc-rs": [
+      "1.18.1"
+     ],
+     "tokio-rustls": [
+      "0.26.4"
+     ],
+     "hyper-rustls": [
+      "0.27.7"
+     ]
+    }
+   },
+   {
+    "library": "rust-aws-lc-rs",
+    "version": "1.18.1",
+    "path": "home/airflow/.local/lib/python3.13/site-packages/hf_xet/hf_xet.abi3.so",
+    "path_class": "python-package",
+    "implementation_marker": true,
+    "pq_markers": [
+     "MLKEM_standalone_group",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "rustls": [
+      "0.23.46"
+     ],
+     "aws-lc-rs": [
+      "1.18.1"
+     ],
+     "tokio-rustls": [
+      "0.26.4"
+     ],
+     "hyper-rustls": [
+      "0.27.7"
+     ]
+    }
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.8",
+    "path": "home/airflow/.local/lib/python3.13/site-packages/mysql/vendor/libcrypto.so.3",
+    "path_class": "python-package",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.8",
+    "path": "home/airflow/.local/lib/python3.13/site-packages/psycopg2_binary.libs/libcrypto-fb8d5b21.so.3",
+    "path_class": "python-package",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.8",
+    "path": "home/airflow/.local/lib/python3.13/site-packages/psycopg_binary.libs/libcrypto-2d1629ee.so.3",
+    "path_class": "python-package",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.6.2",
+    "path": "home/airflow/.local/lib/python3.13/site-packages/pyarrow/libarrow.so.2500",
+    "path_class": "python-package",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.6.2",
+    "path": "home/airflow/.local/lib/python3.13/site-packages/pyarrow/libarrow_flight.so.2500",
+    "path_class": "python-package",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "rust-rustls",
+    "version": "0.23.46",
+    "path": "home/airflow/.local/share/uv/tools/prek/bin/prek",
+    "path_class": "other",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "MLKEM_standalone_group",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "rustls": [
+      "0.23.46"
+     ],
+     "aws-lc-rs": [
+      "1.18.2"
+     ],
+     "tokio-rustls": [
+      "0.26.4"
+     ],
+     "hyper-rustls": [
+      "0.27.9"
+     ]
+    }
+   },
+   {
+    "library": "rust-aws-lc-rs",
+    "version": "1.18.2",
+    "path": "home/airflow/.local/share/uv/tools/prek/bin/prek",
+    "path_class": "other",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "MLKEM_standalone_group",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "rustls": [
+      "0.23.46"
+     ],
+     "aws-lc-rs": [
+      "1.18.2"
+     ],
+     "tokio-rustls": [
+      "0.26.4"
+     ],
+     "hyper-rustls": [
+      "0.27.9"
+     ]
+    }
+   },
+   {
+    "library": "rust-rustls",
+    "version": "0.23.46",
+    "path": "home/airflow/.local/share/uv/tools/prek/bin/uv",
+    "path_class": "other",
+    "implementation_marker": true,
+    "pq_markers": [
+     "MLKEM_standalone_group",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "rustls": [
+      "0.23.46"
+     ],
+     "aws-lc-rs": [
+      "1.18.0"
+     ],
+     "tokio-rustls": [
+      "0.26.6"
+     ],
+     "hyper-rustls": [
+      "0.27.7"
+     ]
+    }
+   },
+   {
+    "library": "rust-aws-lc-rs",
+    "version": "1.18.0",
+    "path": "home/airflow/.local/share/uv/tools/prek/bin/uv",
+    "path_class": "other",
+    "implementation_marker": true,
+    "pq_markers": [
+     "MLKEM_standalone_group",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "rustls": [
+      "0.23.46"
+     ],
+     "aws-lc-rs": [
+      "1.18.0"
+     ],
+     "tokio-rustls": [
+      "0.26.6"
+     ],
+     "hyper-rustls": [
+      "0.27.7"
+     ]
+    }
+   },
+   {
+    "library": "go-crypto-tls",
+    "version": "go1.26.10",
+    "go_links_crypto_tls": true,
+    "path": "usr/bin/docker",
+    "path_class": "system-binary",
+    "implementation_marker": false,
+    "pq_markers": [
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.7",
+    "path": "usr/bin/openssl",
+    "path_class": "system-binary",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.7",
+    "path": "usr/lib/x86_64-linux-gnu/libcrypto.so.3",
+    "path_class": "system-library",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "gnutls",
+    "version": "3.8.9",
+    "path": "usr/lib/x86_64-linux-gnu/libgnutls.so.30.40.3",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm"
+    ],
+    "rust_crates": {}
+   }
+  ],
+  "pq_marker_files": [
+   {
+    "path": "home/airflow/.local/lib/python3.13/site-packages/_mysql_connector.cpython-313-x86_64-linux-gnu.so",
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "MLKEM_standalone_group",
+     "X25519MLKEM768"
+    ]
+   },
+   {
+    "path": "home/airflow/.local/lib/python3.13/site-packages/mysql/vendor/libssl.so.3",
+    "pq_markers": [
+     "Kyber_draft_hybrid",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ]
+   },
+   {
+    "path": "home/airflow/.local/lib/python3.13/site-packages/psycopg2_binary.libs/libssl-8bd944e8.so.3",
+    "pq_markers": [
+     "Kyber_draft_hybrid",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ]
+   },
+   {
+    "path": "home/airflow/.local/lib/python3.13/site-packages/psycopg_binary.libs/libssl-8bd944e8.so.3",
+    "pq_markers": [
+     "Kyber_draft_hybrid",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ]
+   },
+   {
+    "path": "home/airflow/.local/lib/python3.13/site-packages/pyarrow/libparquet.so.2500",
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ]
+   },
+   {
+    "path": "home/airflow/.local/lib/python3.13/site-packages/ray/_raylet.so",
+    "pq_markers": [
+     "Kyber_draft_hybrid"
+    ]
+   },
+   {
+    "path": "home/airflow/.local/lib/python3.13/site-packages/ray/core/src/ray/gcs/gcs_server",
+    "pq_markers": [
+     "Kyber_draft_hybrid"
+    ]
+   },
+   {
+    "path": "home/airflow/.local/lib/python3.13/site-packages/ray/core/src/ray/raylet/raylet",
+    "pq_markers": [
+     "Kyber_draft_hybrid"
+    ]
+   },
+   {
+    "path": "usr/bin/ssh",
+    "pq_markers": [
+     "X25519MLKEM768"
+    ]
+   },
+   {
+    "path": "usr/bin/ssh-keyscan",
+    "pq_markers": [
+     "X25519MLKEM768"
+    ]
+   },
+   {
+    "path": "usr/lib/openssh/ssh-keysign",
+    "pq_markers": [
+     "X25519MLKEM768"
+    ]
+   },
+   {
+    "path": "usr/lib/x86_64-linux-gnu/libssl.so.3",
+    "pq_markers": [
+     "Kyber_draft_hybrid",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ]
+   }
+  ],
+  "os_packages": {
+   "deb:ca-certificates": "20250419+deb13u1+dhi0",
+   "deb:libgcrypt20": "1.11.0-7+deb13u1+dhi1",
+   "deb:libgnutls30t64": "3.8.9-3+deb13u4+dhi2",
+   "deb:libssl3t64": "3.5.7-1~deb13u3+dhi0",
+   "deb:openssl": "3.5.7-1~deb13u3+dhi0"
+  },
+  "python_packages": {
+   "aiohttp": [
+    "3.14.3",
+    "3.14.5"
+   ],
+   "boto3": [
+    "1.43.117"
+   ],
+   "botocore": [
+    "1.43.117"
+   ],
+   "certifi": [
+    "2026.10.23"
+   ],
+   "cryptography": [
+    "50.0.2"
+   ],
+   "grpcio": [
+    "1.85.1"
+   ],
+   "httpx": [
+    "0.28.1"
+   ],
+   "huggingface-hub": [
+    "2.4.0"
+   ],
+   "paramiko": [
+    "5.1.0"
+   ],
+   "pyopenssl": [
+    "26.4.0"
+   ],
+   "requests": [
+    "2.34.2"
+   ],
+   "urllib3": [
+    "2.8.0"
+   ]
+  },
+  "java": [],
+  "os_release": {
+   "ID": "debian",
+   "VERSION_ID": "13",
+   "PRETTY_NAME": "Docker Hardened Images/Debian GNU/Linux 13 (trixie)"
+  },
+  "private_key_hits": {
+   "python-package": 29
+  },
+  "python_ssl_modules": [
+   {
+    "path": "usr/lib/python3.13/lib-dynload/_ssl.cpython-313-x86_64-linux-gnu.so",
+    "needed": [
+     "libssl.so.3",
+     "libcrypto.so.3",
+     "libc.so.6"
+    ],
+    "runpath": []
+   }
+  ],
+  "scanner_version": 4,
+  "layer_file_counts": [
+   29,
+   7210,
+   3,
+   1,
+   4,
+   0,
+   1,
+   7126,
+   1,
+   4,
+   3,
+   675,
+   53467,
+   1,
+   1,
+   1,
+   1,
+   1,
+   7,
+   2,
+   0,
+   1,
+   1,
+   0
+  ]
+ },
+ "scan_seconds": 16.4
+}

@@ -1,0 +1,36 @@
+{
+ "signed_repos": 3100,
+ "in_census_listing": 3100,
+ "signed_repos_without_weight_files": 113,
+ "with_weight_files": {
+  "repos": 2987,
+  "all_weights_covered": 85,
+  "some_covered": 2531,
+  "none_covered": 371,
+  "none_covered_with_repo_level_artefact": 189,
+  "weight_files": 1682348,
+  "weight_files_covered": 2827,
+  "median_share_covered": 0.001183431952662722
+ },
+ "top_author": "Thireus",
+ "top_author_only": {
+  "repos": 2528,
+  "all_weights_covered": 0,
+  "some_covered": 2528,
+  "none_covered": 0,
+  "none_covered_with_repo_level_artefact": 0,
+  "weight_files": 1677957,
+  "weight_files_covered": 2528,
+  "median_share_covered": 0.001336898395721925
+ },
+ "excluding_top_author": {
+  "repos": 459,
+  "all_weights_covered": 85,
+  "some_covered": 3,
+  "none_covered": 371,
+  "none_covered_with_repo_level_artefact": 189,
+  "weight_files": 4391,
+  "weight_files_covered": 299,
+  "median_share_covered": 0.0
+ }
+}

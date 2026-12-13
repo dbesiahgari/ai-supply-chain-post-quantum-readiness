@@ -1,0 +1,476 @@
+{
+ "repository": "falkordb/falkordb",
+ "tag": "latest",
+ "scanned_utc": "2026-12-09T10:53:08Z",
+ "index_digest": "sha256:56160275dcd432daf441e761873c0747016ae222d9be4218433f5d009bf02079",
+ "ratelimit_remaining_after": "80;w=3600",
+ "attestations": null,
+ "manifest_digest": "sha256:de5c49ed0fb627ac101c7f27bb529641c4b960d04a4abac1ad36dbae079602ee",
+ "config_created": "2026-11-24T08:42:44.355599212Z",
+ "env": [
+  "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+ ],
+ "layers": [
+  {
+   "digest": "sha256:517b871c26eac1b24d47992388bcc20e2afba3643a89e8c4a3921bfa5e1d1d28",
+   "size": 42166579,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:96aae9022e0e1b310a415e7c2ff1b435d853e8eabb2711cc70f4ad4010cc81b7",
+   "size": 389,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:89e524d409b1dbb02ffb7c2d0a11ccd3bb99cf439158e73c2f6647d0f561b1a8",
+   "size": 7909393,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:01dd5d6d3604f2590bdda29653aacf6832f7305bdd8f88acb5f4191cac19899b",
+   "size": 238,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:73fc3cff029e935a96cc3986f43dc9f8fcf62ad834760b03015fa04824234ec4",
+   "size": 2835340,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+   "size": 32,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:3ff1acf98e08020838c6634d1f808dc279d1511acbfd2c952d19a574eea0b16b",
+   "size": 21169,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:24531d67d40ca5cedb69a6ec3c8cbb84483f84b886024b892b18b8f7bfeeb1fc",
+   "size": 3643,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:a19e6d4afb393d7267d9afb4f2327a901c0ae21eb4d14de0298e712e12c91763",
+   "size": 911,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+   "size": 32,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:add7f5f215f6acd2f094c85f04e6d2c8aebdad11fb0a67357fef8cc2d0b1e6c7",
+   "size": 21876821,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+   "size": 32,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:ad6a539742cf961a7c98e45961a496a01bef4f70171106f03afbd402620802d9",
+   "size": 71899,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:f36944187daf98943befcc187b66d541f7523691449c4924252c63f2a9af6536",
+   "size": 51031045,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:dc24d3bb1491af4735feb39703aea253309a7d15e91e4a55b17ba4c48c813bcb",
+   "size": 69765864,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:0695dd9f1f3f716f1c821b73cc264b5c708ddb48be997f5e7637486b3b27db35",
+   "size": 1403,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:96c768790892b5aedecdfd67310fcf473e5d74572753ead497b60b954eefa9f6",
+   "size": 119,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  }
+ ],
+ "compressed_bytes": 195684909,
+ "cosign_signature_tag_present": false,
+ "inventory": {
+  "library_instances": [
+   {
+    "library": "openssl",
+    "version": "3.5.5",
+    "path": "usr/bin/openssl",
+    "path_class": "system-binary",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.5",
+    "path": "usr/lib/x86_64-linux-gnu/libcrypto.so.3",
+    "path_class": "system-library",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.9",
+    "path": "usr/local/bin/node",
+    "path_class": "system-binary",
+    "implementation_marker": true,
+    "pq_markers": [
+     "Kyber_draft_hybrid",
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "go-crypto-tls",
+    "version": "go1.25.0",
+    "go_links_crypto_tls": false,
+    "path": "usr/sbin/gosu",
+    "path_class": "system-binary",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "rust-rustls",
+    "version": "0.23.46",
+    "path": "var/lib/falkordb/bin/falkordb.so",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "rustls": [
+      "0.23.46"
+     ],
+     "ring": [
+      "0.17.14"
+     ]
+    }
+   },
+   {
+    "library": "rust-ring",
+    "version": "0.17.14",
+    "path": "var/lib/falkordb/bin/falkordb.so",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "rustls": [
+      "0.23.46"
+     ],
+     "ring": [
+      "0.17.14"
+     ]
+    }
+   },
+   {
+    "library": "rust-rustls",
+    "version": "0.23.36",
+    "path": "var/lib/falkordb/browser/node_modules/@falkordb/text-to-cypher/text-to-cypher.linux-arm64-gnu.node",
+    "path_class": "node-module",
+    "implementation_marker": false,
+    "pq_markers": [
+     "MLKEM_standalone_group",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "rustls": [
+      "0.23.36"
+     ],
+     "aws-lc-rs": [
+      "1.17.0"
+     ],
+     "tokio-rustls": [
+      "0.26.4"
+     ],
+     "hyper-rustls": [
+      "0.27.7"
+     ]
+    }
+   },
+   {
+    "library": "rust-aws-lc-rs",
+    "version": "1.17.0",
+    "path": "var/lib/falkordb/browser/node_modules/@falkordb/text-to-cypher/text-to-cypher.linux-arm64-gnu.node",
+    "path_class": "node-module",
+    "implementation_marker": false,
+    "pq_markers": [
+     "MLKEM_standalone_group",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "rustls": [
+      "0.23.36"
+     ],
+     "aws-lc-rs": [
+      "1.17.0"
+     ],
+     "tokio-rustls": [
+      "0.26.4"
+     ],
+     "hyper-rustls": [
+      "0.27.7"
+     ]
+    }
+   },
+   {
+    "library": "rust-rustls",
+    "version": "0.23.36",
+    "path": "var/lib/falkordb/browser/node_modules/@falkordb/text-to-cypher/text-to-cypher.linux-arm64-musl.node",
+    "path_class": "node-module",
+    "implementation_marker": false,
+    "pq_markers": [
+     "MLKEM_standalone_group",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "rustls": [
+      "0.23.36"
+     ],
+     "aws-lc-rs": [
+      "1.17.0"
+     ],
+     "tokio-rustls": [
+      "0.26.4"
+     ],
+     "hyper-rustls": [
+      "0.27.7"
+     ]
+    }
+   },
+   {
+    "library": "rust-aws-lc-rs",
+    "version": "1.17.0",
+    "path": "var/lib/falkordb/browser/node_modules/@falkordb/text-to-cypher/text-to-cypher.linux-arm64-musl.node",
+    "path_class": "node-module",
+    "implementation_marker": false,
+    "pq_markers": [
+     "MLKEM_standalone_group",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "rustls": [
+      "0.23.36"
+     ],
+     "aws-lc-rs": [
+      "1.17.0"
+     ],
+     "tokio-rustls": [
+      "0.26.4"
+     ],
+     "hyper-rustls": [
+      "0.27.7"
+     ]
+    }
+   },
+   {
+    "library": "aws-lc",
+    "version": "1.73.0",
+    "path": "var/lib/falkordb/browser/node_modules/@falkordb/text-to-cypher/text-to-cypher.linux-x64-gnu.node",
+    "path_class": "node-module",
+    "implementation_marker": true,
+    "pq_markers": [
+     "MLKEM_standalone_group",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "aws-lc-rs": [
+      "1.17.0"
+     ],
+     "tokio-rustls": [
+      "0.26.4"
+     ],
+     "rustls": [
+      "0.23.36"
+     ],
+     "hyper-rustls": [
+      "0.27.7"
+     ]
+    }
+   },
+   {
+    "library": "rust-rustls",
+    "version": "0.23.36",
+    "path": "var/lib/falkordb/browser/node_modules/@falkordb/text-to-cypher/text-to-cypher.linux-x64-gnu.node",
+    "path_class": "node-module",
+    "implementation_marker": true,
+    "pq_markers": [
+     "MLKEM_standalone_group",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "aws-lc-rs": [
+      "1.17.0"
+     ],
+     "tokio-rustls": [
+      "0.26.4"
+     ],
+     "rustls": [
+      "0.23.36"
+     ],
+     "hyper-rustls": [
+      "0.27.7"
+     ]
+    }
+   },
+   {
+    "library": "rust-aws-lc-rs",
+    "version": "1.17.0",
+    "path": "var/lib/falkordb/browser/node_modules/@falkordb/text-to-cypher/text-to-cypher.linux-x64-gnu.node",
+    "path_class": "node-module",
+    "implementation_marker": true,
+    "pq_markers": [
+     "MLKEM_standalone_group",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "aws-lc-rs": [
+      "1.17.0"
+     ],
+     "tokio-rustls": [
+      "0.26.4"
+     ],
+     "rustls": [
+      "0.23.36"
+     ],
+     "hyper-rustls": [
+      "0.27.7"
+     ]
+    }
+   },
+   {
+    "library": "rust-rustls",
+    "version": "0.23.36",
+    "path": "var/lib/falkordb/browser/node_modules/@falkordb/text-to-cypher/text-to-cypher.linux-x64-musl.node",
+    "path_class": "node-module",
+    "implementation_marker": true,
+    "pq_markers": [
+     "MLKEM_standalone_group",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "rustls": [
+      "0.23.36"
+     ],
+     "aws-lc-rs": [
+      "1.17.0"
+     ],
+     "tokio-rustls": [
+      "0.26.4"
+     ],
+     "hyper-rustls": [
+      "0.27.7"
+     ]
+    }
+   },
+   {
+    "library": "rust-aws-lc-rs",
+    "version": "1.17.0",
+    "path": "var/lib/falkordb/browser/node_modules/@falkordb/text-to-cypher/text-to-cypher.linux-x64-musl.node",
+    "path_class": "node-module",
+    "implementation_marker": true,
+    "pq_markers": [
+     "MLKEM_standalone_group",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "rustls": [
+      "0.23.36"
+     ],
+     "aws-lc-rs": [
+      "1.17.0"
+     ],
+     "tokio-rustls": [
+      "0.26.4"
+     ],
+     "hyper-rustls": [
+      "0.27.7"
+     ]
+    }
+   }
+  ],
+  "pq_marker_files": [
+   {
+    "path": "usr/lib/x86_64-linux-gnu/libssl.so.3",
+    "pq_markers": [
+     "Kyber_draft_hybrid",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ]
+   }
+  ],
+  "os_packages": {
+   "deb:ca-certificates": "20260816ubuntu0.26.04.2",
+   "deb:libgcrypt20": "1.12.0-2ubuntu1.1",
+   "deb:libssl3t64": "3.5.5-1ubuntu3.7",
+   "deb:openssl": "3.5.5-1ubuntu3.7"
+  },
+  "python_packages": {},
+  "java": [],
+  "os_release": {
+   "PRETTY_NAME": "Ubuntu 26.04.1 LTS",
+   "VERSION_ID": "26.04",
+   "ID": "ubuntu"
+  },
+  "private_key_hits": {
+   "other": 2
+  },
+  "python_ssl_modules": [],
+  "scanner_version": 4,
+  "layer_file_counts": [
+   5491,
+   1,
+   498,
+   0,
+   3,
+   0,
+   3,
+   1,
+   1,
+   0,
+   1,
+   0,
+   17,
+   1,
+   3289,
+   1,
+   0
+  ]
+ },
+ "scan_seconds": 7.0
+}

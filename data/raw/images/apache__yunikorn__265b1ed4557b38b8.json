@@ -1,0 +1,59 @@
+{
+ "repository": "apache/yunikorn",
+ "tag": "web-1.10.0",
+ "scanned_utc": "2026-12-09T10:54:47Z",
+ "index_digest": "sha256:90e6a62a578aee46695a44736ada7ff116653bfaf6963268ade33b7f37af7350",
+ "ratelimit_remaining_after": null,
+ "attestations": null,
+ "manifest_digest": "sha256:265b1ed4557b38b8f1249248a33c171082db4c3716e8e41740e1dd12b627fba6",
+ "config_created": "2026-10-06T11:59:54.77204613Z",
+ "env": [
+  "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+ ],
+ "layers": [
+  {
+   "digest": "sha256:dd1a4a8c3fb35679ae1911214976f6ab46d56a1ca5748a8dcd38fc3ffa357056",
+   "size": 5184496,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:a7c193c3c65f14cb1b0f8c1c8c11ddcc14d09dc92c964a8ade1ae98e698611e0",
+   "size": 2094414,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  }
+ ],
+ "compressed_bytes": 7278910,
+ "cosign_signature_tag_present": false,
+ "inventory": {
+  "library_instances": [
+   {
+    "library": "go-crypto-tls",
+    "version": "go1.26.7",
+    "go_links_crypto_tls": true,
+    "path": "yunikorn-web",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   }
+  ],
+  "pq_marker_files": [],
+  "os_packages": {},
+  "python_packages": {},
+  "java": [],
+  "os_release": null,
+  "private_key_hits": {},
+  "python_ssl_modules": [],
+  "scanner_version": 4,
+  "layer_file_counts": [
+   3,
+   77
+  ]
+ },
+ "scan_seconds": 1.3
+}

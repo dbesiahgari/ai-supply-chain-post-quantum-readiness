@@ -1,0 +1,871 @@
+{
+ "hybrid_first_offer": "O1 s_client default",
+ "hybrid_last_offer": "O3 hf_xet 1.3.0",
+ "servers": {
+  "GnuTLS 3.8.14 gnutls-serv": {
+   "O1 s_client default": {
+    "outcome": "classical",
+    "hello_retry_request": "",
+    "negotiated_group": "X25519"
+   },
+   "O2 s_client hybrid first, X25519 share": {
+    "outcome": "classical",
+    "hello_retry_request": "",
+    "negotiated_group": "X25519"
+   },
+   "O3 s_client hybrid last, X25519 share": {
+    "outcome": "classical",
+    "hello_retry_request": "",
+    "negotiated_group": "X25519"
+   },
+   "O3 hf_xet 1.3.0": {
+    "outcome": "classical",
+    "hello_retry_request": "",
+    "negotiated_group": "X25519"
+   },
+   "O3 hf_xet 1.8.2": {
+    "outcome": "classical",
+    "hello_retry_request": "",
+    "negotiated_group": "X25519"
+   },
+   "O4 s_client classical": {
+    "outcome": "classical",
+    "hello_retry_request": "",
+    "negotiated_group": "X25519"
+   },
+   "O4 hf_xet 1.2.1": {
+    "outcome": "classical",
+    "hello_retry_request": "",
+    "negotiated_group": "X25519"
+   }
+  },
+  "Go 1.22.12 crypto/tls": {
+   "O1 s_client default": {
+    "outcome": "classical",
+    "hello_retry_request": "",
+    "negotiated_group": "X25519"
+   },
+   "O2 s_client hybrid first, X25519 share": {
+    "outcome": "classical",
+    "hello_retry_request": "",
+    "negotiated_group": "X25519"
+   },
+   "O3 s_client hybrid last, X25519 share": {
+    "outcome": "classical",
+    "hello_retry_request": "",
+    "negotiated_group": "X25519"
+   },
+   "O3 hf_xet 1.3.0": {
+    "outcome": "classical",
+    "hello_retry_request": "",
+    "negotiated_group": "X25519"
+   },
+   "O3 hf_xet 1.8.2": {
+    "outcome": "classical",
+    "hello_retry_request": "",
+    "negotiated_group": "X25519"
+   },
+   "O4 s_client classical": {
+    "outcome": "classical",
+    "hello_retry_request": "",
+    "negotiated_group": "X25519"
+   },
+   "O4 hf_xet 1.2.1": {
+    "outcome": "classical",
+    "hello_retry_request": "",
+    "negotiated_group": "X25519"
+   }
+  },
+  "Go 1.23.12 crypto/tls": {
+   "O1 s_client default": {
+    "outcome": "classical",
+    "hello_retry_request": "",
+    "negotiated_group": "X25519"
+   },
+   "O2 s_client hybrid first, X25519 share": {
+    "outcome": "classical",
+    "hello_retry_request": "",
+    "negotiated_group": "X25519"
+   },
+   "O3 s_client hybrid last, X25519 share": {
+    "outcome": "classical",
+    "hello_retry_request": "",
+    "negotiated_group": "X25519"
+   },
+   "O3 hf_xet 1.3.0": {
+    "outcome": "classical",
+    "hello_retry_request": "",
+    "negotiated_group": "X25519"
+   },
+   "O3 hf_xet 1.8.2": {
+    "outcome": "classical",
+    "hello_retry_request": "",
+    "negotiated_group": "X25519"
+   },
+   "O4 s_client classical": {
+    "outcome": "classical",
+    "hello_retry_request": "",
+    "negotiated_group": "X25519"
+   },
+   "O4 hf_xet 1.2.1": {
+    "outcome": "classical",
+    "hello_retry_request": "",
+    "negotiated_group": "X25519"
+   }
+  },
+  "Go 1.24.13 crypto/tls": {
+   "O1 s_client default": {
+    "outcome": "hybrid",
+    "hello_retry_request": "",
+    "negotiated_group": "X25519MLKEM768"
+   },
+   "O2 s_client hybrid first, X25519 share": {
+    "outcome": "hybrid",
+    "hello_retry_request": "X25519MLKEM768",
+    "negotiated_group": "X25519MLKEM768"
+   },
+   "O3 s_client hybrid last, X25519 share": {
+    "outcome": "hybrid",
+    "hello_retry_request": "X25519MLKEM768",
+    "negotiated_group": "X25519MLKEM768"
+   },
+   "O3 hf_xet 1.3.0": {
+    "outcome": "hybrid",
+    "hello_retry_request": "X25519MLKEM768",
+    "negotiated_group": "X25519MLKEM768"
+   },
+   "O3 hf_xet 1.8.2": {
+    "outcome": "hybrid",
+    "hello_retry_request": "X25519MLKEM768",
+    "negotiated_group": "X25519MLKEM768"
+   },
+   "O4 s_client classical": {
+    "outcome": "classical",
+    "hello_retry_request": "",
+    "negotiated_group": "X25519"
+   },
+   "O4 hf_xet 1.2.1": {
+    "outcome": "classical",
+    "hello_retry_request": "",
+    "negotiated_group": "X25519"
+   }
+  },
+  "Node.js v20.19.0 tls": {
+   "O1 s_client default": {
+    "outcome": "classical",
+    "hello_retry_request": "",
+    "negotiated_group": "X25519"
+   },
+   "O2 s_client hybrid first, X25519 share": {
+    "outcome": "classical",
+    "hello_retry_request": "",
+    "negotiated_group": "X25519"
+   },
+   "O3 s_client hybrid last, X25519 share": {
+    "outcome": "classical",
+    "hello_retry_request": "",
+    "negotiated_group": "X25519"
+   },
+   "O3 hf_xet 1.3.0": {
+    "outcome": "classical",
+    "hello_retry_request": "",
+    "negotiated_group": "X25519"
+   },
+   "O3 hf_xet 1.8.2": {
+    "outcome": "classical",
+    "hello_retry_request": "",
+    "negotiated_group": "X25519"
+   },
+   "O4 s_client classical": {
+    "outcome": "classical",
+    "hello_retry_request": "",
+    "negotiated_group": "X25519"
+   },
+   "O4 hf_xet 1.2.1": {
+    "outcome": "classical",
+    "hello_retry_request": "",
+    "negotiated_group": "X25519"
+   }
+  },
+  "Node.js v24.24.0 tls": {
+   "O1 s_client default": {
+    "outcome": "hybrid",
+    "hello_retry_request": "",
+    "negotiated_group": "X25519MLKEM768"
+   },
+   "O2 s_client hybrid first, X25519 share": {
+    "outcome": "hybrid",
+    "hello_retry_request": "X25519MLKEM768",
+    "negotiated_group": "X25519MLKEM768"
+   },
+   "O3 s_client hybrid last, X25519 share": {
+    "outcome": "hybrid",
+    "hello_retry_request": "X25519MLKEM768",
+    "negotiated_group": "X25519MLKEM768"
+   },
+   "O3 hf_xet 1.3.0": {
+    "outcome": "hybrid",
+    "hello_retry_request": "X25519MLKEM768",
+    "negotiated_group": "X25519MLKEM768"
+   },
+   "O3 hf_xet 1.8.2": {
+    "outcome": "hybrid",
+    "hello_retry_request": "X25519MLKEM768",
+    "negotiated_group": "X25519MLKEM768"
+   },
+   "O4 s_client classical": {
+    "outcome": "classical",
+    "hello_retry_request": "",
+    "negotiated_group": "X25519"
+   },
+   "O4 hf_xet 1.2.1": {
+    "outcome": "classical",
+    "hello_retry_request": "",
+    "negotiated_group": "X25519"
+   }
+  },
+  "OpenSSL 3.5.10 s_server": {
+   "O1 s_client default": {
+    "outcome": "hybrid",
+    "hello_retry_request": "",
+    "negotiated_group": "X25519MLKEM768"
+   },
+   "O2 s_client hybrid first, X25519 share": {
+    "outcome": "hybrid",
+    "hello_retry_request": "X25519MLKEM768",
+    "negotiated_group": "X25519MLKEM768"
+   },
+   "O3 s_client hybrid last, X25519 share": {
+    "outcome": "hybrid",
+    "hello_retry_request": "X25519MLKEM768",
+    "negotiated_group": "X25519MLKEM768"
+   },
+   "O3 hf_xet 1.3.0": {
+    "outcome": "hybrid",
+    "hello_retry_request": "X25519MLKEM768",
+    "negotiated_group": "X25519MLKEM768"
+   },
+   "O3 hf_xet 1.8.2": {
+    "outcome": "hybrid",
+    "hello_retry_request": "X25519MLKEM768",
+    "negotiated_group": "X25519MLKEM768"
+   },
+   "O4 s_client classical": {
+    "outcome": "classical",
+    "hello_retry_request": "",
+    "negotiated_group": "X25519"
+   },
+   "O4 hf_xet 1.2.1": {
+    "outcome": "classical",
+    "hello_retry_request": "",
+    "negotiated_group": "X25519"
+   }
+  },
+  "Python 3.12 ssl on OpenSSL 3.5.10": {
+   "O1 s_client default": {
+    "outcome": "hybrid",
+    "hello_retry_request": "",
+    "negotiated_group": "X25519MLKEM768"
+   },
+   "O2 s_client hybrid first, X25519 share": {
+    "outcome": "hybrid",
+    "hello_retry_request": "X25519MLKEM768",
+    "negotiated_group": "X25519MLKEM768"
+   },
+   "O3 s_client hybrid last, X25519 share": {
+    "outcome": "hybrid",
+    "hello_retry_request": "X25519MLKEM768",
+    "negotiated_group": "X25519MLKEM768"
+   },
+   "O3 hf_xet 1.3.0": {
+    "outcome": "hybrid",
+    "hello_retry_request": "X25519MLKEM768",
+    "negotiated_group": "X25519MLKEM768"
+   },
+   "O3 hf_xet 1.8.2": {
+    "outcome": "hybrid",
+    "hello_retry_request": "X25519MLKEM768",
+    "negotiated_group": "X25519MLKEM768"
+   },
+   "O4 s_client classical": {
+    "outcome": "classical",
+    "hello_retry_request": "",
+    "negotiated_group": "X25519"
+   },
+   "O4 hf_xet 1.2.1": {
+    "outcome": "classical",
+    "hello_retry_request": "",
+    "negotiated_group": "X25519"
+   }
+  }
+ },
+ "A1": {
+  "resolved": 19,
+  "matched": 18,
+  "lab_servers": {
+   "Go 1.22.12 crypto/tls": 1,
+   "Go 1.23.12 crypto/tls": 1,
+   "Go 1.24.13 crypto/tls": 8,
+   "Node.js v24.24.0 tls": 2,
+   "OpenSSL 3.5.10 s_server": 2,
+   "Python 3.12 ssl on OpenSSL 3.5.10": 3,
+   "no hybrid group (version rule)": 1,
+   "not tested (rustls/ring)": 1
+  },
+  "hybrid_with_hybrid_first_offer": 15,
+  "hybrid_with_hybrid_last_offer": 15
+ },
+ "A2": {
+  "resolved": 9,
+  "matched": 8,
+  "lab_servers": {
+   "Go 1.22.12 crypto/tls": 1,
+   "Go 1.24.13 crypto/tls": 2,
+   "Node.js v24.24.0 tls": 1,
+   "Python 3.12 ssl on OpenSSL 3.5.10": 3,
+   "no hybrid group (version rule)": 1,
+   "not tested (rustls/aws-lc-rs)": 1
+  },
+  "hybrid_with_hybrid_first_offer": 6,
+  "hybrid_with_hybrid_last_offer": 6
+ },
+ "frameB": {
+  "resolved": 10,
+  "matched": 10,
+  "lab_servers": {
+   "Go 1.24.13 crypto/tls": 4,
+   "no hybrid group (version rule)": 6
+  },
+  "hybrid_with_hybrid_first_offer": 4,
+  "hybrid_with_hybrid_last_offer": 4
+ },
+ "all": {
+  "resolved": 38,
+  "matched": 36,
+  "lab_servers": {
+   "Go 1.22.12 crypto/tls": 2,
+   "Go 1.23.12 crypto/tls": 1,
+   "Go 1.24.13 crypto/tls": 14,
+   "Node.js v24.24.0 tls": 3,
+   "OpenSSL 3.5.10 s_server": 2,
+   "Python 3.12 ssl on OpenSSL 3.5.10": 6,
+   "no hybrid group (version rule)": 8,
+   "not tested (rustls/aws-lc-rs)": 1,
+   "not tested (rustls/ring)": 1
+  },
+  "hybrid_with_hybrid_first_offer": 25,
+  "hybrid_with_hybrid_last_offer": 25
+ },
+ "go_default_hybrid_entry_versions": {
+  "go1.24.0": 2,
+  "go1.25.5": 1,
+  "go1.26.0": 1,
+  "go1.26.10": 1,
+  "go1.26.11": 1,
+  "go1.26.2": 1,
+  "go1.26.5": 1,
+  "go1.26.7": 1,
+  "go1.27.4": 5
+ },
+ "A1_hybrid_last_offer_by_role": {
+  "interpreter": 5,
+  "launcher or CLI": 5,
+  "named program": 5
+ },
+ "entries": [
+  {
+   "frame": "A",
+   "stratum": "A1",
+   "repository": "ollama/ollama",
+   "tag": "latest",
+   "entry": "/bin/ollama",
+   "stack": "binary:go default-hybrid",
+   "lab_server": "Go 1.24.13 crypto/tls",
+   "go_version": "go1.26.11",
+   "hybrid_first_offer_outcome": "hybrid",
+   "hybrid_last_offer_outcome": "hybrid",
+   "role": "named program"
+  },
+  {
+   "frame": "A",
+   "stratum": "A1",
+   "repository": "intel/intel-gpu-plugin",
+   "tag": "0.37.3",
+   "entry": "/usr/local/bin/intel_gpu_device_plugin",
+   "stack": "binary:go default-hybrid",
+   "lab_server": "Go 1.24.13 crypto/tls",
+   "go_version": "go1.27.4",
+   "hybrid_first_offer_outcome": "hybrid",
+   "hybrid_last_offer_outcome": "hybrid",
+   "role": "launcher or CLI"
+  },
+  {
+   "frame": "A",
+   "stratum": "A1",
+   "repository": "semitechnologies/weaviate",
+   "tag": "latest",
+   "entry": "/bin/weaviate",
+   "stack": "binary:go default-hybrid",
+   "lab_server": "Go 1.24.13 crypto/tls",
+   "go_version": "go1.27.4",
+   "hybrid_first_offer_outcome": "hybrid",
+   "hybrid_last_offer_outcome": "hybrid",
+   "role": "named program"
+  },
+  {
+   "frame": "A",
+   "stratum": "A1",
+   "repository": "typesense/typesense",
+   "tag": "31.0.rc29",
+   "entry": "/opt/typesense-server",
+   "stack": "binary:openssl default-hybrid",
+   "lab_server": "OpenSSL 3.5.10 s_server",
+   "go_version": "",
+   "hybrid_first_offer_outcome": "hybrid",
+   "hybrid_last_offer_outcome": "hybrid",
+   "role": "named program"
+  },
+  {
+   "frame": "A",
+   "stratum": "A1",
+   "repository": "trinodb/trino",
+   "tag": "latest",
+   "entry": "/usr/lib/trino/bin/launcher",
+   "stack": "binary:go default-hybrid",
+   "lab_server": "Go 1.24.13 crypto/tls",
+   "go_version": "go1.26.5",
+   "hybrid_first_offer_outcome": "hybrid",
+   "hybrid_last_offer_outcome": "hybrid",
+   "role": "launcher or CLI"
+  },
+  {
+   "frame": "A",
+   "stratum": "A1",
+   "repository": "deepquestai/deepstack",
+   "tag": "latest",
+   "entry": "/app/server/server",
+   "stack": "binary:go none",
+   "lab_server": "Go 1.22.12 crypto/tls",
+   "go_version": "go1.17.6",
+   "hybrid_first_offer_outcome": "classical",
+   "hybrid_last_offer_outcome": "classical",
+   "role": "named program"
+  },
+  {
+   "frame": "A",
+   "stratum": "A1",
+   "repository": "scaleway/cli",
+   "tag": "latest",
+   "entry": "/usr/bin/scw",
+   "stack": "binary:go default-hybrid",
+   "lab_server": "Go 1.24.13 crypto/tls",
+   "go_version": "go1.27.4",
+   "hybrid_first_offer_outcome": "hybrid",
+   "hybrid_last_offer_outcome": "hybrid",
+   "role": "launcher or CLI"
+  },
+  {
+   "frame": "A",
+   "stratum": "A1",
+   "repository": "arizephoenix/phoenix",
+   "tag": "latest",
+   "entry": "/usr/bin/python3.13",
+   "stack": "python default-hybrid",
+   "lab_server": "Python 3.12 ssl on OpenSSL 3.5.10",
+   "go_version": "",
+   "hybrid_first_offer_outcome": "hybrid",
+   "hybrid_last_offer_outcome": "hybrid",
+   "role": "interpreter"
+  },
+  {
+   "frame": "A",
+   "stratum": "A1",
+   "repository": "bluenviron/mediamtx",
+   "tag": "latest",
+   "entry": "/mediamtx",
+   "stack": "binary:go default-hybrid",
+   "lab_server": "Go 1.24.13 crypto/tls",
+   "go_version": "go1.27.4",
+   "hybrid_first_offer_outcome": "hybrid",
+   "hybrid_last_offer_outcome": "hybrid",
+   "role": "named program"
+  },
+  {
+   "frame": "A",
+   "stratum": "A1",
+   "repository": "satorinet/satorineuron",
+   "tag": "latest",
+   "entry": "python",
+   "stack": "python default-hybrid",
+   "lab_server": "Python 3.12 ssl on OpenSSL 3.5.10",
+   "go_version": "",
+   "hybrid_first_offer_outcome": "hybrid",
+   "hybrid_last_offer_outcome": "hybrid",
+   "role": "interpreter"
+  },
+  {
+   "frame": "A",
+   "stratum": "A1",
+   "repository": "lobehub/lobe-chat",
+   "tag": "latest",
+   "entry": "/bin/node",
+   "stack": "binary:openssl default-hybrid",
+   "lab_server": "Node.js v24.24.0 tls",
+   "go_version": "",
+   "hybrid_first_offer_outcome": "hybrid",
+   "hybrid_last_offer_outcome": "hybrid",
+   "role": "interpreter"
+  },
+  {
+   "frame": "A",
+   "stratum": "A1",
+   "repository": "dynatrace/dynatrace-oneagent",
+   "tag": "1.335.97.20261123-122546",
+   "entry": "/usr/bin/container-bootstrapper64",
+   "stack": "binary:openssl default-hybrid",
+   "lab_server": "OpenSSL 3.5.10 s_server",
+   "go_version": "",
+   "hybrid_first_offer_outcome": "hybrid",
+   "hybrid_last_offer_outcome": "hybrid",
+   "role": "launcher or CLI"
+  },
+  {
+   "frame": "A",
+   "stratum": "A1",
+   "repository": "apache/beam_go_sdk",
+   "tag": "latest",
+   "entry": "/opt/apache/beam/boot",
+   "stack": "binary:go default-hybrid",
+   "lab_server": "Go 1.24.13 crypto/tls",
+   "go_version": "go1.26.2",
+   "hybrid_first_offer_outcome": "hybrid",
+   "hybrid_last_offer_outcome": "hybrid",
+   "role": "launcher or CLI"
+  },
+  {
+   "frame": "A",
+   "stratum": "A1",
+   "repository": "pragent/pr-agent",
+   "tag": "latest",
+   "entry": "python",
+   "stack": "python default-hybrid",
+   "lab_server": "Python 3.12 ssl on OpenSSL 3.5.10",
+   "go_version": "",
+   "hybrid_first_offer_outcome": "hybrid",
+   "hybrid_last_offer_outcome": "hybrid",
+   "role": "interpreter"
+  },
+  {
+   "frame": "A",
+   "stratum": "A1",
+   "repository": "lissy93/web-check",
+   "tag": "latest",
+   "entry": "node",
+   "stack": "binary:openssl default-hybrid",
+   "lab_server": "Node.js v24.24.0 tls",
+   "go_version": "",
+   "hybrid_first_offer_outcome": "hybrid",
+   "hybrid_last_offer_outcome": "hybrid",
+   "role": "interpreter"
+  },
+  {
+   "frame": "A",
+   "stratum": "A1",
+   "repository": "jupyter/nbviewer",
+   "tag": "latest",
+   "entry": "python",
+   "stack": "python none",
+   "lab_server": "no hybrid group (version rule)",
+   "go_version": "",
+   "hybrid_first_offer_outcome": "classical",
+   "hybrid_last_offer_outcome": "classical",
+   "role": "interpreter"
+  },
+  {
+   "frame": "A",
+   "stratum": "A1",
+   "repository": "apache/yunikorn",
+   "tag": "web-1.10.0",
+   "entry": "/yunikorn-web",
+   "stack": "binary:go default-hybrid",
+   "lab_server": "Go 1.24.13 crypto/tls",
+   "go_version": "go1.26.7",
+   "hybrid_first_offer_outcome": "hybrid",
+   "hybrid_last_offer_outcome": "hybrid",
+   "role": "named program"
+  },
+  {
+   "frame": "A",
+   "stratum": "A1",
+   "repository": "livepeer/ai-runner",
+   "tag": "latest",
+   "entry": "uv",
+   "stack": "binary:rustls/ring none",
+   "lab_server": "not tested (rustls/ring)",
+   "go_version": "",
+   "hybrid_first_offer_outcome": "",
+   "hybrid_last_offer_outcome": "",
+   "role": "named program"
+  },
+  {
+   "frame": "A",
+   "stratum": "A1",
+   "repository": "apache/beam_python3.8_sdk",
+   "tag": "latest",
+   "entry": "/opt/apache/beam/boot",
+   "stack": "binary:go draft-hybrid",
+   "lab_server": "Go 1.23.12 crypto/tls",
+   "go_version": "go1.23.2",
+   "hybrid_first_offer_outcome": "classical",
+   "hybrid_last_offer_outcome": "classical",
+   "role": "launcher or CLI"
+  },
+  {
+   "frame": "A",
+   "stratum": "A2",
+   "repository": "isokoliuk/mcp-searxng",
+   "tag": "latest",
+   "entry": "node",
+   "stack": "binary:openssl default-hybrid",
+   "lab_server": "Node.js v24.24.0 tls",
+   "go_version": "",
+   "hybrid_first_offer_outcome": "hybrid",
+   "hybrid_last_offer_outcome": "hybrid",
+   "role": "interpreter"
+  },
+  {
+   "frame": "A",
+   "stratum": "A2",
+   "repository": "apache/beam_python3.7_sdk",
+   "tag": "latest",
+   "entry": "/opt/apache/beam/boot",
+   "stack": "binary:go none",
+   "lab_server": "Go 1.22.12 crypto/tls",
+   "go_version": "go1.20.2",
+   "hybrid_first_offer_outcome": "classical",
+   "hybrid_last_offer_outcome": "classical",
+   "role": "launcher or CLI"
+  },
+  {
+   "frame": "A",
+   "stratum": "A2",
+   "repository": "deepset/haystack",
+   "tag": "base-main",
+   "entry": "python3",
+   "stack": "python default-hybrid",
+   "lab_server": "Python 3.12 ssl on OpenSSL 3.5.10",
+   "go_version": "",
+   "hybrid_first_offer_outcome": "hybrid",
+   "hybrid_last_offer_outcome": "hybrid",
+   "role": "interpreter"
+  },
+  {
+   "frame": "A",
+   "stratum": "A2",
+   "repository": "souhardyak/mcp-db-server",
+   "tag": "latest",
+   "entry": "python",
+   "stack": "python default-hybrid",
+   "lab_server": "Python 3.12 ssl on OpenSSL 3.5.10",
+   "go_version": "",
+   "hybrid_first_offer_outcome": "hybrid",
+   "hybrid_last_offer_outcome": "hybrid",
+   "role": "interpreter"
+  },
+  {
+   "frame": "A",
+   "stratum": "A2",
+   "repository": "enterpilot/gomodel",
+   "tag": "latest",
+   "entry": "/gomodel",
+   "stack": "binary:go default-hybrid",
+   "lab_server": "Go 1.24.13 crypto/tls",
+   "go_version": "go1.27.4",
+   "hybrid_first_offer_outcome": "hybrid",
+   "hybrid_last_offer_outcome": "hybrid",
+   "role": "named program"
+  },
+  {
+   "frame": "A",
+   "stratum": "A2",
+   "repository": "mcpgate/mcpgate",
+   "tag": "latest",
+   "entry": "python",
+   "stack": "python default-hybrid",
+   "lab_server": "Python 3.12 ssl on OpenSSL 3.5.10",
+   "go_version": "",
+   "hybrid_first_offer_outcome": "hybrid",
+   "hybrid_last_offer_outcome": "hybrid",
+   "role": "interpreter"
+  },
+  {
+   "frame": "A",
+   "stratum": "A2",
+   "repository": "wholelottahoopla/mcp-js",
+   "tag": "latest",
+   "entry": "mcp-v8",
+   "stack": "binary:rustls/aws-lc-rs default-hybrid",
+   "lab_server": "not tested (rustls/aws-lc-rs)",
+   "go_version": "",
+   "hybrid_first_offer_outcome": "",
+   "hybrid_last_offer_outcome": "",
+   "role": "named program"
+  },
+  {
+   "frame": "A",
+   "stratum": "A2",
+   "repository": "prantlf/ovai",
+   "tag": "latest",
+   "entry": "/ovai",
+   "stack": "binary:go default-hybrid",
+   "lab_server": "Go 1.24.13 crypto/tls",
+   "go_version": "go1.25.5",
+   "hybrid_first_offer_outcome": "hybrid",
+   "hybrid_last_offer_outcome": "hybrid",
+   "role": "named program"
+  },
+  {
+   "frame": "A",
+   "stratum": "A2",
+   "repository": "elehiggle/claude3mattermostchatbot",
+   "tag": "latest",
+   "entry": "python",
+   "stack": "python none",
+   "lab_server": "no hybrid group (version rule)",
+   "go_version": "",
+   "hybrid_first_offer_outcome": "classical",
+   "hybrid_last_offer_outcome": "classical",
+   "role": "interpreter"
+  },
+  {
+   "frame": "B",
+   "stratum": "2024H1",
+   "repository": "vllm/vllm-openai",
+   "tag": "v0.3.0",
+   "entry": "python3",
+   "stack": "python none",
+   "lab_server": "no hybrid group (version rule)",
+   "go_version": "",
+   "hybrid_first_offer_outcome": "classical",
+   "hybrid_last_offer_outcome": "classical",
+   "role": "interpreter"
+  },
+  {
+   "frame": "B",
+   "stratum": "2024H2",
+   "repository": "vllm/vllm-openai",
+   "tag": "v0.6.1",
+   "entry": "python3",
+   "stack": "python none",
+   "lab_server": "no hybrid group (version rule)",
+   "go_version": "",
+   "hybrid_first_offer_outcome": "classical",
+   "hybrid_last_offer_outcome": "classical",
+   "role": "interpreter"
+  },
+  {
+   "frame": "B",
+   "stratum": "2025H1",
+   "repository": "vllm/vllm-openai",
+   "tag": "v0.8.0",
+   "entry": "python3",
+   "stack": "python none",
+   "lab_server": "no hybrid group (version rule)",
+   "go_version": "",
+   "hybrid_first_offer_outcome": "classical",
+   "hybrid_last_offer_outcome": "classical",
+   "role": "interpreter"
+  },
+  {
+   "frame": "B",
+   "stratum": "2025H2",
+   "repository": "vllm/vllm-openai",
+   "tag": "v0.13.0-x86_64",
+   "entry": "vllm",
+   "stack": "python none",
+   "lab_server": "no hybrid group (version rule)",
+   "go_version": "",
+   "hybrid_first_offer_outcome": "classical",
+   "hybrid_last_offer_outcome": "classical",
+   "role": "named program"
+  },
+  {
+   "frame": "B",
+   "stratum": "2026H1",
+   "repository": "vllm/vllm-openai",
+   "tag": "stepfun37-cu129",
+   "entry": "vllm",
+   "stack": "python none",
+   "lab_server": "no hybrid group (version rule)",
+   "go_version": "",
+   "hybrid_first_offer_outcome": "classical",
+   "hybrid_last_offer_outcome": "classical",
+   "role": "named program"
+  },
+  {
+   "frame": "B",
+   "stratum": "2026H2",
+   "repository": "vllm/vllm-openai",
+   "tag": "v0.27.0-ubuntu2404",
+   "entry": "vllm",
+   "stack": "python none",
+   "lab_server": "no hybrid group (version rule)",
+   "go_version": "",
+   "hybrid_first_offer_outcome": "classical",
+   "hybrid_last_offer_outcome": "classical",
+   "role": "named program"
+  },
+  {
+   "frame": "B",
+   "stratum": "2025H1",
+   "repository": "ollama/ollama",
+   "tag": "0.6.7",
+   "entry": "/bin/ollama",
+   "stack": "binary:go default-hybrid",
+   "lab_server": "Go 1.24.13 crypto/tls",
+   "go_version": "go1.24.0",
+   "hybrid_first_offer_outcome": "hybrid",
+   "hybrid_last_offer_outcome": "hybrid",
+   "role": "named program"
+  },
+  {
+   "frame": "B",
+   "stratum": "2025H2",
+   "repository": "ollama/ollama",
+   "tag": "0.11.10-rocm",
+   "entry": "/bin/ollama",
+   "stack": "binary:go default-hybrid",
+   "lab_server": "Go 1.24.13 crypto/tls",
+   "go_version": "go1.24.0",
+   "hybrid_first_offer_outcome": "hybrid",
+   "hybrid_last_offer_outcome": "hybrid",
+   "role": "named program"
+  },
+  {
+   "frame": "B",
+   "stratum": "2026H1",
+   "repository": "ollama/ollama",
+   "tag": "0.30.0",
+   "entry": "/bin/ollama",
+   "stack": "binary:go default-hybrid",
+   "lab_server": "Go 1.24.13 crypto/tls",
+   "go_version": "go1.26.0",
+   "hybrid_first_offer_outcome": "hybrid",
+   "hybrid_last_offer_outcome": "hybrid",
+   "role": "named program"
+  },
+  {
+   "frame": "B",
+   "stratum": "2026H2",
+   "repository": "ollama/ollama",
+   "tag": "0.40.14",
+   "entry": "/bin/ollama",
+   "stack": "binary:go default-hybrid",
+   "lab_server": "Go 1.24.13 crypto/tls",
+   "go_version": "go1.26.10",
+   "hybrid_first_offer_outcome": "hybrid",
+   "hybrid_last_offer_outcome": "hybrid",
+   "role": "named program"
+  }
+ ]
+}

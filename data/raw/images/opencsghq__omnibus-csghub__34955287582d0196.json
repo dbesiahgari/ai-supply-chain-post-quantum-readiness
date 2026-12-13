@@ -1,0 +1,996 @@
+{
+ "repository": "opencsghq/omnibus-csghub",
+ "tag": "latest",
+ "scanned_utc": "2026-12-09T11:12:47Z",
+ "index_digest": "sha256:79c4aa0fc939c024c56182e56335cd3e841902e1344fe25ea0b2facc9fbd37dc",
+ "ratelimit_remaining_after": "97;w=3600",
+ "attestations": null,
+ "manifest_digest": "sha256:34955287582d01969abbebd9e68b3d623f651fa64279fd067df4c0e26c8205fa",
+ "config_created": "2026-11-16T09:00:49.015444637Z",
+ "env": [
+  "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/opt/csghub/embedded/bin"
+ ],
+ "layers": [
+  {
+   "digest": "sha256:e735f3a6b70199ad991c5715d965a4d858540eca2be18be0d889698e5a0a3e8c",
+   "size": 29535686,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:8823fc084764d477b0c25717ca034209d8d5e1f6b4aa68c6c2b1e4138bb8ce59",
+   "size": 981,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:0d459fdb13d68f3437683dc55ad89dd6462ba5a98a5989a8af40c6f8ed701e31",
+   "size": 236397,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:073d3a6c730d6cfbd88fc942ab96f29fc2bad19aa9ee46e8da9ca270f2636666",
+   "size": 32769,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:9c131f82fd6097fe120760a9e2b5662ebac75caa37d3cceef9cff338063858fc",
+   "size": 1793,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:d997ea1608cf87ecd9787fffff8ec00da0f854dd77bd347f2a2fc00049cb324f",
+   "size": 507,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:10b41fdf2bc9292701005cf096d251b633317735f7fd1092c879403a403c9dcd",
+   "size": 795194,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:6aa61f1ec9c6c3d9d042b60ea13c359f9f0f22ededc5b48e75a133b09cdaa60c",
+   "size": 4200,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:713d7a525e82f7f6b8c96b36db9b40fdb339eb3b4f8c824b5825cbaaae821092",
+   "size": 23396587,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:56a95ee6fae620bfcf91910eb594a8ee632b6e36f468328b4a9ddef77b452504",
+   "size": 17975542,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:b8883ebc0f2ed2001abeb951f096c8f73582bc1e752ab50ab3179206d2badcf5",
+   "size": 272884,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:17a58e9f9b7a020f1a0e593614d412f34ef41feed3d8c1f8b803749ed90eb49c",
+   "size": 66180658,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:8a20f26fff256c91529058e29b531a92c2a32e4b101d90991b4960b2fcba97e8",
+   "size": 2047,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:1454bb2b7f797dfad163a98790fe8ce58cbaf1c65b7cba26b53fa858f40c4623",
+   "size": 50640216,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:2e8e0ea3ad6b85d40be9145d9d2aa16524b67ca3ef651b01ec0a951f360cc33e",
+   "size": 4623980,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:ce8919930d3540d067e7bbb46c73c4f23bcea5e5868693001a0d8434e643369c",
+   "size": 119868860,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:6cd078c08cf9298dc0612ab9a1ba9073fa1fbd18fa2a0c04bb9ef9a20b6e1541",
+   "size": 12861962,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:83e42129c068faceda5cd663af1f012dffa3dccae1051b61a9564f81a0cd8610",
+   "size": 6403903,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:8b303f2a7e270e8c3dbe7bca3774e92babbda78c4518833008c7ead90ffce7d1",
+   "size": 517627,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:b13efe12a1a3ddaebd660704d2febc741a9c6647852ff4d31fc9925fccb51b2b",
+   "size": 336310223,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:a8cefd11c8208a0b82d965ac1a6de9fa6a30c1fa329363c0866b4a0f2b828829",
+   "size": 79265480,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:ff03ad5e2280b665e9a6279680b02ba4564cb86be33e6eea3e7a391ecd8f0682",
+   "size": 46180,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:3d8edbed77a224a8aade064dbdb4c8149cc04c5d86df32a81214c166b35828ae",
+   "size": 146171473,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:249dbe0b7b6d02e0c47a40f974ab86742ae98e4085279d805ad34419b30b3fc6",
+   "size": 1589,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:a5d221468d63f534ae14ae107f3654f746d29b4c70b2817dace3abe170243242",
+   "size": 16168371,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+   "size": 32,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:a92ff8fa63d1a9665df32f3f15d0c5e99deb1d31e5e87424c26d816bd285b941",
+   "size": 6685722,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:ca75f8244f9f28d2f4b2fabdda5781fe307cc46dafdef988d6ea0b93be3ebb94",
+   "size": 35856834,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:c6439898695aa619241687e2e4e49f9c007a46617f48fff5d17af1e7c2c9e751",
+   "size": 4217137,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:fbf1a0e934e058f46d9e3443f1147bb7f1da5b5454cb24ae2cce731c0c46dda7",
+   "size": 2692776,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:56b1e1ee750dd4a15e12dc675781acb042434eec317d1296cdff9c1a87bd9fc9",
+   "size": 4029984,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:72ea4c483f92e08ef4a791f5219136159bcff13391d87592f0500d2f06d1ebdd",
+   "size": 113179485,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:70c24368fb3bced6c2c4dfee329d165f7cb1d1247a072f99914ebe1920ad9d19",
+   "size": 162331363,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:1d2a0a05872b79fa06332d731e953d8f1b4b0f4526fd2dbbe5167504cc7bd999",
+   "size": 28018950,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:2484c4697d816b0ebbcaca7aad1a3ff92b73a82a3e152623008710b28336e7b4",
+   "size": 223,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:3e969d1df8e0f7bd04c8b200ba3f7bacd17973e5b11d5854c268e380f00fc698",
+   "size": 144599087,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:de5526329ed9485fe483e600b10a3b0c26eb365fccde61a23732e089a39ca4a4",
+   "size": 9218539,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:441bfddcc45bc3d60116944af88a3892f9c67e0468e469e385ebda98c14b6c30",
+   "size": 41138936,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:e7c457c67a47317e4e9c156f6b203afbadf2ae7caea31fc8390417ddb1760328",
+   "size": 69299571,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:16b69e51999913bd97068247420fc4d80249ba6fc08c54be989a506f6a3df673",
+   "size": 37758628,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:e82651f77255ea345f76ed9c9c02dc77383955a246b326ee4061b9819228c47b",
+   "size": 7158974,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:74ff252c5ac76b94de8d89d9fb88a9fb5f8bf0ba2ed88ecc65592045a3c3d170",
+   "size": 6305267,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:b795203bf68c0b26698fa1d14c8f20ce5501ca34c81b0c82252b8522cba679c4",
+   "size": 1343309,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:ca8f7fa391be7365896f15e1b6eb20382670b19ae250fd6728754dc9d9bfedb9",
+   "size": 202263,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:e0d64b605f18f4239d1bb3142d2b05cfbd482732e5f5379534ab4897c1ccf118",
+   "size": 2021,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:06aa2edd675fab18bcb6821400ea97acec9bf3764dd33607a3ae82093137db89",
+   "size": 48978,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:14293dd04c044ce95f95fa6d7cba70cdfed974a7c5265d7d94e4a20cf7d71452",
+   "size": 51673003,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:b3031972265349611fc86d8028e967251df15558e37447fb1140986100423b84",
+   "size": 16742,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  }
+ ],
+ "compressed_bytes": 1637092933,
+ "cosign_signature_tag_present": false,
+ "inventory": {
+  "library_instances": [
+   {
+    "library": "go-crypto-tls",
+    "version": "go1.26.3",
+    "go_links_crypto_tls": true,
+    "path": "opt/csghub/bin/csghub-ctl",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "go-crypto-tls",
+    "version": "go1.24.2",
+    "go_links_crypto_tls": true,
+    "path": "opt/csghub/embedded/bin/kubectl",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [
+     "ML-KEM_algorithm",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "go-crypto-tls",
+    "version": "go1.26.0",
+    "go_links_crypto_tls": true,
+    "path": "opt/csghub/embedded/etc/server/plugins/csghub_aliyun_checker/v1.0.0/csghub_aliyun_checker",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "go-crypto-tls",
+    "version": "go1.22.2",
+    "go_links_crypto_tls": true,
+    "path": "opt/csghub/embedded/sv/billing/bin/billing",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "go-crypto-tls",
+    "version": "go1.25.8",
+    "go_links_crypto_tls": true,
+    "path": "opt/csghub/embedded/sv/casdoor/bin/casdoor",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [
+     "ML-KEM_algorithm",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "go-crypto-tls",
+    "version": "go1.23.6",
+    "go_links_crypto_tls": true,
+    "path": "opt/csghub/embedded/sv/consul/bin/consul",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [
+     "Kyber_draft_hybrid"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.0.14",
+    "path": "opt/csghub/embedded/sv/gitaly/bin/gitaly",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "go-crypto-tls",
+    "version": "go1.22.7",
+    "go_links_crypto_tls": true,
+    "path": "opt/csghub/embedded/sv/gitaly/bin/gitaly",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "go-crypto-tls",
+    "version": "go1.22.7",
+    "go_links_crypto_tls": true,
+    "path": "opt/csghub/embedded/sv/gitaly/bin/gitaly-backup",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "go-crypto-tls",
+    "version": "go1.22.7",
+    "go_links_crypto_tls": true,
+    "path": "opt/csghub/embedded/sv/gitaly/bin/gitaly-blackbox",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "go-crypto-tls",
+    "version": "go1.22.7",
+    "go_links_crypto_tls": true,
+    "path": "opt/csghub/embedded/sv/gitaly/bin/gitaly-debug",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.0.14",
+    "path": "opt/csghub/embedded/sv/gitaly/bin/gitaly-git-v2.46",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.0.14",
+    "path": "opt/csghub/embedded/sv/gitaly/bin/gitaly-git-v2.47",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "go-crypto-tls",
+    "version": "go1.22.7",
+    "go_links_crypto_tls": true,
+    "path": "opt/csghub/embedded/sv/gitaly/bin/gitaly-wrapper",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "go-crypto-tls",
+    "version": "go1.22.5",
+    "go_links_crypto_tls": false,
+    "path": "opt/csghub/embedded/sv/gitaly/bin/gitlab-logger",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "go-crypto-tls",
+    "version": "go1.22.5",
+    "go_links_crypto_tls": true,
+    "path": "opt/csghub/embedded/sv/gitaly/bin/gomplate",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "go-crypto-tls",
+    "version": "go1.22.7",
+    "go_links_crypto_tls": true,
+    "path": "opt/csghub/embedded/sv/gitaly/bin/praefect",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "go-crypto-tls",
+    "version": "go1.22.7",
+    "go_links_crypto_tls": false,
+    "path": "opt/csghub/embedded/sv/gitaly/bin/setup_cgroups",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "go-crypto-tls",
+    "version": "go1.26.4",
+    "go_links_crypto_tls": true,
+    "path": "opt/csghub/embedded/sv/gitlab_shell/bin/gitlab-shell",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "go-crypto-tls",
+    "version": "go1.26.4",
+    "go_links_crypto_tls": true,
+    "path": "opt/csghub/embedded/sv/gitlab_shell/bin/gitlab-shell-authorized-keys-check",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "go-crypto-tls",
+    "version": "go1.26.4",
+    "go_links_crypto_tls": true,
+    "path": "opt/csghub/embedded/sv/gitlab_shell/bin/gitlab-shell-authorized-principals-check",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "go-crypto-tls",
+    "version": "go1.26.4",
+    "go_links_crypto_tls": true,
+    "path": "opt/csghub/embedded/sv/gitlab_shell/bin/gitlab-shell-check",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "go-crypto-tls",
+    "version": "go1.26.4",
+    "go_links_crypto_tls": true,
+    "path": "opt/csghub/embedded/sv/gitlab_shell/bin/gitlab-sshd",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "go-crypto-tls",
+    "version": "go1.24.2",
+    "go_links_crypto_tls": true,
+    "path": "opt/csghub/embedded/sv/logger/bin/logger",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [
+     "ML-KEM_algorithm",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "go-crypto-tls",
+    "version": "go1.24.8",
+    "go_links_crypto_tls": true,
+    "path": "opt/csghub/embedded/sv/loki/bin/loki",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [
+     "ML-KEM_algorithm",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "go-crypto-tls",
+    "version": "go1.24.6",
+    "go_links_crypto_tls": true,
+    "path": "opt/csghub/embedded/sv/minio/bin/mc",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [
+     "ML-KEM_algorithm",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "go-crypto-tls",
+    "version": "go1.24.6",
+    "go_links_crypto_tls": true,
+    "path": "opt/csghub/embedded/sv/minio/bin/minio",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [
+     "ML-KEM_algorithm",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "go-crypto-tls",
+    "version": "go1.25.12",
+    "go_links_crypto_tls": true,
+    "path": "opt/csghub/embedded/sv/nats/bin/nats-server",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [
+     "ML-KEM_algorithm",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.0.2",
+    "path": "opt/csghub/embedded/sv/nginx/bin/nginx",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.6",
+    "path": "opt/csghub/embedded/sv/patroni/lib/python3.11/site-packages/psycopg2_binary.libs/libcrypto-88208852.so.3",
+    "path_class": "python-package",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "go-crypto-tls",
+    "version": "go1.23.3",
+    "go_links_crypto_tls": true,
+    "path": "opt/csghub/embedded/sv/portal/bin/csghub-portal",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [
+     "Kyber_draft_hybrid"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "go-crypto-tls",
+    "version": "go1.25.3",
+    "go_links_crypto_tls": true,
+    "path": "opt/csghub/embedded/sv/prometheus/bin/prometheus",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [
+     "ML-KEM_algorithm",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "go-crypto-tls",
+    "version": "go1.20.8",
+    "go_links_crypto_tls": true,
+    "path": "opt/csghub/embedded/sv/registry/bin/registry",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.0.8",
+    "path": "opt/csghub/embedded/sv/server/.duckdb/extensions/v0.9.2/linux_amd64/httpfs.duckdb_extension",
+    "path_class": "other",
+    "implementation_marker": true,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.0.8",
+    "path": "opt/csghub/embedded/sv/server/.duckdb/extensions/v0.9.2/linux_amd64/json.duckdb_extension",
+    "path_class": "other",
+    "implementation_marker": true,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.0.11",
+    "path": "opt/csghub/embedded/sv/server/bin/csghub-server",
+    "path_class": "other",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "go-crypto-tls",
+    "version": "go1.26.0",
+    "go_links_crypto_tls": true,
+    "path": "opt/csghub/embedded/sv/server/bin/csghub-server",
+    "path_class": "other",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "go-crypto-tls",
+    "version": "go1.26.8",
+    "go_links_crypto_tls": true,
+    "path": "opt/csghub/embedded/sv/temporal/bin/tdbg",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "go-crypto-tls",
+    "version": "go1.26.8",
+    "go_links_crypto_tls": true,
+    "path": "opt/csghub/embedded/sv/temporal/bin/temporal",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "go-crypto-tls",
+    "version": "go1.26.8",
+    "go_links_crypto_tls": true,
+    "path": "opt/csghub/embedded/sv/temporal/bin/temporal-cassandra-tool",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "go-crypto-tls",
+    "version": "go1.26.8",
+    "go_links_crypto_tls": true,
+    "path": "opt/csghub/embedded/sv/temporal/bin/temporal-elasticsearch-tool",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "go-crypto-tls",
+    "version": "go1.26.8",
+    "go_links_crypto_tls": true,
+    "path": "opt/csghub/embedded/sv/temporal/bin/temporal-server",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "go-crypto-tls",
+    "version": "go1.26.8",
+    "go_links_crypto_tls": true,
+    "path": "opt/csghub/embedded/sv/temporal/bin/temporal-sql-tool",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "go-crypto-tls",
+    "version": "go1.24.11",
+    "go_links_crypto_tls": true,
+    "path": "opt/csghub/embedded/sv/temporal_ui/bin/ui-server",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [
+     "ML-KEM_algorithm",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.0.15",
+    "path": "opt/csghub/embedded/sv/xnet/bin/csghub-xnet",
+    "path_class": "other",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-KEM_algorithm",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "go-crypto-tls",
+    "version": "go1.24.10",
+    "go_links_crypto_tls": true,
+    "path": "opt/csghub/embedded/sv/xnet/bin/csghub-xnet",
+    "path_class": "other",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-KEM_algorithm",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.0.2",
+    "path": "usr/bin/openssl",
+    "path_class": "system-binary",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "1.1.1w",
+    "path": "usr/lib/libfdb_c.so",
+    "path_class": "system-library",
+    "implementation_marker": true,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.0.2",
+    "path": "usr/lib/x86_64-linux-gnu/libcrypto.so.3",
+    "path_class": "system-library",
+    "implementation_marker": true,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "gnutls",
+    "version": "3.7.3",
+    "path": "usr/lib/x86_64-linux-gnu/libgnutls.so.30.31.0",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.0.2",
+    "path": "usr/lib/x86_64-linux-gnu/libssh.so.4.8.7",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   }
+  ],
+  "pq_marker_files": [
+   {
+    "path": "opt/csghub/embedded/sv/patroni/lib/python3.11/site-packages/psycopg2_binary.libs/libssl-fe1b61af.so.3",
+    "pq_markers": [
+     "Kyber_draft_hybrid",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ]
+   }
+  ],
+  "os_packages": {
+   "deb:ca-certificates": "20260816ubuntu0.22.04.2",
+   "deb:libgcrypt20": "1.9.4-3ubuntu3",
+   "deb:libgnutls30": "3.7.3-4ubuntu1.6",
+   "deb:libssl3": "3.0.2-0ubuntu1.30",
+   "deb:openssl": "3.0.2-0ubuntu1.30"
+  },
+  "python_packages": {
+   "certifi": [
+    "2026.7.22"
+   ],
+   "requests": [
+    "2.34.2"
+   ],
+   "urllib3": [
+    "2.7.0"
+   ]
+  },
+  "java": [],
+  "os_release": {
+   "PRETTY_NAME": "Ubuntu 22.04.5 LTS",
+   "VERSION_ID": "22.04",
+   "ID": "ubuntu"
+  },
+  "private_key_hits": {
+   "etc": 4,
+   "other": 1,
+   "test-or-example": 16
+  },
+  "python_ssl_modules": [
+   {
+    "path": "opt/csghub/embedded/python/lib/python3.11/lib-dynload/_ssl.cpython-311-x86_64-linux-gnu.so",
+    "needed": [
+     "libssl.so.3",
+     "libcrypto.so.3",
+     "libc.so.6"
+    ],
+    "runpath": []
+   },
+   {
+    "path": "opt/csghub/embedded/sv/gitaly/lib/python3.9/lib-dynload/_ssl.cpython-39-x86_64-linux-gnu.so",
+    "needed": [
+     "libssl.so.3",
+     "libcrypto.so.3",
+     "libc.so.6"
+    ],
+    "runpath": []
+   },
+   {
+    "path": "usr/lib/python3.10/lib-dynload/_ssl.cpython-310-x86_64-linux-gnu.so",
+    "needed": [
+     "libssl.so.3",
+     "libcrypto.so.3",
+     "libc.so.6"
+    ],
+    "runpath": []
+   }
+  ],
+  "scanner_version": 4,
+  "layer_file_counts": [
+   2626,
+   1,
+   138,
+   33,
+   2,
+   0,
+   9,
+   8,
+   1,
+   2,
+   2,
+   1,
+   1,
+   2,
+   1,
+   13368,
+   3,
+   1,
+   1,
+   2282,
+   7,
+   266,
+   6,
+   1,
+   1,
+   0,
+   1,
+   1,
+   120,
+   3,
+   21,
+   1,
+   89,
+   2,
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   825,
+   1,
+   47,
+   135,
+   2,
+   268,
+   4846,
+   50
+  ]
+ },
+ "scan_seconds": 15.5
+}

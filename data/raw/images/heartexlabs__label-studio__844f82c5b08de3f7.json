@@ -1,0 +1,365 @@
+{
+ "repository": "heartexlabs/label-studio",
+ "tag": "latest",
+ "scanned_utc": "2026-12-09T10:41:14Z",
+ "index_digest": "sha256:afcc516a22775a39d0d66f4c2ddc95d01be3e3d3862b21fcf4f9de34b4ad4e12",
+ "ratelimit_remaining_after": "71;w=3600",
+ "attestations": null,
+ "manifest_digest": "sha256:844f82c5b08de3f77a57c66f480e0036d3c76c6eff53699e8d47686613faa922",
+ "config_created": "2026-09-29T14:48:13.394427172Z",
+ "env": [
+  "PATH=/label-studio/.venv/bin:/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+  "PYTHON_VERSION=3.13.15"
+ ],
+ "layers": [
+  {
+   "digest": "sha256:e2de96513ba9eb53b431787ec8a65cdde380ac4772a3e4c4b714dcfde2a102b5",
+   "size": 3849738,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:95137bf95caa346388294fede3a9b3df6fd7460547d407b3af7263b8e65cc41a",
+   "size": 416264,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:058223aa38a4061e9b7b2a292791a857956701639a36316323a36086006c7c06",
+   "size": 12640623,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:3023e46d9af6db8ee061798cd75450ada84984d6c6e778f3483fb6369e2146db",
+   "size": 250,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:a59c1c48d60b12eee0e7c10beb5515c5239541549276a6d0c017fc68fa0fd459",
+   "size": 102,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:07f3254c83d75ab0c7a0b06302eaf8abc788db75fc8b4c4ebd67015a543e8db1",
+   "size": 96282543,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:6469ec425b89883fe0b37a02f10966a055215ee9f3f1aea705300097f9431160",
+   "size": 3834,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:c6eeff9e05e8438491bbd58ceb72705f3703465841303d161f5304c683a63aaa",
+   "size": 2660,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:36d800a2d32953360b117b270809f85bac02a93eb9ed1ba5a46066bc1314e050",
+   "size": 2556,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:cfa4711bf6175993ce929e7c97faf733d05e9ab5834f69ab1d8e293c78f729da",
+   "size": 122589,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:db6da9b7036a8282752c60533fb35799a20f732127d3bafd347d19fd95cc6bcf",
+   "size": 4574,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:b04d9f84c038d77bbab02f5061e4d9511ca629c76ac8339f301cc678fbed80f3",
+   "size": 4074,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:ab7be19234b81f41e3827b2a04750589e67c794a96f6e3136decef3084c4576c",
+   "size": 5091,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:a166dc3562f7bf87ea25cb443080f2822428584670b2e358be64f1babf222c07",
+   "size": 7766,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:8c5ab5082d7444aa027d4361a1e924d8c3e893fd7a91455a03cc542e44b62c14",
+   "size": 255868273,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:f7ca06d6adc87985ee0e03b1051327d2be40153f0bdc0c304361bb87f375d680",
+   "size": 429,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:263eecf6daa0bd78eab136ec86b3f077d2f1956160a9925abea7c885b9109369",
+   "size": 9792746,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:16501e5e4999a000659a526552146a401aa812900e441941b140ca5194f807fb",
+   "size": 361,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:7fbf05ebedfe7a6ff6422b4a09e791067b4fe51a6c883f63710df42f67b1003b",
+   "size": 358,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:097ef69e68bdf8cdd52774c504ccaff1dbd81f3eeb849da7afb5a7c9c691d8ba",
+   "size": 401,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:50f6071868c341e4d023366458e9f8639b9fb9860d3b0b58bb88c813366e2fb1",
+   "size": 416,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  }
+ ],
+ "compressed_bytes": 379005648,
+ "cosign_signature_tag_present": false,
+ "inventory": {
+  "library_instances": [
+   {
+    "library": "openssl",
+    "version": "4.0.2",
+    "path": "label-studio/.venv/lib/python3.13/site-packages/cryptography/hazmat/bindings/_rust.abi3.so",
+    "path_class": "python-package",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "openssl": [
+      "0.10.81"
+     ],
+     "openssl-sys": [
+      "0.9.117"
+     ]
+    }
+   },
+   {
+    "library": "rust-openssl",
+    "version": "0.10.81",
+    "path": "label-studio/.venv/lib/python3.13/site-packages/cryptography/hazmat/bindings/_rust.abi3.so",
+    "path_class": "python-package",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "openssl": [
+      "0.10.81"
+     ],
+     "openssl-sys": [
+      "0.9.117"
+     ]
+    }
+   },
+   {
+    "library": "boringssl",
+    "version": null,
+    "path": "label-studio/.venv/lib/python3.13/site-packages/grpc/_cython/cygrpc.cpython-313-x86_64-linux-musl.so",
+    "path_class": "python-package",
+    "implementation_marker": true,
+    "pq_markers": [
+     "Kyber_draft_hybrid",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.1",
+    "path": "label-studio/.venv/lib/python3.13/site-packages/psycopg_binary.libs/libcrypto-9129bc86.so.3",
+    "path_class": "python-package",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.6.0",
+    "path": "label-studio/.venv/lib/python3.13/site-packages/pyarrow/libarrow.so.2400",
+    "path_class": "python-package",
+    "implementation_marker": true,
+    "pq_markers": [
+     "Kyber_draft_hybrid",
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.6.0",
+    "path": "label-studio/.venv/lib/python3.13/site-packages/pyarrow/libarrow_flight.so.2400",
+    "path_class": "python-package",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.8",
+    "path": "usr/lib/libcrypto.so.3",
+    "path_class": "system-library",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.7",
+    "path": "usr/sbin/nginx",
+    "path_class": "system-binary",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   }
+  ],
+  "pq_marker_files": [
+   {
+    "path": "label-studio/.venv/lib/python3.13/site-packages/psycopg_binary.libs/libssl-79f7e4d4.so.3",
+    "pq_markers": [
+     "Kyber_draft_hybrid",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ]
+   },
+   {
+    "path": "label-studio/.venv/lib/python3.13/site-packages/pyarrow/libparquet.so.2400",
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ]
+   },
+   {
+    "path": "usr/lib/libssl.so.3",
+    "pq_markers": [
+     "Kyber_draft_hybrid",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ]
+   }
+  ],
+  "os_packages": {
+   "apk:ca-certificates": "20260909-r0",
+   "apk:ca-certificates-bundle": "20260909-r0",
+   "apk:libcrypto3": "3.5.8-r0",
+   "apk:libssl3": "3.5.8-r0"
+  },
+  "python_packages": {
+   "boto3": [
+    "1.39.3"
+   ],
+   "botocore": [
+    "1.39.3"
+   ],
+   "certifi": [
+    "2024.7.4"
+   ],
+   "cryptography": [
+    "50.0.1"
+   ],
+   "grpcio": [
+    "1.76.0"
+   ],
+   "httpx": [
+    "0.25.1"
+   ],
+   "requests": [
+    "2.34.2"
+   ],
+   "urllib3": [
+    "2.8.0"
+   ]
+  },
+  "java": [],
+  "os_release": {
+   "ID": "alpine",
+   "VERSION_ID": "3.24.2",
+   "PRETTY_NAME": "Alpine Linux v3.24"
+  },
+  "private_key_hits": {
+   "python-package": 12
+  },
+  "python_ssl_modules": [
+   {
+    "path": "usr/local/lib/python3.13/lib-dynload/_ssl.cpython-313-x86_64-linux-musl.so",
+    "needed": [
+     "libssl.so.3",
+     "libcrypto.so.3",
+     "libc.musl-x86_64.so.1"
+    ],
+    "runpath": []
+   }
+  ],
+  "scanner_version": 4,
+  "layer_file_counts": [
+   84,
+   482,
+   1575,
+   0,
+   0,
+   396,
+   7,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   10,
+   21115,
+   1,
+   349,
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ "scan_seconds": 14.9
+}

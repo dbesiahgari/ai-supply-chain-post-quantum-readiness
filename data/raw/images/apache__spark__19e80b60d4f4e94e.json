@@ -1,0 +1,198 @@
+{
+ "repository": "apache/spark",
+ "tag": "latest",
+ "scanned_utc": "2026-12-09T10:34:42Z",
+ "index_digest": "sha256:3dedc5c8665a6f472e2f0a3a828207a79a30785090ef325d3af219cb90a73d63",
+ "ratelimit_remaining_after": null,
+ "attestations": null,
+ "manifest_digest": "sha256:19e80b60d4f4e94ec15f6b455b402d062b10c17c2fb4b68cc471fa87ba68c17a",
+ "config_created": "2026-11-05T23:17:41.848219226Z",
+ "env": [
+  "PATH=/opt/java/openjdk/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+  "JAVA_VERSION=jdk-21.0.13+9"
+ ],
+ "layers": [
+  {
+   "digest": "sha256:0626d3cc316c9fea3d4891e2ec19b8f371fe22ffb915622f6072a2ee2ca9017f",
+   "size": 29752488,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:b8ad2535388350238a86a0ae108226569cbecdc54008d55a5616c1de6c570027",
+   "size": 20664240,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:97bb9ec26ce3371ce339ab373cadc6bbf2fa3e1fab6282b708a01fe04aea6fc5",
+   "size": 158419665,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:425161509e30ef8001ab06557126319e5a22d7d4bcf1c35096927df20f2071b3",
+   "size": 159,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:47ae95c32607d76912da2cb2b54c257d3863fd23de8d8afb3af02818f654f444",
+   "size": 2464,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:81b896afbef7b3b429103b1bb4dc6ab350612f331f61a3b60c56f57143ae5b1f",
+   "size": 1426,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:7ef3efddd42bf378a72b00fd69c4c0428a21f7778e14e5c9eff4cf3e975b0c28",
+   "size": 22148219,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:2f66425bfdb9d12214f9caad70e2d7a1fb38d9becb147390186b2c16c2d30884",
+   "size": 463716168,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:853e3996cd29945afea3110aa5a8d1a17d865d9aabf716250b8b63bd2a7d6a3b",
+   "size": 2208,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+   "size": 32,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:c7004c498cf23af59dffed9ac035e7fcda4b918fe037039326bcc366a951391d",
+   "size": 114029558,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  }
+ ],
+ "compressed_bytes": 808736627,
+ "cosign_signature_tag_present": false,
+ "inventory": {
+  "library_instances": [
+   {
+    "library": "openssl",
+    "version": "3.0.2",
+    "path": "usr/bin/openssl",
+    "path_class": "system-binary",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.0.2",
+    "path": "usr/lib/x86_64-linux-gnu/libbind9-9.18.39-0ubuntu0.22.04.8-Ubuntu.so",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.0.2",
+    "path": "usr/lib/x86_64-linux-gnu/libcrypto.so.3",
+    "path_class": "system-library",
+    "implementation_marker": true,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "gnutls",
+    "version": "3.7.3",
+    "path": "usr/lib/x86_64-linux-gnu/libgnutls.so.30.31.0",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "nss",
+    "version": "3.98",
+    "path": "usr/lib/x86_64-linux-gnu/libnss3.so",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.0.2",
+    "path": "usr/lib/x86_64-linux-gnu/libssh.so.4.8.7",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "nss",
+    "version": "3.98",
+    "path": "usr/lib/x86_64-linux-gnu/nss/libsoftokn3.so",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "go-crypto-tls",
+    "version": "go1.18.1",
+    "go_links_crypto_tls": false,
+    "path": "usr/sbin/gosu",
+    "path_class": "system-binary",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   }
+  ],
+  "pq_marker_files": [],
+  "os_packages": {
+   "deb:ca-certificates": "20260816ubuntu0.22.04.1",
+   "deb:libgcrypt20": "1.9.4-3ubuntu3.3",
+   "deb:libgnutls30": "3.7.3-4ubuntu1.9",
+   "deb:libnss3": "2:3.98-0ubuntu0.22.04.5",
+   "deb:libssl3": "3.0.2-0ubuntu1.30",
+   "deb:openssl": "3.0.2-0ubuntu1.30"
+  },
+  "python_packages": {},
+  "java": [
+   {
+    "version": "21.0.13",
+    "path": "opt/java/openjdk/release"
+   }
+  ],
+  "os_release": {
+   "PRETTY_NAME": "Ubuntu 22.04.5 LTS",
+   "VERSION_ID": "22.04",
+   "ID": "ubuntu"
+  },
+  "private_key_hits": {},
+  "python_ssl_modules": [
+   {
+    "path": "usr/lib/python3.10/lib-dynload/_ssl.cpython-310-x86_64-linux-gnu.so",
+    "needed": [
+     "libssl.so.3",
+     "libcrypto.so.3",
+     "libc.so.6"
+    ],
+    "runpath": []
+   }
+  ],
+  "scanner_version": 4,
+  "layer_file_counts": [
+   2626,
+   2769,
+   253,
+   0,
+   1,
+   10,
+   241,
+   2364,
+   1,
+   0,
+   7936
+  ]
+ },
+ "scan_seconds": 6.4
+}

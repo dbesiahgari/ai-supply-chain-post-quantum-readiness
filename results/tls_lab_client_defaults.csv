@@ -1,0 +1,9 @@
+client,server,handshake_completed,negotiated_group,output_head
+openssl-3.5 s_client (lab),hybrid-only,True,X25519MLKEM768,Connecting to 127.0.0.1 | Can't use SSL_get_servername | depth=0 CN=localhost
+openssl-3.5 s_client (lab),classical-only,True,,Connecting to 127.0.0.1 | Can't use SSL_get_servername | depth=0 CN=localhost
+"python3.12 ssl (lab, OpenSSL 3.5)",hybrid-only,True,,OK TLSv1.3 OpenSSL 3.5.10 1 Dec 2026
+"python3.12 ssl (lab, OpenSSL 3.5)",classical-only,True,,OK TLSv1.3 OpenSSL 3.5.10 1 Dec 2026
+gnutls-cli 3.8 (lab),hybrid-only,False,,Processed 0 CA certificate(s). | *** Fatal error: A TLS fatal alert has been received. | Resolving '127.0.0.1:24431'...
+gnutls-cli 3.8 (lab),classical-only,True,,Processed 0 CA certificate(s). | Resolving '127.0.0.1:24430'... | Connecting to '127.0.0.1:24430'...
+python3.12 ssl (host venv),hybrid-only,False,,FAIL SSLError OpenSSL 3.0.16 11 Feb 2025
+python3.12 ssl (host venv),classical-only,True,,OK TLSv1.3 OpenSSL 3.0.16 11 Feb 2025

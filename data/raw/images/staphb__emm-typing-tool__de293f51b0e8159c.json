@@ -1,0 +1,157 @@
+{
+ "repository": "staphb/emm-typing-tool",
+ "tag": "latest",
+ "scanned_utc": "2026-12-09T11:12:26Z",
+ "index_digest": "sha256:de293f51b0e8159cfb79d2bf19d97daea541d02919c7dd2364e80696318a18a2",
+ "ratelimit_remaining_after": null,
+ "attestations": null,
+ "manifest_digest": "sha256:de293f51b0e8159cfb79d2bf19d97daea541d02919c7dd2364e80696318a18a2",
+ "config_created": "2019-09-03T14:12:19.848707426Z",
+ "env": [
+  "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/samtools-0.1.19:/bowtie2-2.2.9:/EMBOSS-6.6.0/emboss:/emm-typing-tool"
+ ],
+ "layers": [
+  {
+   "digest": "sha256:f7277927d38a1e97097bad567848b648a4b75175b63343f472259f7aa429f3b2",
+   "size": 43923852,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:8d3eac894db4dc4154377ad28643dfe6625ff0e54bcfa63e0d04921f1a8ef7f8",
+   "size": 527,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:edf72af6d6272f4361985009d4a191da77c0cbe241e0ba44255f7a8f0fd7dbcb",
+   "size": 847,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:3e4f86211d23962822c21275a30ae579dbce9a4233ad31549f8253730395f77c",
+   "size": 170,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:32f1ddeff3473e51adc3a2bfdde8f8525f50a6b0d59a114c51507b5bcd80f8ff",
+   "size": 170194623,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:b1d190669560643f27a0debc7544c12cf1c5cc372ca8b3a5ec24735ef0b3540d",
+   "size": 27152732,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:1463202ef25ad8ee981f877051251def6224b701891e6b20285462366b1c44bc",
+   "size": 3563176,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:45074b306b8c1d4b3e898224de6cf608a6938e09ce631d9371811a095a5ac2b5",
+   "size": 130860493,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:b0f55cfa53456ca46eb9413d957d1d2dc1155314bbe518d49f7c27be5df786de",
+   "size": 57048163,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:55aad9ea2570bbd4aff351d8cfe9b32df7ed41a3d5db810e1f33d9b2a387c985",
+   "size": 330215,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:81190b6ecfead1e45b3c94aaba0966056bfaff027e7813666b25cbc37c6f30ec",
+   "size": 1074771,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  }
+ ],
+ "compressed_bytes": 434149569,
+ "cosign_signature_tag_present": false,
+ "inventory": {
+  "library_instances": [
+   {
+    "library": "openssl",
+    "version": "1.0.2g",
+    "path": "lib/x86_64-linux-gnu/libcrypto.so.1.0.0",
+    "path_class": "system-library",
+    "implementation_marker": true,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "1.0.2g",
+    "path": "lib/x86_64-linux-gnu/libssl.so.1.0.0",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "1.0.2g",
+    "path": "usr/bin/openssl",
+    "path_class": "system-binary",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "gnutls",
+    "version": "3.4.10",
+    "path": "usr/lib/x86_64-linux-gnu/libgnutls.so.30.6.2",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   }
+  ],
+  "pq_marker_files": [],
+  "os_packages": {
+   "deb:libssl1.0.0": "1.0.2g-1ubuntu4.15",
+   "deb:libgcrypt20": "1.6.5-2ubuntu0.5",
+   "deb:libgnutls30": "3.4.10-4ubuntu1.5",
+   "deb:openssl": "1.0.2g-1ubuntu4.15",
+   "deb:ca-certificates": "20170717~16.04.2"
+  },
+  "python_packages": {},
+  "java": [],
+  "os_release": {
+   "ID": "ubuntu",
+   "PRETTY_NAME": "Ubuntu 16.04.6 LTS",
+   "VERSION_ID": "16.04"
+  },
+  "private_key_hits": {
+   "other": 1
+  },
+  "python_ssl_modules": [
+   {
+    "path": "usr/lib/python2.7/lib-dynload/_ssl.x86_64-linux-gnu.so",
+    "needed": [
+     "libpthread.so.0",
+     "libc.so.6",
+     "libssl.so.1.0.0",
+     "libcrypto.so.1.0.0"
+    ],
+    "runpath": []
+   }
+  ],
+  "scanner_version": 4,
+  "layer_file_counts": [
+   4281,
+   0,
+   9,
+   1,
+   9524,
+   56,
+   202,
+   8894,
+   2602,
+   79,
+   6
+  ]
+ },
+ "scan_seconds": 5.8
+}

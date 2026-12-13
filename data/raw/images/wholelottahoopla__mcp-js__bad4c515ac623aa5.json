@@ -1,0 +1,236 @@
+{
+ "repository": "wholelottahoopla/mcp-js",
+ "tag": "latest",
+ "scanned_utc": "2026-12-09T11:10:03Z",
+ "index_digest": "sha256:28d504776278ce4e74cb1b03cbd3488e5a93756c04cf29ff0152ab7dcb628d1c",
+ "ratelimit_remaining_after": "93;w=3600",
+ "attestations": null,
+ "manifest_digest": "sha256:bad4c515ac623aa51bdb81b98119c05a639e66ebb6def0baa3293de5bef35cbc",
+ "config_created": "2026-12-05T18:49:55.763180087Z",
+ "env": [
+  "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+ ],
+ "layers": [
+  {
+   "digest": "sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861",
+   "size": 29842182,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:23ad236a9378cfcf02feb33859ee36b59ec81ff3c9908e3fbd7bce23c7e2fd1c",
+   "size": 1218524,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:b1be4a2dff3d99ae233105e3d43e8f52e07e39f9556ecdd9adcd187b3fc734da",
+   "size": 3309,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:8d9c1fb0ba9950e592c95e6a201c410650a6145188f9b1d66c0f89ab86fffccd",
+   "size": 57248604,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:1ba99699400f5916b6edbb17045409b55d43e7c10942ef059a9a080612cc8c5c",
+   "size": 97,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  }
+ ],
+ "compressed_bytes": 88312716,
+ "cosign_signature_tag_present": false,
+ "inventory": {
+  "library_instances": [
+   {
+    "library": "openssl",
+    "version": "3.5.9",
+    "path": "usr/bin/openssl",
+    "path_class": "system-binary",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.9",
+    "path": "usr/lib/x86_64-linux-gnu/libcrypto.so.3",
+    "path_class": "system-library",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "rust-rustls",
+    "version": "0.21.12",
+    "path": "usr/local/bin/mcp-v8",
+    "path_class": "system-binary",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "MLKEM_standalone_group",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "tokio-rustls": [
+      "0.24.1",
+      "0.26.4"
+     ],
+     "rustls": [
+      "0.21.12",
+      "0.23.46"
+     ],
+     "aws-lc-rs": [
+      "1.18.2"
+     ],
+     "ring": [
+      "0.17.14"
+     ],
+     "hyper-rustls": [
+      "0.24.2",
+      "0.27.9"
+     ]
+    }
+   },
+   {
+    "library": "rust-rustls",
+    "version": "0.23.46",
+    "path": "usr/local/bin/mcp-v8",
+    "path_class": "system-binary",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "MLKEM_standalone_group",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "tokio-rustls": [
+      "0.24.1",
+      "0.26.4"
+     ],
+     "rustls": [
+      "0.21.12",
+      "0.23.46"
+     ],
+     "aws-lc-rs": [
+      "1.18.2"
+     ],
+     "ring": [
+      "0.17.14"
+     ],
+     "hyper-rustls": [
+      "0.24.2",
+      "0.27.9"
+     ]
+    }
+   },
+   {
+    "library": "rust-aws-lc-rs",
+    "version": "1.18.2",
+    "path": "usr/local/bin/mcp-v8",
+    "path_class": "system-binary",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "MLKEM_standalone_group",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "tokio-rustls": [
+      "0.24.1",
+      "0.26.4"
+     ],
+     "rustls": [
+      "0.21.12",
+      "0.23.46"
+     ],
+     "aws-lc-rs": [
+      "1.18.2"
+     ],
+     "ring": [
+      "0.17.14"
+     ],
+     "hyper-rustls": [
+      "0.24.2",
+      "0.27.9"
+     ]
+    }
+   },
+   {
+    "library": "rust-ring",
+    "version": "0.17.14",
+    "path": "usr/local/bin/mcp-v8",
+    "path_class": "system-binary",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "MLKEM_standalone_group",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "tokio-rustls": [
+      "0.24.1",
+      "0.26.4"
+     ],
+     "rustls": [
+      "0.21.12",
+      "0.23.46"
+     ],
+     "aws-lc-rs": [
+      "1.18.2"
+     ],
+     "ring": [
+      "0.17.14"
+     ],
+     "hyper-rustls": [
+      "0.24.2",
+      "0.27.9"
+     ]
+    }
+   }
+  ],
+  "pq_marker_files": [
+   {
+    "path": "usr/lib/x86_64-linux-gnu/libssl.so.3",
+    "pq_markers": [
+     "Kyber_draft_hybrid",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ]
+   }
+  ],
+  "os_packages": {
+   "deb:ca-certificates": "20250419+deb13u1",
+   "deb:libssl3t64": "3.5.9-1~deb13u1",
+   "deb:openssl": "3.5.9-1~deb13u1"
+  },
+  "python_packages": {},
+  "java": [],
+  "os_release": {
+   "PRETTY_NAME": "Debian GNU/Linux 13 (trixie)",
+   "VERSION_ID": "13",
+   "ID": "debian"
+  },
+  "private_key_hits": {},
+  "python_ssl_modules": [],
+  "scanner_version": 4,
+  "layer_file_counts": [
+   2677,
+   187,
+   15,
+   1,
+   0
+  ]
+ },
+ "scan_seconds": 3.1
+}

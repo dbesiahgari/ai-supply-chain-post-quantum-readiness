@@ -1,0 +1,205 @@
+{
+ "repository": "amazon/aws-sagemaker-kfp-components",
+ "tag": "1",
+ "scanned_utc": "2026-12-09T10:53:53Z",
+ "index_digest": "sha256:b09f6dc42ab05365ee1ded0389d521bd47c7388553127f2d7deb2ab200e17d61",
+ "ratelimit_remaining_after": null,
+ "attestations": null,
+ "manifest_digest": "sha256:b09f6dc42ab05365ee1ded0389d521bd47c7388553127f2d7deb2ab200e17d61",
+ "config_created": "2021-02-24T02:26:04.755774481Z",
+ "env": [
+  "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+ ],
+ "layers": [
+  {
+   "digest": "sha256:62350c28fdb7b7cbd0e199dd893555ed129ed85da482d882b1eeb574988ea7d6",
+   "size": 61996576,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:f49304df82cd9ed19115a332a7d6ea9c457ea72d1c3d171d46c463d002e8cce0",
+   "size": 142534959,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:cac104471a2bd16b1fe7c67ae3578ab1e5edf6d3cb4b5608cd4323c179e6ecdf",
+   "size": 193,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:238725da21be530a7ccae206e51556f342a78924163e2b3d03db38edc08a61db",
+   "size": 51091816,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:a52e8b23178f5f06aa9bd1ad5f8521ebf3cc07516b47017be0247cc90b8a9bd8",
+   "size": 132,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:bce081387e2162b244fc53c65956d52b22f3ab59b97a833bb1bbf0c38e74ad80",
+   "size": 87617,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  }
+ ],
+ "compressed_bytes": 255711293,
+ "cosign_signature_tag_present": false,
+ "inventory": {
+  "library_instances": [
+   {
+    "library": "openssl",
+    "version": "1.0.0",
+    "path": "usr/lib64/libcrypto.so.1.0.2k",
+    "path_class": "system-library",
+    "implementation_marker": true,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "1.0.1e",
+    "path": "usr/lib64/libcrypto.so.1.0.2k",
+    "path_class": "system-library",
+    "implementation_marker": true,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "1.0.2k",
+    "path": "usr/lib64/libcrypto.so.1.0.2k",
+    "path_class": "system-library",
+    "implementation_marker": true,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "nss",
+    "version": "3.53.1",
+    "path": "usr/lib64/libfreeblpriv3.so",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "nss",
+    "version": "3.53.1",
+    "path": "usr/lib64/libnss3.so",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "nss",
+    "version": "3.53.1",
+    "path": "usr/lib64/libsmime3.so",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "nss",
+    "version": "3.53.1",
+    "path": "usr/lib64/libsoftokn3.so",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "1.0.2k",
+    "path": "usr/lib64/libssl.so.1.0.2k",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "nss",
+    "version": "3.53.1",
+    "path": "usr/lib64/libssl3.so",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "nss",
+    "version": "3.53.1",
+    "path": "usr/lib64/nss/unsupported-tools/bltest",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "nss",
+    "version": "3.53.1",
+    "path": "usr/lib64/nss/unsupported-tools/fipstest",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   }
+  ],
+  "pq_marker_files": [],
+  "os_packages": {},
+  "python_packages": {
+   "boto3": [
+    "1.14.12"
+   ],
+   "botocore": [
+    "1.17.63"
+   ],
+   "urllib3": [
+    "1.25.11"
+   ]
+  },
+  "java": [],
+  "os_release": {
+   "ID": "amzn",
+   "VERSION_ID": "2",
+   "PRETTY_NAME": "Amazon Linux 2"
+  },
+  "private_key_hits": {
+   "python-package": 1
+  },
+  "python_ssl_modules": [
+   {
+    "path": "usr/lib64/python2.7/lib-dynload/_ssl.so",
+    "needed": [
+     "libssl.so.10",
+     "libcrypto.so.10",
+     "libpthread.so.0",
+     "libc.so.6"
+    ],
+    "runpath": []
+   },
+   {
+    "path": "usr/lib64/python3.7/lib-dynload/_ssl.cpython-37m-x86_64-linux-gnu.so",
+    "needed": [
+     "libssl.so.10",
+     "libcrypto.so.10",
+     "libpython3.7m.so.1.0",
+     "libpthread.so.0",
+     "libc.so.6"
+    ],
+    "runpath": []
+   }
+  ],
+  "scanner_version": 4,
+  "layer_file_counts": [
+   6446,
+   6110,
+   1,
+   3265,
+   0,
+   85
+  ]
+ },
+ "scan_seconds": 4.7
+}

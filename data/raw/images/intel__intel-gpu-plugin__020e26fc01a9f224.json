@@ -1,0 +1,135 @@
+{
+ "repository": "intel/intel-gpu-plugin",
+ "tag": "0.37.3",
+ "scanned_utc": "2026-12-09T10:34:02Z",
+ "index_digest": "sha256:020e26fc01a9f22431af8e51b97506767a32f7e50599057546611d8399a0b28b",
+ "ratelimit_remaining_after": "78;w=3600",
+ "attestations": null,
+ "manifest_digest": "sha256:020e26fc01a9f22431af8e51b97506767a32f7e50599057546611d8399a0b28b",
+ "config_created": "2026-12-01T14:44:13.669749101Z",
+ "env": [
+  "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+ ],
+ "layers": [
+  {
+   "digest": "sha256:9d20563058e5ce8b7aaac23ea4bb3a948702b913e69f1d3337322845c744a3be",
+   "size": 124221,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:c172f21841dff4c8cf45cde46589c1c2616cefe7e819965e92e6d3475c428aa0",
+   "size": 12675,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:08d5687b2bdea2b14fd8f099ff6439326f44985fca7f1b6fd5fc8b19297176a1",
+   "size": 298386,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:451a64956ffd53fbe7a58b9a168b4ccebbeb2b037c23154be12119aa203faadb",
+   "size": 266527,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:d6b1b89eccacc15c2420b2776d72c1dae334a00805ed9af54bf2f71e4d536f28",
+   "size": 32093,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:2780920e5dbfbe103d03a583ed75345306e572ec5a48cb10361f046767d9f29a",
+   "size": 67,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:7c12895b777bcaa8ccae0605b4de635b68fc32d60fa08f421dc3818bf55ee212",
+   "size": 188,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:3214acf345c0cc6bbdb56b698a41ccdefc624a09d6beb0d38b5de0b2303ecaf4",
+   "size": 123,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:52630fc75a18675c530ed9eba5f55eca09b03e91bd5bc15307918bbc1a7e7296",
+   "size": 162,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:dd64bf2dd177757451a98fcdc999a339c35dee5d9872d8f4dc69c8f3c4dd0112",
+   "size": 80,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:b839dfae01f66e15c6a8b63520557ed315bdfe036342fa7a0c537259f10d7a9a",
+   "size": 351,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:7499131dc9c5b91ac39504cd970713edaff617579301a1c179a783d63619d892",
+   "size": 319,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:0dab866abc129a9ddee4de3b47b772e62934e7a6828de0fd7a1b6308a711f3b2",
+   "size": 141259,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:f54c16d5fc1f74ecd84902b2bc27b83afbc52ae99f932ce850ff290ca7d1cbbe",
+   "size": 5091062,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  }
+ ],
+ "compressed_bytes": 5967513,
+ "cosign_signature_tag_present": false,
+ "inventory": {
+  "library_instances": [
+   {
+    "library": "go-crypto-tls",
+    "version": "go1.27.4",
+    "go_links_crypto_tls": true,
+    "path": "usr/local/bin/intel_gpu_device_plugin",
+    "path_class": "system-binary",
+    "implementation_marker": false,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   }
+  ],
+  "pq_marker_files": [],
+  "os_packages": {},
+  "python_packages": {},
+  "java": [],
+  "os_release": {
+   "PRETTY_NAME": "Distroless",
+   "ID": "debian",
+   "VERSION_ID": "13"
+  },
+  "private_key_hits": {},
+  "python_ssl_modules": [],
+  "scanner_version": 4,
+  "layer_file_counts": [
+   46,
+   8,
+   451,
+   442,
+   6,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   1,
+   4,
+   22
+  ]
+ },
+ "scan_seconds": 1.5
+}

@@ -1,0 +1,632 @@
+{
+ "repository": "mcpgate/mcpgate",
+ "tag": "latest",
+ "scanned_utc": "2026-12-09T11:09:10Z",
+ "index_digest": "sha256:0c40ad94454cb7cd60feb78ad2b3725f70ce0eaa1c47b4a4c8247b7c46b0ebb0",
+ "ratelimit_remaining_after": "95;w=3600",
+ "attestations": null,
+ "manifest_digest": "sha256:3d9ccfeb915d0099ef1888c481f8add902335c8dad8d79ff5fb4ba1bf81712c1",
+ "config_created": "2026-12-09T04:38:35.84639277Z",
+ "env": [
+  "PATH=/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+  "PYTHON_VERSION=3.14.10"
+ ],
+ "layers": [
+  {
+   "digest": "sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861",
+   "size": 29842182,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:80b9c2d0e69f63ff2bf7683eec5ca8d9776a0cf48d3a83ab45b0241803bc0ef5",
+   "size": 1290221,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:d8ff2d157126a8e681573358b140ea5a7f87ec9f16bf8ac9d161d9c706d77254",
+   "size": 12413365,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:4289ee8df4149e63b933624a15a0fc974f19ec722dd6ea21a34e6a0392c18473",
+   "size": 248,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:bb405f672b82d6c86415232e021d9cd6f08b963c8bbae45e095c288c4ece81b1",
+   "size": 93,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:d2338e9a2aba3037fb90d013ec6a8e2220fecec928ba162e18ff3c8925d8b1cb",
+   "size": 46334340,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:da4c224ef6fd9eecd28c555568d989f7862a35c5f4119c86529d13218d865f67",
+   "size": 352931657,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:b43d663df0dec3dcecfa046aa9f23b95d5ebe40b94ac4122afd70e8cccf50d91",
+   "size": 1798274,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:da06035b46538e5bcae7a042bda9d46b16b0770e910b7797e251d849c1fa56db",
+   "size": 4405166,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:dd50670ad91fdd317f17808aec31c11f367e5914b49f6068811f9576e349c326",
+   "size": 29637,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:2500b4c8b256c871825744273127f9406eef95069d1d74d807d5bba3f7624cd1",
+   "size": 2108,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:e0425444af1c7b25c9fdaded3695865cfb506de0cca0edeae2900139876398d3",
+   "size": 795,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:d68f5a7eff4e7442e249de942eef1060d6145694192e3f2c2d3429708d2e0050",
+   "size": 180590,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:e7a41e9cce92fa01b440e879e22014b4538d6ec598602cedd5f1b8c4d5a84427",
+   "size": 815,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:396bc1aeeefe1b694b6d6598a920f53a4d963d981ba20a62311e231e7a2099c4",
+   "size": 149,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:b54dd21dd2455e01674139aea3e9a98f4f80430860127140f08716bcc8a88fa1",
+   "size": 782808,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:aa4ae53c6f37e7058a4ac58e33f145c74b1b5e93daa7725cb288ebc9643760cc",
+   "size": 277,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:6e15cfd5cbc65c580e1a37829d57e5e1a26805692077308d43bd13aa2931464b",
+   "size": 128,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:843f43e9302ee0b8a1f072441658a125f63cc3acf9cc578472ec86975dbeb167",
+   "size": 1558596,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:afdfd593734ac7e8e63ede5bb41ba8395e7cf8f26f5977754003e8f4862a4e62",
+   "size": 1682,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:15424a84d5bfab48b7eafd8cc85d873333e89e9ff9f64a05db31eb54b8c62018",
+   "size": 6309,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:83c3e4ef4b34635bdc2e2a163b44fb2c97d40fccd8629abf5a5f2a2fe4728c72",
+   "size": 20045,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:c2454394e0c62a357058c980dfed43f8f71484bfc5d71a3a8743bbedee6bf8d0",
+   "size": 272,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:5a0b174b839605e3962211e210ea18a4fb71ca6f1df0e5accb47987941bdb20c",
+   "size": 955,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:3358f0b29b28630c8e0c7af94160b58c75545e58b0399dabae4bd236f82c655d",
+   "size": 1274,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:834d27fd90fb660861de18caa6ad1a841d4f4dda6059f3a69999ac1c880cd516",
+   "size": 3363,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:df59db8bd158a5f9325b8eb2158955c52414da4f224b0a4f164c22b6578a17c9",
+   "size": 2655,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:5c29ab41c2b90a2ee971d12d327e8817e71c853951d1cd44351a01437e48c06f",
+   "size": 98128,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:99b5ee33f63f333cb970beab62500ee65c5671f23dacd6c3faa8836d9beccba9",
+   "size": 2969,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:a4468d8d6f461ac482999f62026f7c4a6e52dcaf3a5346bccca9b7c431662cfe",
+   "size": 3244,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:527428b17f572058e78090e22577649e001fffcf45d46d7958911f4e5fff2e3d",
+   "size": 1408,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:960e44d1047fad7852d32e0be7e2a497e165bcdb01e88cce89ebac48e3e24b07",
+   "size": 1569,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:3248bde186655a700a411436eb2350abc2fb831b1bac2aa922a6cce9d728c67b",
+   "size": 1082,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:aaa70dea2caad0086c1a3e98c133008dca51bc2ee3e1b6f0fa50faa4d82db6f7",
+   "size": 279,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:0c415d0fa5d2d90e2f296f76ea395e9cb03d2593bb8d1f2a6cbeba998527fa3a",
+   "size": 1619448,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:7d0c5c112113bcf530b8cb0194addcf718ec8686ce1e27ba2d71a5545b7479a9",
+   "size": 6686,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:22f1fb7cf388783d88f58c58978d8a7e9e3d887060a0e72ae88b783494f01ee8",
+   "size": 80283,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:eb4c4c7a37c18d6cb7b76f8e411c5a6f1937eb7f0d7fd8e1471c08e71f88b739",
+   "size": 1074331,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:4a2c1a4e0ca21164e6b759f5bc40f29b7d7dbc7041fff9982eeb32826ba0784e",
+   "size": 136,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:06009df6869335a9334ff167f835ecdb9f8f299180c18b0de3733efa8950c645",
+   "size": 252,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:b228fc06ade1072e30e6eecad5096661bef81fce0a7d17c5bdfc7f02fc9b30e3",
+   "size": 16425909,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:e53384d931c8b56e96dff774daa920fd38e7dacd574505e0f48ec9287bbaf786",
+   "size": 1285,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+   "size": 32,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  }
+ ],
+ "compressed_bytes": 470925045,
+ "cosign_signature_tag_present": false,
+ "inventory": {
+  "library_instances": [
+   {
+    "library": "openssl",
+    "version": "3.5.10",
+    "path": "usr/bin/openssl",
+    "path_class": "system-binary",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.10",
+    "path": "usr/lib/x86_64-linux-gnu/libcrypto.so.3",
+    "path_class": "system-library",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "gnutls",
+    "version": "3.8.9",
+    "path": "usr/lib/x86_64-linux-gnu/libgnutls.so.30.40.3",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "4.0.3",
+    "path": "usr/local/lib/python3.14/site-packages/cryptography/hazmat/bindings/_rust.abi3.so",
+    "path_class": "python-package",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "openssl": [
+      "0.10.81"
+     ],
+     "openssl-sys": [
+      "0.9.117"
+     ]
+    }
+   },
+   {
+    "library": "rust-openssl",
+    "version": "0.10.81",
+    "path": "usr/local/lib/python3.14/site-packages/cryptography/hazmat/bindings/_rust.abi3.so",
+    "path_class": "python-package",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "openssl": [
+      "0.10.81"
+     ],
+     "openssl-sys": [
+      "0.9.117"
+     ]
+    }
+   },
+   {
+    "library": "boringssl",
+    "version": null,
+    "path": "usr/local/lib/python3.14/site-packages/grpc/_cython/cygrpc.cpython-314-x86_64-linux-gnu.so",
+    "path_class": "python-package",
+    "implementation_marker": true,
+    "pq_markers": [
+     "Kyber_draft_hybrid",
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "rust-rustls",
+    "version": "0.23.46",
+    "path": "usr/local/lib/python3.14/site-packages/hf_xet/hf_xet.abi3.so",
+    "path_class": "python-package",
+    "implementation_marker": true,
+    "pq_markers": [
+     "MLKEM_standalone_group",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "rustls": [
+      "0.23.46"
+     ],
+     "aws-lc-rs": [
+      "1.18.1"
+     ],
+     "tokio-rustls": [
+      "0.26.4"
+     ],
+     "hyper-rustls": [
+      "0.27.7"
+     ]
+    }
+   },
+   {
+    "library": "rust-aws-lc-rs",
+    "version": "1.18.1",
+    "path": "usr/local/lib/python3.14/site-packages/hf_xet/hf_xet.abi3.so",
+    "path_class": "python-package",
+    "implementation_marker": true,
+    "pq_markers": [
+     "MLKEM_standalone_group",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "rustls": [
+      "0.23.46"
+     ],
+     "aws-lc-rs": [
+      "1.18.1"
+     ],
+     "tokio-rustls": [
+      "0.26.4"
+     ],
+     "hyper-rustls": [
+      "0.27.7"
+     ]
+    }
+   },
+   {
+    "library": "rust-rustls",
+    "version": "0.21.12",
+    "path": "usr/local/lib/python3.14/site-packages/litellm/rust_bridge/_native.abi3.so",
+    "path_class": "python-package",
+    "implementation_marker": true,
+    "pq_markers": [
+     "MLKEM_standalone_group",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "ring": [
+      "0.17.14"
+     ],
+     "rustls": [
+      "0.21.12",
+      "0.23.42"
+     ],
+     "aws-lc-rs": [
+      "1.17.3"
+     ],
+     "hyper-rustls": [
+      "0.24.2",
+      "0.27.9"
+     ],
+     "tokio-rustls": [
+      "0.24.1",
+      "0.26.4"
+     ]
+    }
+   },
+   {
+    "library": "rust-rustls",
+    "version": "0.23.42",
+    "path": "usr/local/lib/python3.14/site-packages/litellm/rust_bridge/_native.abi3.so",
+    "path_class": "python-package",
+    "implementation_marker": true,
+    "pq_markers": [
+     "MLKEM_standalone_group",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "ring": [
+      "0.17.14"
+     ],
+     "rustls": [
+      "0.21.12",
+      "0.23.42"
+     ],
+     "aws-lc-rs": [
+      "1.17.3"
+     ],
+     "hyper-rustls": [
+      "0.24.2",
+      "0.27.9"
+     ],
+     "tokio-rustls": [
+      "0.24.1",
+      "0.26.4"
+     ]
+    }
+   },
+   {
+    "library": "rust-aws-lc-rs",
+    "version": "1.17.3",
+    "path": "usr/local/lib/python3.14/site-packages/litellm/rust_bridge/_native.abi3.so",
+    "path_class": "python-package",
+    "implementation_marker": true,
+    "pq_markers": [
+     "MLKEM_standalone_group",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "ring": [
+      "0.17.14"
+     ],
+     "rustls": [
+      "0.21.12",
+      "0.23.42"
+     ],
+     "aws-lc-rs": [
+      "1.17.3"
+     ],
+     "hyper-rustls": [
+      "0.24.2",
+      "0.27.9"
+     ],
+     "tokio-rustls": [
+      "0.24.1",
+      "0.26.4"
+     ]
+    }
+   },
+   {
+    "library": "rust-ring",
+    "version": "0.17.14",
+    "path": "usr/local/lib/python3.14/site-packages/litellm/rust_bridge/_native.abi3.so",
+    "path_class": "python-package",
+    "implementation_marker": true,
+    "pq_markers": [
+     "MLKEM_standalone_group",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "ring": [
+      "0.17.14"
+     ],
+     "rustls": [
+      "0.21.12",
+      "0.23.42"
+     ],
+     "aws-lc-rs": [
+      "1.17.3"
+     ],
+     "hyper-rustls": [
+      "0.24.2",
+      "0.27.9"
+     ],
+     "tokio-rustls": [
+      "0.24.1",
+      "0.26.4"
+     ]
+    }
+   }
+  ],
+  "pq_marker_files": [
+   {
+    "path": "usr/lib/x86_64-linux-gnu/libssl.so.3",
+    "pq_markers": [
+     "Kyber_draft_hybrid",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ]
+   }
+  ],
+  "os_packages": {
+   "deb:ca-certificates": "20250419+deb13u1",
+   "deb:libgnutls30t64": "3.8.9-3+deb13u4",
+   "deb:libssl3t64": "3.5.10-1~deb13u1",
+   "deb:openssl": "3.5.10-1~deb13u1"
+  },
+  "python_packages": {
+   "aiohttp": [
+    "3.14.5"
+   ],
+   "boto3": [
+    "1.44.19"
+   ],
+   "botocore": [
+    "1.44.19"
+   ],
+   "certifi": [
+    "2026.11.20"
+   ],
+   "cryptography": [
+    "50.0.2"
+   ],
+   "grpcio": [
+    "1.86.0"
+   ],
+   "httpx": [
+    "0.28.1"
+   ],
+   "huggingface-hub": [
+    "1.33.0"
+   ],
+   "requests": [
+    "2.34.2"
+   ],
+   "urllib3": [
+    "2.8.0"
+   ]
+  },
+  "java": [],
+  "os_release": {
+   "PRETTY_NAME": "Debian GNU/Linux 13 (trixie)",
+   "VERSION_ID": "13",
+   "ID": "debian"
+  },
+  "private_key_hits": {
+   "other": 1,
+   "python-package": 15
+  },
+  "python_ssl_modules": [
+   {
+    "path": "usr/local/lib/python3.14/lib-dynload/_ssl.cpython-314-x86_64-linux-gnu.so",
+    "needed": [
+     "libssl.so.3",
+     "libcrypto.so.3",
+     "libc.so.6"
+    ],
+    "runpath": []
+   }
+  ],
+  "scanner_version": 4,
+  "layer_file_counts": [
+   2677,
+   202,
+   1637,
+   0,
+   0,
+   2456,
+   37144,
+   151,
+   692,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   0,
+   186,
+   2,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   3,
+   6,
+   1,
+   1,
+   2,
+   1,
+   177,
+   11,
+   6,
+   1,
+   0,
+   0,
+   1776,
+   1,
+   0
+  ]
+ },
+ "scan_seconds": 12.3
+}

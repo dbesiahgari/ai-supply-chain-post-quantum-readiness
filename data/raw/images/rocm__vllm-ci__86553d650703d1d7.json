@@ -1,0 +1,64 @@
+{
+ "repository": "rocm/vllm-ci",
+ "tag": "latest",
+ "scanned_utc": "2026-12-09T10:45:35Z",
+ "index_digest": "sha256:86553d650703d1d74a306808fc1ef8f5d218ac5c75c23de63842733c8f420bfb",
+ "ratelimit_remaining_after": "82;w=3600",
+ "attestations": null,
+ "manifest_digest": "sha256:86553d650703d1d74a306808fc1ef8f5d218ac5c75c23de63842733c8f420bfb",
+ "config_created": "2024-06-07T12:00:09.099611108Z",
+ "env": [
+  "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+ ],
+ "layers": [
+  {
+   "digest": "sha256:9c704ecd0c694c4cbdd85e589ac8d1fc3fd8f890b7f3731769a5b169eb495809",
+   "size": 29705153,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  }
+ ],
+ "compressed_bytes": 29705153,
+ "cosign_signature_tag_present": false,
+ "inventory": {
+  "library_instances": [
+   {
+    "library": "openssl",
+    "version": "3.0.13",
+    "path": "usr/lib/x86_64-linux-gnu/libcrypto.so.3",
+    "path_class": "system-library",
+    "implementation_marker": true,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "gnutls",
+    "version": "3.8.3",
+    "path": "usr/lib/x86_64-linux-gnu/libgnutls.so.30.37.1",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   }
+  ],
+  "pq_marker_files": [],
+  "os_packages": {
+   "deb:libgcrypt20": "1.10.3-2build1",
+   "deb:libgnutls30t64": "3.8.3-1.1ubuntu3.1",
+   "deb:libssl3t64": "3.0.13-0ubuntu3.1"
+  },
+  "python_packages": {},
+  "java": [],
+  "os_release": {
+   "PRETTY_NAME": "Ubuntu 24.04 LTS",
+   "VERSION_ID": "24.04",
+   "ID": "ubuntu"
+  },
+  "private_key_hits": {},
+  "python_ssl_modules": [],
+  "scanner_version": 4,
+  "layer_file_counts": [
+   2579
+  ]
+ },
+ "scan_seconds": 2.1
+}

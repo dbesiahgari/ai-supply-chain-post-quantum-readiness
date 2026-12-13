@@ -1,0 +1,26 @@
+{
+ "x_signature_median_years": 1.8042436687200547,
+ "x_signature_p75_years": 3.5017111567419574,
+ "x_signature_long_years": 10.0,
+ "x_transport_short_years": 1.0,
+ "x_transport_long_years": 10.0,
+ "y_signature_lower_bound_years": 2.321697467488022,
+ "y_transport_years": [
+  1.6700889801505818,
+  null
+ ],
+ "y_transport_note": "no half-year reached 50%; y is a lower bound",
+ "y_client_years": 1.7905544147843941,
+ "y_client_note": "FIPS 203 (2024-08-13) to 2026-05-29, from which hf_xet >= 1.3.0 was at least 90% of PyPI installs",
+ "y_client_vendor_years": 1.5331964407939767,
+ "y_client_install_years": 0.25735797399041754,
+ "y_client_first_crossing_years": 1.727583846680356,
+ "pq_signature_repos_at_census": 0,
+ "gri_2025": {
+  "5y_optimistic": 0.15,
+  "10y_pessimistic": 0.28,
+  "10y_optimistic": 0.49,
+  "15y_pessimistic": 0.51,
+  "20y_pessimistic": 0.69
+ }
+}

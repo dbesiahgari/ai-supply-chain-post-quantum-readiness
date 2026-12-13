@@ -1,0 +1,161 @@
+{
+ "repository": "nvidia/cuda",
+ "tag": "13.0.2-devel-oraclelinux8",
+ "scanned_utc": "2026-12-09T12:29:20Z",
+ "index_digest": "sha256:0a7aaf1e7ec9f1dd27329eb095a15b3cfd1466723f8b6ce23281af04901089e9",
+ "ratelimit_remaining_after": "89;w=3600",
+ "attestations": null,
+ "manifest_digest": "sha256:648561925112027a21b615bbe43e99a5081ef7aa36f13746fe512bbaeb5ca711",
+ "config_created": "2025-11-05T00:10:42.782092588Z",
+ "env": [
+  "PATH=/usr/local/nvidia/bin:/usr/local/cuda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+  "CUDA_VERSION=13.0.2"
+ ],
+ "layers": [
+  {
+   "digest": "sha256:463c2da3000e2d32bbd89216feff68c7123ee76f1cdbcedd27734273ea90e870",
+   "size": 100884604,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:80fa99959de3262b9af7c50ce7e68540a1e47dda338816619072087f6ea616aa",
+   "size": 309,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:f363e2385a5fd9b06bcc795edaee855c82d49a88d8431370efae8fe483af2cd3",
+   "size": 1446,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:39cc91fc29c60ba297b1985a85d8e4ffdfdd10041ef9dd375f15d1d4cb714347",
+   "size": 306438658,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:6862a043f650e69f21a590eb659fb530120a52a0ebaf59970ec9d25491f926fe",
+   "size": 116359971,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:d8a188359fc31c47b00c9665e387c06ee30b914171a82bde4db68f32612f7533",
+   "size": 181,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:0a0d9b67613007bdfd540503a4948f8e2bb379ebd6401417522ab12c3e1c55dd",
+   "size": 6885,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:b1aefbdd6e02c44e08bb55a702c584a35c5aa73c94f5a78b355935d244417fcc",
+   "size": 1514645031,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:bf93502e7e4b6b47a2be7877c199a6e85e9bdf10d11badd1acaf82e0b46a3715",
+   "size": 1685,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:0fd10a498c559871d869ef5bc80ec87ee1f4dbecc896b65a96ec2ab8989c5c51",
+   "size": 1522,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:f2e80703c5cc616e8abedb5fb4d54e2734b119b834e5a525871f379b25ae1324",
+   "size": 2117333693,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  }
+ ],
+ "compressed_bytes": 4155673985,
+ "cosign_signature_tag_present": false,
+ "inventory": {
+  "library_instances": [
+   {
+    "library": "openssl",
+    "version": "3.0.16",
+    "path": "opt/nvidia/nsight-compute/2025.3.1/host/linux-desktop-glibc_2_11_3-x64/libcrypto.so.3",
+    "path_class": "other",
+    "implementation_marker": true,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.0.16",
+    "path": "opt/nvidia/nsight-compute/2025.3.1/host/linux-desktop-glibc_2_11_3-x64/libssh.so",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "go-crypto-tls",
+    "version": "go1.23.4",
+    "go_links_crypto_tls": false,
+    "path": "opt/nvidia/nsight-compute/2025.3.1/host/target-linux-x64/plugins/efa_metrics/nic_sampler",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "gnutls",
+    "version": "3.6.16",
+    "path": "usr/lib64/libgnutls.so.30.28.2",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   }
+  ],
+  "pq_marker_files": [
+   {
+    "path": "opt/nvidia/nsight-compute/2025.3.1/host/linux-desktop-glibc_2_11_3-x64/libQt6WebEngineCore.so.6",
+    "pq_markers": [
+     "Kyber_draft_hybrid"
+    ]
+   }
+  ],
+  "os_packages": {},
+  "python_packages": {},
+  "java": [],
+  "os_release": {
+   "ID": "ol",
+   "VERSION_ID": "8.10",
+   "PRETTY_NAME": "Oracle Linux Server 8.10"
+  },
+  "private_key_hits": {
+   "other": 1
+  },
+  "python_ssl_modules": [
+   {
+    "path": "usr/lib64/python3.6/lib-dynload/_ssl.cpython-36m-x86_64-linux-gnu.so",
+    "needed": [
+     "libcrypto.so.1.1",
+     "libssl.so.1.1",
+     "libpython3.6m.so.1.0",
+     "libpthread.so.0",
+     "libc.so.6"
+    ],
+    "runpath": []
+   }
+  ],
+  "scanner_version": 4,
+  "layer_file_counts": [
+   6439,
+   1,
+   1,
+   60,
+   1048,
+   1,
+   1,
+   112,
+   7,
+   1,
+   6509
+  ]
+ },
+ "scan_seconds": 35.7
+}

@@ -1,0 +1,372 @@
+{
+ "repository": "pytorch/pytorch",
+ "tag": "2.12.0-cuda12.6-cudnn9-devel",
+ "scanned_utc": "2026-12-09T11:17:41Z",
+ "index_digest": "sha256:32df3983bd9e3ce902afea25d92ba07b9823f6edd5f6bcd4338cbdce256947e0",
+ "ratelimit_remaining_after": null,
+ "attestations": null,
+ "manifest_digest": "sha256:32df3983bd9e3ce902afea25d92ba07b9823f6edd5f6bcd4338cbdce256947e0",
+ "config_created": "2026-05-13T17:45:08.592193912Z",
+ "env": [
+  "PATH=/usr/local/cuda/bin:/usr/local/nvidia/bin:/usr/local/cuda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+  "PYTORCH_VERSION=2.12.0"
+ ],
+ "layers": [
+  {
+   "digest": "sha256:2f7571f14c6ff1d57c690bd1924fd1e125936eb144dc51eb20b4172776a5c743",
+   "size": 30599957,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:2ad8eb316c28a26f1168613dc24d4ad16719d6a8acadd0d675dc56d83701e742",
+   "size": 38113424,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:78fc5182754d8c27f255b60dead79d8117d7a960cb4ab6b797107c82af9712d5",
+   "size": 3712182965,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:b83fb234f2b9547e83b91e93034e9d8cfc915583fe9a48f180eedeaff697f056",
+   "size": 26871476,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:db3e22e2890f9c587a62c419bfdaff027227078c58ae2366a3a49bd306ab900c",
+   "size": 65767609,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:cdf0e88b5bab4259ae6759d06cefe086b52ab5108a1c4ed3760261a5f4d985bf",
+   "size": 99,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:cdf230102f08eef1902291b7406dc0f849165b6eba0d2fcef0ea20ea1ceb75e7",
+   "size": 4336755731,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+   "size": 32,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+   "size": 32,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:5313f30bbcfb89bdaa5ebf11771c100fb8e8c0e45dd1f12474f893cb88c6945e",
+   "size": 997675884,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  }
+ ],
+ "compressed_bytes": 9207967209,
+ "cosign_signature_tag_present": false,
+ "inventory": {
+  "library_instances": [
+   {
+    "library": "openssl",
+    "version": "3.0.10",
+    "path": "opt/nvidia/nsight-compute/2024.3.2/host/linux-desktop-glibc_2_11_3-x64/libcrypto.so.3",
+    "path_class": "other",
+    "implementation_marker": true,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.0.10",
+    "path": "opt/nvidia/nsight-compute/2024.3.2/host/linux-desktop-glibc_2_11_3-x64/libssh.so",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "1.0.0",
+    "path": "opt/nvidia/nsight-compute/2024.3.2/host/target-linux-x64/CollectX/libcrypto.so.10",
+    "path_class": "other",
+    "implementation_marker": true,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "1.0.1e",
+    "path": "opt/nvidia/nsight-compute/2024.3.2/host/target-linux-x64/CollectX/libcrypto.so.10",
+    "path_class": "other",
+    "implementation_marker": true,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "1.0.2k",
+    "path": "opt/nvidia/nsight-compute/2024.3.2/host/target-linux-x64/CollectX/libcrypto.so.10",
+    "path_class": "other",
+    "implementation_marker": true,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "1.0.2k",
+    "path": "opt/nvidia/nsight-compute/2024.3.2/host/target-linux-x64/CollectX/libssl.so.10",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "boringssl",
+    "version": null,
+    "path": "opt/nvidia/nsight-systems/2024.5.1/host-linux-x64/libQt6WebEngineCore.so.6",
+    "path_class": "other",
+    "implementation_marker": true,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "1.1.1s",
+    "path": "opt/nvidia/nsight-systems/2024.5.1/host-linux-x64/libcrypto.so.1.1",
+    "path_class": "other",
+    "implementation_marker": true,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "1.1.1s",
+    "path": "opt/nvidia/nsight-systems/2024.5.1/host-linux-x64/libssh.so",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "1.1.1s",
+    "path": "opt/nvidia/nsight-systems/2024.5.1/host-linux-x64/libssl.so.1.1",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "go-crypto-tls",
+    "version": "go1.22.3",
+    "go_links_crypto_tls": false,
+    "path": "opt/nvidia/nsight-systems/2024.5.1/target-linux-x64/plugins/efa_metrics/nic_sampler",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.0.13",
+    "path": "usr/bin/openssl",
+    "path_class": "system-binary",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.0.13",
+    "path": "usr/lib/x86_64-linux-gnu/libcrypto.so.3",
+    "path_class": "system-library",
+    "implementation_marker": true,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "gnutls",
+    "version": "3.8.3",
+    "path": "usr/lib/x86_64-linux-gnu/libgnutls.so.30.37.1",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "nss",
+    "version": "3.98",
+    "path": "usr/lib/x86_64-linux-gnu/libnss3.so",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "rust-rustls",
+    "version": "0.23.38",
+    "path": "usr/local/bin/uv",
+    "path_class": "system-binary",
+    "implementation_marker": true,
+    "pq_markers": [
+     "MLKEM_standalone_group",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "rustls": [
+      "0.23.38"
+     ],
+     "tokio-rustls": [
+      "0.26.4"
+     ],
+     "aws-lc-rs": [
+      "1.16.2"
+     ],
+     "hyper-rustls": [
+      "0.27.7"
+     ]
+    }
+   },
+   {
+    "library": "rust-aws-lc-rs",
+    "version": "1.16.2",
+    "path": "usr/local/bin/uv",
+    "path_class": "system-binary",
+    "implementation_marker": true,
+    "pq_markers": [
+     "MLKEM_standalone_group",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "rustls": [
+      "0.23.38"
+     ],
+     "tokio-rustls": [
+      "0.26.4"
+     ],
+     "aws-lc-rs": [
+      "1.16.2"
+     ],
+     "hyper-rustls": [
+      "0.27.7"
+     ]
+    }
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.6",
+    "path": "usr/local/lib/python3.12/dist-packages/cmake/data/bin/cmake",
+    "path_class": "python-package",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.6",
+    "path": "usr/local/lib/python3.12/dist-packages/cmake/data/bin/cpack",
+    "path_class": "python-package",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.6",
+    "path": "usr/local/lib/python3.12/dist-packages/cmake/data/bin/ctest",
+    "path_class": "python-package",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   }
+  ],
+  "pq_marker_files": [],
+  "os_packages": {
+   "deb:ca-certificates": "20240203",
+   "deb:libgcrypt20": "1.10.3-2build1",
+   "deb:libgnutls30t64": "3.8.3-1.1ubuntu3.5",
+   "deb:libnss3": "2:3.98-1ubuntu0.1",
+   "deb:libssl3t64": "3.0.13-0ubuntu3.9",
+   "deb:openjdk-21-jre": "21.0.10+7-1~24.04",
+   "deb:openssl": "3.0.13-0ubuntu3.9"
+  },
+  "python_packages": {
+   "certifi": [
+    "2026.4.22"
+   ],
+   "requests": [
+    "2.34.0"
+   ],
+   "torch": [
+    "2.12.0+cu126"
+   ],
+   "urllib3": [
+    "2.7.0"
+   ]
+  },
+  "java": [
+   {
+    "version": "21.0.10",
+    "path": "usr/lib/jvm/java-21-openjdk-amd64/release"
+   }
+  ],
+  "os_release": {
+   "PRETTY_NAME": "Ubuntu 24.04.4 LTS",
+   "VERSION_ID": "24.04",
+   "ID": "ubuntu"
+  },
+  "private_key_hits": {
+   "test-or-example": 3,
+   "other": 11
+  },
+  "python_ssl_modules": [
+   {
+    "path": "usr/lib/python3.12/lib-dynload/_ssl.cpython-312-x86_64-linux-gnu.so",
+    "needed": [
+     "libssl.so.3",
+     "libcrypto.so.3",
+     "libc.so.6"
+    ],
+    "runpath": []
+   }
+  ],
+  "scanner_version": 4,
+  "layer_file_counts": [
+   2585,
+   5411,
+   36590,
+   26,
+   520,
+   0,
+   17904,
+   0,
+   0,
+   134030
+  ]
+ },
+ "scan_seconds": 92.0
+}

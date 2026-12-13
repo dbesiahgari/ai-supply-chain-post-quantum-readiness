@@ -1,0 +1,266 @@
+{
+ "repository": "atlas/athanalysis",
+ "tag": "latest",
+ "scanned_utc": "2026-12-09T10:40:01Z",
+ "index_digest": "sha256:91bb0f89cdf020396fe6b807f4695be3e97f86705cd24a88605179138b554850",
+ "ratelimit_remaining_after": "88;w=3600",
+ "attestations": null,
+ "manifest_digest": "sha256:91bb0f89cdf020396fe6b807f4695be3e97f86705cd24a88605179138b554850",
+ "config_created": "2023-02-02T21:01:24.18308962Z",
+ "env": [
+  "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+ ],
+ "layers": [
+  {
+   "digest": "sha256:85ec7c549d38c7af6de26ce458850556121af2bf61346dea023cd8354aa47d93",
+   "size": 110814708,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:51431c0a14f128deef2aff24b4dd51e803f092e937171275e51cfa5524d564fc",
+   "size": 285820582,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:fd00f2660800c6fe5ea9596f3120633ef027aa79a8176933f100d993ce2e6e9a",
+   "size": 1386608420,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:9abae8264f62e49f6f176875d08995aee993d7f32429ca830b5df620a8dcf49b",
+   "size": 225,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:cdf85007c946dd1a9c722e2cfff91d209793c29167610c746edcd075c50fcd55",
+   "size": 807,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:a69119a6cc2e2017feec13997bb3dedeadb689f388c9c15a2e4bda77e943d7cf",
+   "size": 294,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:3454507927094cf156240981577bb1cc8958b538c2d1f0cbdc36edd48b136b9f",
+   "size": 165,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  }
+ ],
+ "compressed_bytes": 1783245201,
+ "cosign_signature_tag_present": false,
+ "inventory": {
+  "library_instances": [
+   {
+    "library": "openssl",
+    "version": "1.1.1f",
+    "path": "opt/cmake/3.24.3/Linux-x86_64/bin/ccmake",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "1.1.1f",
+    "path": "opt/cmake/3.24.3/Linux-x86_64/bin/cmake",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "1.1.1f",
+    "path": "opt/cmake/3.24.3/Linux-x86_64/bin/cmake-gui",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "1.1.1f",
+    "path": "opt/cmake/3.24.3/Linux-x86_64/bin/cpack",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "1.1.1f",
+    "path": "opt/cmake/3.24.3/Linux-x86_64/bin/ctest",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "1.0.2k",
+    "path": "opt/lcg/Davix/0.7.3-bf54f/x86_64-centos7-gcc8-opt/lib64/libdavix.so.0.7.3",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "1.0.0",
+    "path": "usr/lib64/libcrypto.so.1.0.2k",
+    "path_class": "system-library",
+    "implementation_marker": true,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "1.0.1e",
+    "path": "usr/lib64/libcrypto.so.1.0.2k",
+    "path_class": "system-library",
+    "implementation_marker": true,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "1.0.2k",
+    "path": "usr/lib64/libcrypto.so.1.0.2k",
+    "path_class": "system-library",
+    "implementation_marker": true,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "nss",
+    "version": "3.79",
+    "path": "usr/lib64/libfreeblpriv3.so",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "nss",
+    "version": "3.79",
+    "path": "usr/lib64/libnss3.so",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "nss",
+    "version": "3.79",
+    "path": "usr/lib64/libsmime3.so",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "nss",
+    "version": "3.79",
+    "path": "usr/lib64/libsoftokn3.so",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "1.0.2k",
+    "path": "usr/lib64/libssl.so.1.0.2k",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "nss",
+    "version": "3.79",
+    "path": "usr/lib64/libssl3.so",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "nss",
+    "version": "3.79",
+    "path": "usr/lib64/nss/unsupported-tools/bltest",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "nss",
+    "version": "3.79",
+    "path": "usr/lib64/nss/unsupported-tools/fipstest",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   }
+  ],
+  "pq_marker_files": [],
+  "os_packages": {},
+  "python_packages": {
+   "certifi": [
+    "2019.3.9"
+   ],
+   "requests": [
+    "2.22.0"
+   ],
+   "urllib3": [
+    "1.25.3"
+   ]
+  },
+  "java": [],
+  "os_release": {
+   "ID": "centos",
+   "VERSION_ID": "7",
+   "PRETTY_NAME": "CentOS Linux 7 (Core)"
+  },
+  "private_key_hits": {
+   "test-or-example": 12,
+   "other": 26
+  },
+  "python_ssl_modules": [
+   {
+    "path": "opt/lcg/Python/2.7.16-e553a/x86_64-centos7-gcc8-opt/lib/python2.7/lib-dynload/_ssl.so",
+    "needed": [
+     "libssl.so.10",
+     "libcrypto.so.10",
+     "libpython2.7.so.1.0",
+     "libpthread.so.0",
+     "libc.so.6"
+    ],
+    "runpath": []
+   },
+   {
+    "path": "usr/lib64/python2.7/lib-dynload/_ssl.so",
+    "needed": [
+     "libssl.so.10",
+     "libcrypto.so.10",
+     "libpthread.so.0",
+     "libc.so.6"
+    ],
+    "runpath": []
+   }
+  ],
+  "scanner_version": 4,
+  "layer_file_counts": [
+   11721,
+   14639,
+   82387,
+   0,
+   1,
+   1,
+   0
+  ]
+ },
+ "scan_seconds": 39.1
+}

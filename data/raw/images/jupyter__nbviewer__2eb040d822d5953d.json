@@ -1,0 +1,154 @@
+{
+ "repository": "jupyter/nbviewer",
+ "tag": "latest",
+ "scanned_utc": "2026-12-09T10:52:23Z",
+ "index_digest": "sha256:2eb040d822d5953dfb0181d09cdaed34d3c6e9a2a09f798c998784547c486f2c",
+ "ratelimit_remaining_after": "66;w=3600",
+ "attestations": null,
+ "manifest_digest": "sha256:2eb040d822d5953dfb0181d09cdaed34d3c6e9a2a09f798c998784547c486f2c",
+ "config_created": "2022-01-28T10:25:15.1904114Z",
+ "env": [
+  "PATH=/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+  "PYTHON_VERSION=3.7.12"
+ ],
+ "layers": [
+  {
+   "digest": "sha256:6552179c3509e3c4314b4065e0d2790563d01cd474e2fdd58be4d46acd48af6a",
+   "size": 27153731,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:88bfeb0b2a320ef2a3a2370c76e7f1d81b7d8b4afdc0ae2d916eeeb1cc787f33",
+   "size": 2770150,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:a50c7e9d8bc7f6d62c2e167a75ec9b5711ec7ed9b91789eaf676fb4a5e45ac82",
+   "size": 10062159,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:8ed2cc344a798fcf5913ffdb39829e7d03db1d073f1bfb00729c007b5b9d2432",
+   "size": 234,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:1e56497eda575c56a00b878cc8b727c881fc582ed9e0c2b95aa9a689d0431802",
+   "size": 2637315,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:63c432fc1b9c62d385aa6b4da5f9596a1a4e19de8f7aa2c10d0811c4df648491",
+   "size": 27555347,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:cadfc8785d26ca229e5acea938655ae48c0a404077f5d3fee135d4e6acb7261c",
+   "size": 17850117,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:682425dc836b21044207b2fb448009cafdaad2d42c78de6da1e973d389dccf11",
+   "size": 26074257,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:0e9a5d5b69c88ccb11fad39b1f67e08d1ca5752be112389035cc8fce18f45f59",
+   "size": 151,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  }
+ ],
+ "compressed_bytes": 114103461,
+ "cosign_signature_tag_present": false,
+ "inventory": {
+  "library_instances": [
+   {
+    "library": "openssl",
+    "version": "1.1.1d",
+    "path": "usr/bin/openssl",
+    "path_class": "system-binary",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "1.1.1d",
+    "path": "usr/lib/x86_64-linux-gnu/libcrypto.so.1.1",
+    "path_class": "system-library",
+    "implementation_marker": true,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "gnutls",
+    "version": "3.6.7",
+    "path": "usr/lib/x86_64-linux-gnu/libgnutls.so.30.23.2",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "1.1.1d",
+    "path": "usr/lib/x86_64-linux-gnu/libssl.so.1.1",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   }
+  ],
+  "pq_marker_files": [],
+  "os_packages": {
+   "deb:ca-certificates": "20200601~deb10u2",
+   "deb:libgcrypt20": "1.8.4-5+deb10u1",
+   "deb:libgnutls30": "3.6.7-4+deb10u7",
+   "deb:libssl1.1": "1.1.1d-0+deb10u7",
+   "deb:openssl": "1.1.1d-0+deb10u7"
+  },
+  "python_packages": {
+   "certifi": [
+    "2021.10.8"
+   ],
+   "urllib3": [
+    "1.26.8"
+   ]
+  },
+  "java": [],
+  "os_release": {
+   "PRETTY_NAME": "Debian GNU/Linux 10 (buster)",
+   "VERSION_ID": "10",
+   "ID": "debian"
+  },
+  "private_key_hits": {
+   "python-package": 1
+  },
+  "python_ssl_modules": [
+   {
+    "path": "usr/local/lib/python3.7/lib-dynload/_ssl.cpython-37m-x86_64-linux-gnu.so",
+    "needed": [
+     "libssl.so.1.1",
+     "libcrypto.so.1.1",
+     "libpython3.7m.so.1.0",
+     "libpthread.so.0",
+     "libc.so.6"
+    ],
+    "runpath": []
+   }
+  ],
+  "scanner_version": 4,
+  "layer_file_counts": [
+   3023,
+   204,
+   1003,
+   0,
+   607,
+   1823,
+   63,
+   9061,
+   0
+  ]
+ },
+ "scan_seconds": 3.6
+}

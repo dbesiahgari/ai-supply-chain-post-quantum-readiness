@@ -1,0 +1,144 @@
+{
+ "repository": "apache/flink",
+ "tag": "latest",
+ "scanned_utc": "2026-12-09T10:41:29Z",
+ "index_digest": "sha256:ee0d90e051221034e4d47a16fba166af2a09bee11631eb815d8a295bf17dbe74",
+ "ratelimit_remaining_after": null,
+ "attestations": null,
+ "manifest_digest": "sha256:0007ce34f5f120049ccfeab2d9908e2d6278e781c796465d6932e0284a1405fd",
+ "config_created": "2026-12-09T01:31:24.742982913Z",
+ "env": [
+  "PATH=/opt/flink/bin:/opt/java/openjdk/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+  "JAVA_VERSION=jdk-17.0.21.1+2"
+ ],
+ "layers": [
+  {
+   "digest": "sha256:245c91b0e5fdf53496508e0512203aedfb2d8e88a84e17c78745832cfec9fa71",
+   "size": 29793821,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:5096a262d6e840a750d8bfb501ea8bb3044c6b39fb0a1e5091ef073a5298fb6a",
+   "size": 19365167,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:a76ae6c666b6d5423ad37edba724c6ddaf7448045c8c53dfd34d30f9821ca7f1",
+   "size": 47628412,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:94863e99dfd9a86f91a1a301aae6d5a035866de2824b11165aa17e11473a2554",
+   "size": 158,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:15c55111bc0939069acd396f2f62192ca03026e7173fab743be06cb420c7b471",
+   "size": 2465,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:b48b8eac3db22c797e9aa485fc5ce707996a64a721b974bde5e4fbefae616aa5",
+   "size": 1323750,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:0937ec0e37cc128f6ba0bd37ae8789089208fb12c946c560372873e56b357889",
+   "size": 1158,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:55910d7db56d72cf96ae84622e9928c1f52bd016d84eb158e530cbe6f52d662a",
+   "size": 115,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:f0e1672e6af739ce0404a364a3082fa8233698f21f193640bea122b219a43515",
+   "size": 602535624,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:8d7b4b104b855b8aabfeeb639929aac02d56e8ca46ccc8f1774f578b8e64507d",
+   "size": 2237,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  }
+ ],
+ "compressed_bytes": 700652907,
+ "cosign_signature_tag_present": false,
+ "inventory": {
+  "library_instances": [
+   {
+    "library": "openssl",
+    "version": "3.0.13",
+    "path": "usr/bin/openssl",
+    "path_class": "system-binary",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.0.13",
+    "path": "usr/lib/x86_64-linux-gnu/libcrypto.so.3",
+    "path_class": "system-library",
+    "implementation_marker": true,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "gnutls",
+    "version": "3.8.3",
+    "path": "usr/lib/x86_64-linux-gnu/libgnutls.so.30.37.1",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.0.13",
+    "path": "usr/lib/x86_64-linux-gnu/libssh.so.4.9.6",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   }
+  ],
+  "pq_marker_files": [],
+  "os_packages": {
+   "deb:ca-certificates": "20261130ubuntu0.24.04.1",
+   "deb:libgcrypt20": "1.10.3-2ubuntu0.2",
+   "deb:libgnutls30t64": "3.8.3-1.1ubuntu3.6",
+   "deb:libssl3t64": "3.0.13-0ubuntu3.17",
+   "deb:openssl": "3.0.13-0ubuntu3.17"
+  },
+  "python_packages": {},
+  "java": [
+   {
+    "version": "17.0.21.1",
+    "path": "opt/java/openjdk/release"
+   }
+  ],
+  "os_release": {
+   "PRETTY_NAME": "Ubuntu 24.04.5 LTS",
+   "VERSION_ID": "24.04",
+   "ID": "ubuntu"
+  },
+  "private_key_hits": {},
+  "python_ssl_modules": [],
+  "scanner_version": 4,
+  "layer_file_counts": [
+   2586,
+   1694,
+   115,
+   0,
+   1,
+   47,
+   8,
+   0,
+   205,
+   1
+  ]
+ },
+ "scan_seconds": 10.2
+}

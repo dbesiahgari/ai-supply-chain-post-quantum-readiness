@@ -1,0 +1,174 @@
+{
+ "repository": "rocm/pytorch",
+ "tag": "rocm7.2.4_ubuntu22.04_py3.10_pytorch_release_2.10.0",
+ "scanned_utc": "2026-12-09T12:21:57Z",
+ "index_digest": "sha256:3b71b642af60419cd68156d3ab4114943a6d39b730d4dd6b33e8f6ffdb982f88",
+ "ratelimit_remaining_after": "85;w=3600",
+ "attestations": null,
+ "manifest_digest": "sha256:3b71b642af60419cd68156d3ab4114943a6d39b730d4dd6b33e8f6ffdb982f88",
+ "config_created": "2026-05-28T20:51:54.398276105Z",
+ "env": [
+  "PATH=/opt/venv/bin:/opt/rocm/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+ ],
+ "layers": [
+  {
+   "digest": "sha256:40d16f30db405106ef8074779bdf41f012465c2a785bbeaa2eab9f2081099b47",
+   "size": 29736684,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:e7649862ee8cf485bd16b401c11b5a587f9fd5c9c6771af74e7d8af3b0a30642",
+   "size": 285906,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:15b4c3333cfd7b34e48995f75c81a3f3e8e2594c002fd81901a46bf7f0b31fa4",
+   "size": 120966212,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:5f64402cb74e3e9c89cc283e946904ef12763f283e6a874d9c27160b5f507769",
+   "size": 101894986,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:3ba9dc35dcd39b2bda6e8b9075a44cf1b266828590eb5abfd0870b67b6416fc6",
+   "size": 127836980,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:dacd19488b2abcb416751fe2264a2f69e01655c1608a4b888b726080c7e26722",
+   "size": 7776057247,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:b541c109d308a492d01d203cf08fd87120dc3cf3cef1acbdfeda13a56a31de7b",
+   "size": 2059514526,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:2f860a163b0d4a5e35c65fb9f3cf22f6d48aca16659c50d9f3e9ab3ad4c68ac5",
+   "size": 136396,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  }
+ ],
+ "compressed_bytes": 10216428937,
+ "cosign_signature_tag_present": false,
+ "inventory": {
+  "library_instances": [
+   {
+    "library": "openssl",
+    "version": "3.0.2",
+    "path": "usr/bin/openssl",
+    "path_class": "system-binary",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.0.2",
+    "path": "usr/lib/python3/dist-packages/cryptography/hazmat/bindings/_openssl.abi3.so",
+    "path_class": "python-package",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.0.2",
+    "path": "usr/lib/x86_64-linux-gnu/libcrypto.so.3",
+    "path_class": "system-library",
+    "implementation_marker": true,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "gnutls",
+    "version": "3.7.3",
+    "path": "usr/lib/x86_64-linux-gnu/libgnutls.so.30.31.0",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "nss",
+    "version": "3.98",
+    "path": "usr/lib/x86_64-linux-gnu/libnss3.so",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.0.2",
+    "path": "usr/lib/x86_64-linux-gnu/libssh.so.4.8.7",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "nss",
+    "version": "3.98",
+    "path": "usr/lib/x86_64-linux-gnu/nss/libsoftokn3.so",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   }
+  ],
+  "pq_marker_files": [],
+  "os_packages": {
+   "deb:ca-certificates": "20240203~22.04.1",
+   "deb:libgcrypt20": "1.9.4-3ubuntu3",
+   "deb:libgnutls30": "3.7.3-4ubuntu1.8",
+   "deb:libnss3": "2:3.98-0ubuntu0.22.04.3",
+   "deb:libssl3": "3.0.2-0ubuntu1.23",
+   "deb:openssl": "3.0.2-0ubuntu1.23"
+  },
+  "python_packages": {
+   "torch": [
+    "2.10.0+rocm7.2.4.lw.git3d3aa833"
+   ],
+   "cryptography": [
+    "3.4.8"
+   ]
+  },
+  "java": [],
+  "os_release": {
+   "PRETTY_NAME": "Ubuntu 22.04.5 LTS",
+   "VERSION_ID": "22.04",
+   "ID": "ubuntu"
+  },
+  "private_key_hits": {
+   "system-library": 1,
+   "python-package": 2
+  },
+  "python_ssl_modules": [
+   {
+    "path": "usr/lib/python3.10/lib-dynload/_ssl.cpython-310-x86_64-linux-gnu.so",
+    "needed": [
+     "libssl.so.3",
+     "libcrypto.so.3",
+     "libc.so.6"
+    ],
+    "runpath": []
+   }
+  ],
+  "scanner_version": 4,
+  "layer_file_counts": [
+   2626,
+   5,
+   6772,
+   5144,
+   5797,
+   28793,
+   40019,
+   35
+  ]
+ },
+ "scan_seconds": 154.9
+}

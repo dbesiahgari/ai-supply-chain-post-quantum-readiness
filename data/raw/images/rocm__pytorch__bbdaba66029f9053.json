@@ -1,0 +1,211 @@
+{
+ "repository": "rocm/pytorch",
+ "tag": "rocm10.0_ubuntu24.04_py3.12_pytorch_release_2.13.0",
+ "scanned_utc": "2026-12-09T12:24:32Z",
+ "index_digest": "sha256:bbdaba66029f905321be3bbc95206a2d9a56a2bc5300877d146ad24d40db9a12",
+ "ratelimit_remaining_after": "85;w=3600",
+ "attestations": null,
+ "manifest_digest": "sha256:bbdaba66029f905321be3bbc95206a2d9a56a2bc5300877d146ad24d40db9a12",
+ "config_created": "2026-08-26T17:18:04.663719117Z",
+ "env": [
+  "PATH=/opt/venv/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+ ],
+ "layers": [
+  {
+   "digest": "sha256:0926a8eb0e608a5c6888d1cd5594184bdf3ed3aa311dba5b42a547caefdc6f2e",
+   "size": 29752807,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:1d84df5da94166cb19584ca3d470003f508d796be69c82135e333083b517b943",
+   "size": 1336,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:9f0104d90f821a068af71e1cb45d4ab8cfa0b9d2d23dfc3f89f0be7c30bf0db5",
+   "size": 1079,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:ae4bda2964a71b0444b846da9fdae89e3229608c266db4f97776e66c244750e0",
+   "size": 328156700,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:f03c5ebe721ab897f839b21c06cb4e95f9cc5e807d8ea5333e170ea62385c249",
+   "size": 8328021,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:bcc582f36c3ba607385b90826e0958e7b2f6d80d543c1a16cb649236821d6a25",
+   "size": 5965,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:e7a28c2674ce3682cec0644a10cc914d2b6e020b08bff195eea127c60df0b05a",
+   "size": 3307,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:f785e86a0cc43dd6f19bb81e15a8fbcf68609643e75bd4ab235f5231b03a6933",
+   "size": 134366351,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:852c6c5f1194cd47bbe1dfba3aedd36e8854c5548140d032f28fdeec6f7ed78c",
+   "size": 19954623778,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:53221f18f2d76c3b49eb2a5b2a2c723a04e01e6c858aef94a6276310b307ea21",
+   "size": 130,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  }
+ ],
+ "compressed_bytes": 20455239474,
+ "cosign_signature_tag_present": false,
+ "inventory": {
+  "library_instances": [
+   {
+    "library": "openssl",
+    "version": "3.0.13",
+    "path": "usr/bin/openssl",
+    "path_class": "system-binary",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.0.13",
+    "path": "usr/lib/python3/dist-packages/cryptography/hazmat/bindings/_rust.abi3.so",
+    "path_class": "python-package",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {
+     "openssl": [
+      "0.10.57"
+     ],
+     "openssl-sys": [
+      "0.9.93"
+     ]
+    }
+   },
+   {
+    "library": "rust-openssl",
+    "version": "0.10.57",
+    "path": "usr/lib/python3/dist-packages/cryptography/hazmat/bindings/_rust.abi3.so",
+    "path_class": "python-package",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {
+     "openssl": [
+      "0.10.57"
+     ],
+     "openssl-sys": [
+      "0.9.93"
+     ]
+    }
+   },
+   {
+    "library": "openssl",
+    "version": "3.0.13",
+    "path": "usr/lib/x86_64-linux-gnu/libcrypto.so.3",
+    "path_class": "system-library",
+    "implementation_marker": true,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "gnutls",
+    "version": "3.8.3",
+    "path": "usr/lib/x86_64-linux-gnu/libgnutls.so.30.37.1",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.0.13",
+    "path": "usr/lib/x86_64-linux-gnu/libssh.so.4.9.6",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.0.13",
+    "path": "usr/lib/x86_64-linux-gnu/ruby/3.2.0/openssl.so",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   }
+  ],
+  "pq_marker_files": [
+   {
+    "path": "opt/venv/lib/python3.12/site-packages/triton/backends/nvidia/bin/ptxas-blackwell",
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ]
+   }
+  ],
+  "os_packages": {
+   "deb:ca-certificates": "20260601~24.04.1",
+   "deb:libgcrypt20": "1.10.3-2ubuntu0.1",
+   "deb:libgnutls30t64": "3.8.3-1.1ubuntu3.6",
+   "deb:libssl3t64": "3.0.13-0ubuntu3.15",
+   "deb:openssl": "3.0.13-0ubuntu3.15"
+  },
+  "python_packages": {
+   "torch": [
+    "2.13.0+rocm10.0.0"
+   ],
+   "cryptography": [
+    "41.0.7"
+   ]
+  },
+  "java": [],
+  "os_release": {
+   "PRETTY_NAME": "Ubuntu 24.04.4 LTS",
+   "VERSION_ID": "24.04",
+   "ID": "ubuntu"
+  },
+  "private_key_hits": {
+   "system-library": 3,
+   "python-package": 2
+  },
+  "python_ssl_modules": [
+   {
+    "path": "usr/lib/python3.12/lib-dynload/_ssl.cpython-312-x86_64-linux-gnu.so",
+    "needed": [
+     "libssl.so.3",
+     "libcrypto.so.3",
+     "libc.so.6"
+    ],
+    "runpath": []
+   }
+  ],
+  "scanner_version": 4,
+  "layer_file_counts": [
+   2585,
+   1,
+   1,
+   20595,
+   1472,
+   1,
+   1,
+   7621,
+   36853,
+   0
+  ]
+ },
+ "scan_seconds": 287.7
+}

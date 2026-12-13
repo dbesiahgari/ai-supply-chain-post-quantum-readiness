@@ -1,0 +1,372 @@
+{
+ "images_scanned_v4": 171,
+ "sample_rows": 220,
+ "sample_scannable": 171,
+ "compressed_gb_total": 460.856,
+ "tls_stack_instances": 1166,
+ "pyca_cryptography_instances": 40,
+ "instance_status_counts": {
+  "none": 718,
+  "default-hybrid": 338,
+  "draft-hybrid": 59,
+  "compiled-in": 51
+ },
+ "instance_family_status": [
+  {
+   "family": "aws-lc",
+   "status": "compiled-in",
+   "n": 6
+  },
+  {
+   "family": "aws-lc",
+   "status": "none",
+   "n": 1
+  },
+  {
+   "family": "boringssl",
+   "status": "compiled-in",
+   "n": 33
+  },
+  {
+   "family": "boringssl",
+   "status": "draft-hybrid",
+   "n": 55
+  },
+  {
+   "family": "boringssl",
+   "status": "none",
+   "n": 20
+  },
+  {
+   "family": "gnutls",
+   "status": "compiled-in",
+   "n": 4
+  },
+  {
+   "family": "gnutls",
+   "status": "none",
+   "n": 143
+  },
+  {
+   "family": "go",
+   "status": "default-hybrid",
+   "n": 79
+  },
+  {
+   "family": "go",
+   "status": "draft-hybrid",
+   "n": 4
+  },
+  {
+   "family": "go",
+   "status": "none",
+   "n": 26
+  },
+  {
+   "family": "java",
+   "status": "none",
+   "n": 18
+  },
+  {
+   "family": "mbedtls",
+   "status": "none",
+   "n": 12
+  },
+  {
+   "family": "nss",
+   "status": "compiled-in",
+   "n": 8
+  },
+  {
+   "family": "nss",
+   "status": "none",
+   "n": 149
+  },
+  {
+   "family": "openssl",
+   "status": "default-hybrid",
+   "n": 198
+  },
+  {
+   "family": "openssl",
+   "status": "none",
+   "n": 267
+  },
+  {
+   "family": "rustls/aws-lc-rs",
+   "status": "default-hybrid",
+   "n": 61
+  },
+  {
+   "family": "rustls/ring",
+   "status": "none",
+   "n": 82
+  }
+ ],
+ "libssl_marker_mismatch_images": 0,
+ "frameA_eligible_domain": {
+  "A1_eligible": 89,
+  "A1_total": 100,
+  "A2_eligible_estimate": 525.0,
+  "A2_eligible_ci": [
+   415.6,
+   634.4
+  ],
+  "top1000_eligible_estimate": 614.0,
+  "method": "ratio estimator, Taylor linearisation, finite-population correction on A2"
+ },
+ "frameA_strata": [
+  {
+   "stratum": "A1",
+   "scanned": 89,
+   "unscannable": 11,
+   "T0": 26,
+   "T0_share": 0.29213483146067415,
+   "T0_wilson": [
+    0.2078,
+    0.3936
+   ],
+   "T1": 5,
+   "T1_share": 0.056179775280898875,
+   "T1_wilson": [
+    0.0242,
+    0.1249
+   ],
+   "T2": 44,
+   "T2_share": 0.4943820224719101,
+   "T2_wilson": [
+    0.3929,
+    0.5963
+   ],
+   "T3": 14,
+   "T3_share": 0.15730337078651685,
+   "T3_wilson": [
+    0.0961,
+    0.2469
+   ],
+   "no-tls-stack": 0,
+   "no-tls-stack_share": 0.0,
+   "no-tls-stack_wilson": [
+    0.0,
+    0.0414
+   ],
+   "system_default_hybrid_known": 80,
+   "system_default_hybrid": 34,
+   "system_default_hybrid_wilson": [
+    0.3226,
+    0.5343
+   ],
+   "python_default_hybrid_known": 55,
+   "python_default_hybrid": 22,
+   "python_default_hybrid_wilson": [
+    0.2812,
+    0.5319
+   ],
+   "mean_tls_stacks": 6.157303370786517,
+   "median_tls_stacks": 4.0,
+   "multi_family_share": 0.8764044943820225,
+   "cosign_signed": 2,
+   "private_key_header_images": 63
+  },
+  {
+   "stratum": "A2",
+   "scanned": 35,
+   "unscannable": 25,
+   "T0": 11,
+   "T0_share": 0.3142857142857143,
+   "T0_wilson": [
+    0.1855,
+    0.4798
+   ],
+   "T1": 3,
+   "T1_share": 0.08571428571428572,
+   "T1_wilson": [
+    0.0296,
+    0.2238
+   ],
+   "T2": 13,
+   "T2_share": 0.37142857142857144,
+   "T2_wilson": [
+    0.2317,
+    0.5366
+   ],
+   "T3": 8,
+   "T3_share": 0.22857142857142856,
+   "T3_wilson": [
+    0.1207,
+    0.3902
+   ],
+   "no-tls-stack": 0,
+   "no-tls-stack_share": 0.0,
+   "no-tls-stack_wilson": [
+    0.0,
+    0.0989
+   ],
+   "system_default_hybrid_known": 33,
+   "system_default_hybrid": 13,
+   "system_default_hybrid_wilson": [
+    0.2468,
+    0.5632
+   ],
+   "python_default_hybrid_known": 28,
+   "python_default_hybrid": 10,
+   "python_default_hybrid_wilson": [
+    0.2071,
+    0.5417
+   ],
+   "mean_tls_stacks": 7.0285714285714285,
+   "median_tls_stacks": 5.0,
+   "multi_family_share": 0.8,
+   "cosign_signed": 2,
+   "private_key_header_images": 25
+  }
+ ],
+ "frameA_weighted_levels": {
+  "T0": [
+   0.3111,
+   0.183,
+   0.4392
+  ],
+  "T1": [
+   0.0814,
+   0.0042,
+   0.1587
+  ],
+  "T2": [
+   0.3893,
+   0.2559,
+   0.5226
+  ],
+  "T3": [
+   0.2182,
+   0.1023,
+   0.3341
+  ],
+  "no-tls-stack": [
+   0.0,
+   0,
+   0.0
+  ]
+ },
+ "frameB_periods": [
+  {
+   "period": "2024H1",
+   "images": 7,
+   "any_default_hybrid": 0,
+   "T3": 0,
+   "T2": 0,
+   "T1": 4,
+   "T0": 3,
+   "system_default_hybrid": 0,
+   "system_known": 7,
+   "python_default_hybrid": 0,
+   "python_known": 7,
+   "mean_tls_stacks": 9.142857142857142,
+   "any_default_hybrid_wilson": [
+    0.0,
+    0.3543
+   ]
+  },
+  {
+   "period": "2024H2",
+   "images": 6,
+   "any_default_hybrid": 0,
+   "T3": 0,
+   "T2": 0,
+   "T1": 3,
+   "T0": 3,
+   "system_default_hybrid": 0,
+   "system_known": 6,
+   "python_default_hybrid": 0,
+   "python_known": 6,
+   "mean_tls_stacks": 9.0,
+   "any_default_hybrid_wilson": [
+    0.0,
+    0.3903
+   ]
+  },
+  {
+   "period": "2025H1",
+   "images": 7,
+   "any_default_hybrid": 1,
+   "T3": 0,
+   "T2": 1,
+   "T1": 3,
+   "T0": 3,
+   "system_default_hybrid": 0,
+   "system_known": 7,
+   "python_default_hybrid": 0,
+   "python_known": 5,
+   "mean_tls_stacks": 7.857142857142857,
+   "any_default_hybrid_wilson": [
+    0.0257,
+    0.5131
+   ]
+  },
+  {
+   "period": "2025H2",
+   "images": 9,
+   "any_default_hybrid": 5,
+   "T3": 0,
+   "T2": 5,
+   "T1": 2,
+   "T0": 2,
+   "system_default_hybrid": 0,
+   "system_known": 8,
+   "python_default_hybrid": 1,
+   "python_known": 7,
+   "mean_tls_stacks": 7.444444444444445,
+   "any_default_hybrid_wilson": [
+    0.2667,
+    0.8112
+   ]
+  },
+  {
+   "period": "2026H1",
+   "images": 9,
+   "any_default_hybrid": 5,
+   "T3": 0,
+   "T2": 5,
+   "T1": 2,
+   "T0": 2,
+   "system_default_hybrid": 0,
+   "system_known": 8,
+   "python_default_hybrid": 0,
+   "python_known": 7,
+   "mean_tls_stacks": 7.666666666666667,
+   "any_default_hybrid_wilson": [
+    0.2667,
+    0.8112
+   ]
+  },
+  {
+   "period": "2026H2",
+   "images": 9,
+   "any_default_hybrid": 5,
+   "T3": 1,
+   "T2": 4,
+   "T1": 2,
+   "T0": 2,
+   "system_default_hybrid": 1,
+   "system_known": 9,
+   "python_default_hybrid": 0,
+   "python_known": 7,
+   "mean_tls_stacks": 7.0,
+   "any_default_hybrid_wilson": [
+    0.2667,
+    0.8112
+   ]
+  }
+ ],
+ "private_key_headers_total": 2972,
+ "private_key_images": 121,
+ "private_key_by_class": {
+  "python-package": 1590,
+  "other": 466,
+  "node-module": 337,
+  "system-library": 132,
+  "test-or-example": 430,
+  "etc": 17
+ },
+ "cosign_signed_images": 4
+}

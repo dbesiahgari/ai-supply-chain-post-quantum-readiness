@@ -1,0 +1,62 @@
+[
+ {
+  "repository": "pytorch/pytorch",
+  "tags_listed": 196,
+  "listing_truncated": false,
+  "oldest_listed_push": "2017-08-21T11:42:52.271324Z"
+ },
+ {
+  "repository": "tensorflow/tensorflow",
+  "tags_listed": 1000,
+  "listing_truncated": true,
+  "oldest_listed_push": "2017-06-29T23:39:43.906153Z"
+ },
+ {
+  "repository": "tensorflow/serving",
+  "tags_listed": 446,
+  "listing_truncated": false,
+  "oldest_listed_push": "2018-06-28T22:11:01.328168Z"
+ },
+ {
+  "repository": "vllm/vllm-openai",
+  "tags_listed": 819,
+  "listing_truncated": false,
+  "oldest_listed_push": "2023-11-19T08:58:50.756334Z"
+ },
+ {
+  "repository": "ollama/ollama",
+  "tags_listed": 1000,
+  "listing_truncated": true,
+  "oldest_listed_push": "2025-03-03T09:57:48.178297Z"
+ },
+ {
+  "repository": "lmsysorg/sglang",
+  "tags_listed": 1000,
+  "listing_truncated": true,
+  "oldest_listed_push": "2025-12-08T02:44:15.262714Z"
+ },
+ {
+  "repository": "huggingface/transformers-pytorch-gpu",
+  "tags_listed": 76,
+  "listing_truncated": false,
+  "oldest_listed_push": "2020-03-24T20:54:19.162701Z"
+ },
+ {
+  "repository": "openvino/model_server",
+  "tags_listed": 84,
+  "listing_truncated": false,
+  "oldest_listed_push": "2020-08-10T11:06:23.295531Z"
+ },
+ {
+  "repository": "rocm/pytorch",
+  "tags_listed": 516,
+  "listing_truncated": false,
+  "oldest_listed_push": "2018-12-07T20:15:17.842459Z"
+ },
+ {
+  "repository": "nvidia/cuda",
+  "tags_listed": 1000,
+  "listing_truncated": true,
+  "oldest_listed_push": "2025-08-09T03:19:32.291069Z"
+ }
+]

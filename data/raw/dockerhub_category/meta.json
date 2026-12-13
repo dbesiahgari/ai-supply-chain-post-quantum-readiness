@@ -1,0 +1,10 @@
+{
+ "accessed_utc": "2026-12-09T08:24:48Z",
+ "total_reported": 15102,
+ "fetched": 1000,
+ "note": "search API serves only the first 1,000 results (from>=1000 returns 403)",
+ "query": {
+  "categories": "machine-learning-and-ai",
+  "sort": "pull_count"
+ }
+}

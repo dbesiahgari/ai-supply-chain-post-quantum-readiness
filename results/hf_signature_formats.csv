@@ -1,0 +1,9 @@
+format,files,repos
+der_ecdsa_signature,3,3
+dsse_envelope,275,89
+json_embedded_signature,16,4
+minisign_signify,406,9
+pgp,5099,2551
+pkcs7,1,1
+raw_signature,266,122
+sigstore_bundle,868,321

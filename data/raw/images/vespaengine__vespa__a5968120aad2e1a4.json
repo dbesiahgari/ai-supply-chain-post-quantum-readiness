@@ -1,0 +1,272 @@
+{
+ "repository": "vespaengine/vespa",
+ "tag": "latest",
+ "scanned_utc": "2026-12-09T10:39:40Z",
+ "index_digest": "sha256:f461b1e02dec5ffbd1a72ca0b508c8482e480e2e23e5e0b4f7e512d821a758bd",
+ "ratelimit_remaining_after": "73;w=3600",
+ "attestations": null,
+ "manifest_digest": "sha256:a5968120aad2e1a4ec3b92d7a027dcfded0f3d605ae9cb63ef87dc73dfc1b435",
+ "config_created": "2026-11-24T20:07:32.287264938Z",
+ "env": [
+  "PATH=/opt/vespa/bin:/opt/vespa-deps/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+ ],
+ "layers": [
+  {
+   "digest": "sha256:451a768cf333c4e3da3ffa6e95da36657d2366b9bdba86c5e2281093a0b60f2f",
+   "size": 72736325,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:8dd543a18343b2992f32936b2c5727f47042b5c2fb5bd5ac6f7e4bab06175503",
+   "size": 346900223,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:183d757919c93621c717869447551e045518e2996956c3ff3df0ad2bb80795d5",
+   "size": 815,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:43bd03df3f5c19926b74bddd660caf598e285e73622807c849d3135f48beded3",
+   "size": 1674,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:af8b0c6d6e60a14a7bc905302f74892ee36b55fccceda09bd4c95833d73e0fca",
+   "size": 397488863,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  }
+ ],
+ "compressed_bytes": 817127900,
+ "cosign_signature_tag_present": false,
+ "inventory": {
+  "library_instances": [
+   {
+    "library": "openssl",
+    "version": "3.5.9",
+    "path": "opt/vespa-deps/bin/openssl",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "go-crypto-tls",
+    "version": "go1.27.4",
+    "go_links_crypto_tls": true,
+    "path": "opt/vespa-deps/bin/vespa-otelcol",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.9",
+    "path": "opt/vespa-deps/lib64/libcrypto.so.3",
+    "path_class": "other",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "go-crypto-tls",
+    "version": "go1.27.4",
+    "go_links_crypto_tls": true,
+    "path": "opt/vespa/bin/vespa",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "go-crypto-tls",
+    "version": "go1.27.4",
+    "go_links_crypto_tls": true,
+    "path": "opt/vespa/libexec/vespa/vespa-wrapper",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "nss",
+    "version": "3.124",
+    "path": "usr/lib64/libfreeblpriv3.so",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "gnutls",
+    "version": "3.6.16",
+    "path": "usr/lib64/libgnutls.so.30.28.2",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "nss",
+    "version": "3.124",
+    "path": "usr/lib64/libnss3.so",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "nss",
+    "version": "3.124",
+    "path": "usr/lib64/libsmime3.so",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "nss",
+    "version": "3.124",
+    "path": "usr/lib64/libsoftokn3.so",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "nss",
+    "version": "3.124",
+    "path": "usr/lib64/libssl3.so",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "nss",
+    "version": "3.124",
+    "path": "usr/lib64/nss/unsupported-tools/bltest",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "nss",
+    "version": "3.124",
+    "path": "usr/lib64/nss/unsupported-tools/ecperf",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "nss",
+    "version": "3.124",
+    "path": "usr/lib64/nss/unsupported-tools/fipstest",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   }
+  ],
+  "pq_marker_files": [
+   {
+    "path": "opt/vespa-deps/lib64/libgrpc.so.56.0.0",
+    "pq_markers": [
+     "X25519MLKEM768"
+    ]
+   },
+   {
+    "path": "opt/vespa-deps/lib64/libssl.so.3",
+    "pq_markers": [
+     "Kyber_draft_hybrid",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ]
+   },
+   {
+    "path": "usr/lib64/libnssutil3.so",
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm"
+    ]
+   }
+  ],
+  "os_packages": {},
+  "python_packages": {},
+  "java": [
+   {
+    "version": "17.0.21.1",
+    "path": "usr/lib/jvm/java-17-openjdk-17.0.21.1.2-2.1.el8.x86_64/release"
+   }
+  ],
+  "os_release": {
+   "ID": "almalinux",
+   "VERSION_ID": "8.10",
+   "PRETTY_NAME": "AlmaLinux 8.10 (Cerulean Leopard)"
+  },
+  "private_key_hits": {
+   "other": 10,
+   "test-or-example": 2
+  },
+  "python_ssl_modules": [
+   {
+    "path": "usr/lib64/python3.11/lib-dynload/_ssl.cpython-311-x86_64-linux-gnu.so",
+    "needed": [
+     "libssl.so.1.1",
+     "libcrypto.so.1.1",
+     "libpthread.so.0",
+     "libc.so.6"
+    ],
+    "runpath": []
+   },
+   {
+    "path": "usr/lib64/python3.6/lib-dynload/_ssl.cpython-36m-x86_64-linux-gnu.so",
+    "needed": [
+     "libcrypto.so.1.1",
+     "libssl.so.1.1",
+     "libpython3.6m.so.1.0",
+     "libpthread.so.0",
+     "libc.so.6"
+    ],
+    "runpath": []
+   }
+  ],
+  "scanner_version": 4,
+  "layer_file_counts": [
+   5471,
+   8427,
+   1,
+   16,
+   1170
+  ]
+ },
+ "scan_seconds": 14.0
+}

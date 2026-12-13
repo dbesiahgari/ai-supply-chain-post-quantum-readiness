@@ -1,0 +1,31 @@
+id,path,media_type,key,signature_valid,subjects,subjects_matching_hub,subjects_without_hub_digest,note
+ibm-granite/granite-timeseries-flowstate-r1,model.sig,application/vnd.dev.sigstore.bundle.v0.3+json,ECPublicKey,True,5,5,0,model_signing manifest with 5 resources
+heretic-org/granite-vision-4.1-4b-heretic,model.sig,application/vnd.dev.sigstore.bundle.v0.3+json,ECPublicKey,True,30,12,12,model_signing manifest with 30 resources
+ibm-granite/granitelib-core-r1.0,requirement-check/granite-4.1-8b/lora/model.sig,application/vnd.dev.sigstore.bundle.v0.3+json,ECPublicKey,True,3,3,0,model_signing manifest with 3 resources
+kernels-community/relu,build/torch211-metal-aarch64-darwin/metadata.json.sigstore,application/vnd.dev.sigstore.bundle.v0.3+json,ECPublicKey,True,1,1,0,
+replicate/rotary,build/torch210-cxx11-cu126-aarch64-linux/metadata.json.sigstore,application/vnd.dev.sigstore.bundle.v0.3+json,ECPublicKey,True,1,1,0,
+staccs/granite-docling-v2-2b-Qwencoin,model.sig,application/vnd.dev.sigstore.bundle.v0.3+json,ECPublicKey,True,13,10,0,model_signing manifest with 13 resources
+kernels-community/relu,build/torch211-cxx11-rocm72-x86_64-linux/metadata.json.sigstore,application/vnd.dev.sigstore.bundle.v0.3+json,ECPublicKey,True,1,1,0,
+ibm-granite/granitelib-rag-r1.0,query_clarification/granite-4.1-3b/alora/model.sig,application/vnd.dev.sigstore.bundle.v0.3+json,ECPublicKey,True,3,3,0,model_signing manifest with 3 resources
+kernels-community/rotary,build/torch212-cxx11-xpu20253-x86_64-linux/metadata.json.sigstore,application/vnd.dev.sigstore.bundle.v0.3+json,ECPublicKey,True,1,1,0,
+ibm-granite/granite-4.0-350m-GGUF,granite-4.0-350m-Q5_K_S.sig,application/vnd.dev.sigstore.bundle.v0.3+json,ECPublicKey,True,1,1,0,model_signing manifest with 1 resources
+jdlovestofish/granite-4.2-8b,model.sig,application/vnd.dev.sigstore.bundle.v0.3+json,ECPublicKey,True,15,14,1,model_signing manifest with 15 resources
+rita-cohere/iolai-tiny-aya-global-greedy,signatures/tiny-aya-global.sig,application/vnd.dev.sigstore.bundle.v0.3+json,ECPublicKey,True,8,0,8,model_signing manifest with 8 resources
+ibm-granite/granite-4.0-350m-base-GGUF,granite-4.0-350m-base-Q5_K_M.sig,application/vnd.dev.sigstore.bundle.v0.3+json,ECPublicKey,True,1,1,0,model_signing manifest with 1 resources
+kernels-community/relu,build/torch210-cxx11-cu130-aarch64-linux/metadata.json.sigstore,application/vnd.dev.sigstore.bundle.v0.3+json,ECPublicKey,True,1,1,0,
+llmware/slim-granite-4.2-3b-extract,model.sig,application/vnd.dev.sigstore.bundle.v0.3+json,ECPublicKey,True,13,6,7,model_signing manifest with 13 resources
+ibm-granite/granitelib-core-r1.0,requirement-check/granite-4.1-3b/alora/model.sig,application/vnd.dev.sigstore.bundle.v0.3+json,ECPublicKey,True,3,3,0,model_signing manifest with 3 resources
+ibm-granite/granite-4.2-30b-GGUF,granite-4.2-30b-Q5_K_S.sig,application/vnd.dev.sigstore.bundle.v0.3+json,ECPublicKey,True,1,1,0,model_signing manifest with 1 resources
+ibm-granite/granite-speech-5.0-2b,model.sig,application/vnd.dev.sigstore.bundle.v0.3+json,ECPublicKey,True,21,11,1,model_signing manifest with 21 resources
+stefanberger/granite-guardian-3.2-5b-GGUF,granite-guardian-3.2-5b-Q6_K.gguf.sig,application/vnd.dev.sigstore.bundle.v0.3+json,ECPublicKey,True,1,1,0,model_signing manifest with 1 resources
+ibm-granite/granitelib-guardian-r1.0,policy-guardrails/granite-4.1-30b/alora/model.sig,application/vnd.dev.sigstore.bundle.v0.3+json,ECPublicKey,True,3,3,0,model_signing manifest with 3 resources
+Svngoku/openai-privacy-filter-endpoint,model.sig,application/vnd.dev.sigstore.bundle.v0.3+json,ECPublicKey,True,4,1,1,model_signing manifest with 4 resources
+ibm-granite/granite-4.0-h-1b-GGUF,granite-4.0-h-1b-Q4_1.sig,application/vnd.dev.sigstore.bundle.v0.3+json,ECPublicKey,True,1,1,0,model_signing manifest with 1 resources
+ibm-granite/granite-switch-4.1-30b-GGUF,granite-switch-4.1-30b-Q5_K_M.sig,application/vnd.dev.sigstore.bundle.v0.3+json,ECPublicKey,True,1,1,0,model_signing manifest with 1 resources
+ibm-granite/granite-4.0-350m-base-GGUF,granite-4.0-350m-base-Q5_1.sig,application/vnd.dev.sigstore.bundle.v0.3+json,ECPublicKey,True,1,1,0,model_signing manifest with 1 resources
+ibm-granite/granite-4.0-h-1b-GGUF,granite-4.0-h-1b-Q6_K.sig,application/vnd.dev.sigstore.bundle.v0.3+json,ECPublicKey,True,1,1,0,model_signing manifest with 1 resources
+ibm-granite/granite-4.0-h-1b-base-GGUF,granite-4.0-h-1b-base-Q6_K.sig,application/vnd.dev.sigstore.bundle.v0.3+json,ECPublicKey,True,1,1,0,model_signing manifest with 1 resources
+ibm-granite/granite-4.0-h-1b-base-GGUF,granite-4.0-h-1b-base-Q4_K_M.sig,application/vnd.dev.sigstore.bundle.v0.3+json,ECPublicKey,True,1,1,0,model_signing manifest with 1 resources
+ibm-granite/granite-4.0-1b-GGUF,granite-4.0-1b-Q4_K_S.sig,application/vnd.dev.sigstore.bundle.v0.3+json,ECPublicKey,True,1,1,0,model_signing manifest with 1 resources
+replicate/relu,build/torch211-cxx11-cu130-x86_64-linux/metadata.json.sigstore,application/vnd.dev.sigstore.bundle.v0.3+json,ECPublicKey,True,1,1,0,
+kernels-community/flash-attn2,build/torch212-cxx11-cu126-aarch64-linux/metadata.json.sigstore,application/vnd.dev.sigstore.bundle.v0.3+json,ECPublicKey,True,1,1,0,

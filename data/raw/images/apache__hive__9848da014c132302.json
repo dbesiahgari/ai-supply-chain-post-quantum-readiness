@@ -1,0 +1,163 @@
+{
+ "repository": "apache/hive",
+ "tag": "standalone-metastore-nightly",
+ "scanned_utc": "2026-12-09T10:46:16Z",
+ "index_digest": "sha256:2acefdc4c27c0db0043e7866e94ab2f7e1d5de468a3d5033e6b40cd365a83349",
+ "ratelimit_remaining_after": null,
+ "attestations": null,
+ "manifest_digest": "sha256:9848da014c13230212008f7cc878892379ce6e4b89ca97b3264b07765a23aa58",
+ "config_created": "2026-12-09T03:54:50.15407687Z",
+ "env": [
+  "PATH=/opt/hive/bin:/opt/hadoop/bin:/opt/java/openjdk/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+  "JAVA_VERSION=jdk-21.0.3+9"
+ ],
+ "layers": [
+  {
+   "digest": "sha256:e394ea8406c7ed85ddc862f882ec77dcfd3863de3cb90fd8006238d521d22d44",
+   "size": 38852317,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:4e6375c986c88b85d8725ab13e1c29fc69490232914f075cade4cdbf691b5348",
+   "size": 27134546,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:85799ea49230fe404b20a61744768a124a6c6570a4f6084ee3844f237686db37",
+   "size": 53466278,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:2010f9153399b28a00ca532c3a5b4f26cf335d934fe83838a7671aca2b9aff7d",
+   "size": 128,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:5e31fcd6267dcd801cc58bc9e2a87f758ca2d63618f8e14bc6139eb8f7787c73",
+   "size": 711,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:d91192e22d2f72183de0b0a2efcfb143afac7301e8587c51cd6e74bd252e64da",
+   "size": 63079089,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:9d41d623eec80747ff3d5840381bc9bf959c00b7a3f9a8124f1e722d23fff8c0",
+   "size": 102546194,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:5b12fa04d5fcfb549980cef92c40b8a0a307f985ec5313e334bdbef912bd008e",
+   "size": 226686609,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:34632e571ff68a9b76af320c2870ce2644d326e484a743e842629e1e529eb6d6",
+   "size": 1413,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:96596437a5d890e08165867841f4b191867ca27beca215f14a0d8f040615570d",
+   "size": 1353,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:e09e4231395b7606d7b711e3536bfbfc83e3c03fb43f06236a757192bd2fea81",
+   "size": 1514,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+   "size": 32,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  }
+ ],
+ "compressed_bytes": 511770184,
+ "cosign_signature_tag_present": false,
+ "inventory": {
+  "library_instances": [
+   {
+    "library": "openssl",
+    "version": "3.5.9",
+    "path": "usr/bin/openssl",
+    "path_class": "system-binary",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.9",
+    "path": "usr/lib64/libcrypto.so.3.5.9",
+    "path_class": "system-library",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "gnutls",
+    "version": "3.8.10",
+    "path": "usr/lib64/libgnutls.so.30.40.4",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   }
+  ],
+  "pq_marker_files": [
+   {
+    "path": "usr/lib64/libssl.so.3.5.9",
+    "pq_markers": [
+     "Kyber_draft_hybrid",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ]
+   }
+  ],
+  "os_packages": {},
+  "python_packages": {},
+  "java": [
+   {
+    "version": "21.0.3",
+    "path": "opt/java/openjdk/release"
+   }
+  ],
+  "os_release": {
+   "ID": "rhel",
+   "VERSION_ID": "9.9",
+   "PRETTY_NAME": "Red Hat Enterprise Linux 9.9 (Plow)"
+  },
+  "private_key_hits": {
+   "other": 1
+  },
+  "python_ssl_modules": [],
+  "scanner_version": 4,
+  "layer_file_counts": [
+   1100,
+   1792,
+   111,
+   0,
+   1,
+   3593,
+   401,
+   1471,
+   1,
+   3,
+   1,
+   0
+  ]
+ },
+ "scan_seconds": 6.4
+}

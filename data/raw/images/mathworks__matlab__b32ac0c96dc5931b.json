@@ -1,0 +1,587 @@
+{
+ "repository": "mathworks/matlab",
+ "tag": "latest",
+ "scanned_utc": "2026-12-09T10:49:11Z",
+ "index_digest": "sha256:b32ac0c96dc5931b39d46f4a0480d823b577e8acfaf53c08f83e199ab0c7bbdc",
+ "ratelimit_remaining_after": null,
+ "attestations": null,
+ "manifest_digest": "sha256:b32ac0c96dc5931b39d46f4a0480d823b577e8acfaf53c08f83e199ab0c7bbdc",
+ "config_created": "2026-12-07T02:06:54.515751154Z",
+ "env": [
+  "PATH=/home/matlab/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+ ],
+ "layers": [
+  {
+   "digest": "sha256:517b871c26eac1b24d47992388bcc20e2afba3643a89e8c4a3921bfa5e1d1d28",
+   "size": 42166579,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:96aae9022e0e1b310a415e7c2ff1b435d853e8eabb2711cc70f4ad4010cc81b7",
+   "size": 389,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:67b2ccd9d0c5a637a448effacc004f38ecbd55d23899c77f6953905937de2f35",
+   "size": 519,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:c1f3ddbb663578642c6b7c13144d9cd2fd4dfe9e0ffb8d3ab28a00b116c77470",
+   "size": 223429208,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:14087d8ab8386b22668ee6658a9fbdc4aa1fbad9edcdc0f3008197aa85be3d34",
+   "size": 255257035,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:7b3a6dfd610a47616073463d8de58e296f0d282ee0f3d5e6b5529ea17526ac21",
+   "size": 167,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:07499e47cb9246965b3eba1714618aed1e86dc470875f469c2997b285b1f3b9c",
+   "size": 2041362,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:ef90374b833688cab4b07373e366047885355f37c1147029b6a489d5ee6d3f61",
+   "size": 387,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:d9f8c82b024be4da97e8442440fb454a60def449987deceff613edcd02993ed8",
+   "size": 2547,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:c24b440ea7c24345aed0362de9882fdc9c8767cfc9033aea3db330a8ff865e41",
+   "size": 978,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:7ee87ac8eed6b92850f3e26563255ff544558191bbe0e85151124ea564b26706",
+   "size": 3873,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:a557164177f66f4d5408a23d49a4ac08b2ef1403650ee79be961f24f6aac99b3",
+   "size": 546,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:45e8cd8f5f3317dec0edbf2a95d92029fb993dfe0ad76727450953ac95d6b384",
+   "size": 703,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:f85123a55887b214b39036eef188ce40f31c627559e27473782ab42108af451b",
+   "size": 739,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:6a7b0066d85c56583e450deaa8fe9fbd47872a859ed1ce39ac9781076ac45a5e",
+   "size": 879,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:8e053b7f38ea47613d6c21baff8c6b4122385b8966c40ef68ae13397ddd4299b",
+   "size": 1491,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:feec3b11d898f7d2975853eaa934620ccdb188454d29e4f467a828168532e7a2",
+   "size": 3740,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+   "size": 32,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:1e468d1a62ad5c9fe75ba114b17c2697fa64bf77519bb2b193e7ac4a58463a4e",
+   "size": 1874638163,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:247554854496e1d09538c757e45862800ba98c1ab8154f5d0af261e205179404",
+   "size": 429080818,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:5800108193781c31a7d63c801a6c4ab7fb5d8207502c6eb37c6a831fbb671f50",
+   "size": 1410156,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:38d064b0010d76a7d345f778ce35bae10509b6c972631ad50003eccd44dec85c",
+   "size": 38379078,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:2caf00e5bf353564cd527af1181f7742bfa2f5b47c8e123bf32c678c447784f5",
+   "size": 633,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:56ec1ccbd2d2bb26a45fc20ecbe4a2ff95a1338cc4c927e7ea13d580cabe6dd1",
+   "size": 418,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:6ffe2742c5733daaaf30d2fc54c304e97eb762fb2c2540a172307a40bec0f142",
+   "size": 909704,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:ca47a9f64ed85b844ea6a95078bb1fdd0f66367a1689223719a5cafc01385e0f",
+   "size": 451,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:5bc327d6c3ef9ace5031006e992024732f0c267646a81730006abe749b09fbe5",
+   "size": 294,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:5c0cfdc36a1090c35d6b1a75ff46dbe0d63de43955d4870f3177f470cee24bb1",
+   "size": 190,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:cfa2734a4615245ff0832e911f662180f17bc6ed5ea7b200fccf2c99f30b2984",
+   "size": 2320922,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:9bf12e086f37d2bbcd0f6085de096f9d619d98d055e611156ecdee82ac5c4ffb",
+   "size": 364,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:8df484b9591893a01422648a0038cc96877c15bda1335588c070bc2dd5b4e9ed",
+   "size": 229,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+   "size": 32,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  }
+ ],
+ "compressed_bytes": 2869652626,
+ "cosign_signature_tag_present": false,
+ "inventory": {
+  "library_instances": [
+   {
+    "library": "openssl",
+    "version": "4.1.1",
+    "path": "home/matlab/.local/share/pipx/venvs/matlab-proxy/lib/python3.14/site-packages/cryptography/hazmat/bindings/_rust.abi3.so",
+    "path_class": "python-package",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "openssl": [
+      "0.10.82"
+     ],
+     "openssl-sys": [
+      "0.9.118"
+     ]
+    }
+   },
+   {
+    "library": "rust-openssl",
+    "version": "0.10.82",
+    "path": "home/matlab/.local/share/pipx/venvs/matlab-proxy/lib/python3.14/site-packages/cryptography/hazmat/bindings/_rust.abi3.so",
+    "path_class": "python-package",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "openssl": [
+      "0.10.82"
+     ],
+     "openssl-sys": [
+      "0.9.118"
+     ]
+    }
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.7",
+    "path": "opt/MathWorks/ServiceHost/v2026.12.0.2/bin/glnxa64/libcrypto-mw.so.3",
+    "path_class": "other",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "go-crypto-tls",
+    "version": "go1.26.6",
+    "go_links_crypto_tls": true,
+    "path": "opt/MathWorks/ServiceHost/v2026.12.0.2/bin/glnxa64/mwailocal",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "go-crypto-tls",
+    "version": "go1.27.2",
+    "go_links_crypto_tls": true,
+    "path": "opt/MathWorks/ServiceHost/v2026.12.0.2/bin/glnxa64/pscopilotlocal",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "go-crypto-tls",
+    "version": "go1.26.6",
+    "go_links_crypto_tls": true,
+    "path": "opt/MathWorks/ServiceHost/v2026.12.0.2/bin/glnxa64/search_server",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "go-crypto-tls",
+    "version": "go1.27.2",
+    "go_links_crypto_tls": true,
+    "path": "opt/MathWorks/ServiceHost/v2026.12.0.2/bin/glnxa64/slcopilotlocal",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.4.0",
+    "path": "opt/matlab/R2026b/bin/glnxa64/libAHCommon.so.2.7",
+    "path_class": "other",
+    "implementation_marker": true,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.8",
+    "path": "opt/matlab/R2026b/bin/glnxa64/libcrypto-mw.so.3",
+    "path_class": "other",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.0.18",
+    "path": "opt/matlab/R2026b/bin/glnxa64/libs2n.so.1.0.0",
+    "path_class": "other",
+    "implementation_marker": true,
+    "pq_markers": [
+     "Kyber_draft_hybrid",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.4",
+    "path": "opt/matlab/R2026b/bin/glnxa64/libserf-1.so.1.3.0",
+    "path_class": "other",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "go-crypto-tls",
+    "version": "go1.27.2",
+    "go_links_crypto_tls": true,
+    "path": "opt/matlab/R2026b/bin/glnxa64/mwdocsearch",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.5",
+    "path": "usr/bin/openssl",
+    "path_class": "system-binary",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "go-crypto-tls",
+    "version": "go1.27.3",
+    "go_links_crypto_tls": true,
+    "path": "usr/bin/pebble",
+    "path_class": "system-binary",
+    "implementation_marker": false,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.5",
+    "path": "usr/lib/x86_64-linux-gnu/libcrypto.so.3",
+    "path_class": "system-library",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "gnutls",
+    "version": "3.8.12",
+    "path": "usr/lib/x86_64-linux-gnu/libgnutls.so.30.41.1",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "nss",
+    "version": "3.120",
+    "path": "usr/lib/x86_64-linux-gnu/libnss3.so",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   }
+  ],
+  "pq_marker_files": [
+   {
+    "path": "opt/MathWorks/ServiceHost/v2026.12.0.2/bin/glnxa64/libcef.so",
+    "pq_markers": [
+     "Kyber_draft_hybrid",
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "X25519MLKEM768"
+    ]
+   },
+   {
+    "path": "opt/MathWorks/ServiceHost/v2026.12.0.2/bin/glnxa64/libssl-mw.so.3",
+    "pq_markers": [
+     "Kyber_draft_hybrid",
+     "MLKEM_standalone_group",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ]
+   },
+   {
+    "path": "opt/MathWorks/ServiceHost/v2026.12.0.2/bin/glnxa64/libxmlsec1-openssl.so.1.3.5",
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ]
+   },
+   {
+    "path": "opt/matlab/R2026b/bin/glnxa64/libcef.so",
+    "pq_markers": [
+     "Kyber_draft_hybrid",
+     "MLKEM_standalone_group",
+     "X25519MLKEM768"
+    ]
+   },
+   {
+    "path": "opt/matlab/R2026b/bin/glnxa64/libssl-mw.so.3",
+    "pq_markers": [
+     "Kyber_draft_hybrid",
+     "MLKEM_standalone_group",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ]
+   },
+   {
+    "path": "usr/lib/x86_64-linux-gnu/libnssutil3.so",
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm"
+    ]
+   },
+   {
+    "path": "usr/lib/x86_64-linux-gnu/libssl.so.3",
+    "pq_markers": [
+     "Kyber_draft_hybrid",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ]
+   }
+  ],
+  "os_packages": {
+   "deb:ca-certificates": "20261130ubuntu0.26.04.1",
+   "deb:libgcrypt20": "1.12.0-2ubuntu1.1",
+   "deb:libgnutls30t64": "3.8.12-2ubuntu1.1",
+   "deb:libnss3": "2:3.120-1ubuntu2.2",
+   "deb:libssl3t64": "3.5.5-1ubuntu3.7",
+   "deb:openssl": "3.5.5-1ubuntu3.7"
+  },
+  "python_packages": {
+   "aiohttp": [
+    "3.14.5"
+   ],
+   "certifi": [
+    "2026.11.20"
+   ],
+   "cryptography": [
+    "51.0.1"
+   ],
+   "requests": [
+    "2.34.2"
+   ],
+   "urllib3": [
+    "2.6.3",
+    "2.8.0"
+   ]
+  },
+  "java": [],
+  "os_release": {
+   "PRETTY_NAME": "Ubuntu 26.04.1 LTS",
+   "VERSION_ID": "26.04",
+   "ID": "ubuntu"
+  },
+  "private_key_hits": {
+   "python-package": 2,
+   "test-or-example": 1
+  },
+  "python_ssl_modules": [
+   {
+    "path": "usr/lib/python3.14/lib-dynload/_ssl.cpython-314-x86_64-linux-gnu.so",
+    "needed": [
+     "libssl.so.3",
+     "libcrypto.so.3",
+     "libc.so.6"
+    ],
+    "runpath": []
+   }
+  ],
+  "scanner_version": 4,
+  "layer_file_counts": [
+   5491,
+   1,
+   1,
+   7198,
+   12634,
+   0,
+   91,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   4,
+   16,
+   0,
+   126198,
+   14824,
+   230,
+   3212,
+   1,
+   1,
+   7,
+   1,
+   1,
+   1,
+   243,
+   1,
+   1,
+   0
+  ]
+ },
+ "scan_seconds": 73.1
+}

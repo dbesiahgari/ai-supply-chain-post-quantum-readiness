@@ -1,0 +1,421 @@
+{
+ "repository": "langfuse/langfuse-worker",
+ "tag": "latest",
+ "scanned_utc": "2026-12-09T10:40:40Z",
+ "index_digest": "sha256:9ef1e278d51ba2d348fea78965cb8bd7d13c078bff63026a2fe4a2644acd2dc1",
+ "ratelimit_remaining_after": "72;w=3600",
+ "attestations": null,
+ "manifest_digest": "sha256:1214514fd40020dbf787bd270fdaace577aeef3a7c2bc0fd06ec9741b0dd152b",
+ "config_created": "2026-12-08T16:10:07.747189766Z",
+ "env": [
+  "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+ ],
+ "layers": [
+  {
+   "digest": "sha256:ace4c2dcc01897ea23810687904aa3218daacfadb99a9b61398d5afef2d2b7fd",
+   "size": 7263029,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:11a2182f1fe82934998528a26d000111b177ef290e716611c7dcd26eae3ddef0",
+   "size": 1806667,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:84cf3d0438e2c425aae19198c22a3088447e7715f2249f0b1836b8a583b4c1cb",
+   "size": 63568607,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+   "size": 32,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:c03593c01ed7583f950d54d353ef4cf096d510320e96f38d93c7b3d73d08e879",
+   "size": 93,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:a8a9755c9697ef99638de5c5498e63b0e8bc93771f2595cf07b6858b4319649f",
+   "size": 111275242,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:b1990fc93578bd4226646b4bd388a74f48ed130e8b7d14bd58b2c05635fece7d",
+   "size": 12856,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:97eee29e608236dfb149cbcd3fa97a94e70279e1950cd7135a303bb52e9098e9",
+   "size": 1251,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  }
+ ],
+ "compressed_bytes": 183927777,
+ "cosign_signature_tag_present": false,
+ "inventory": {
+  "library_instances": [
+   {
+    "library": "rust-rustls",
+    "version": "0.23.43",
+    "path": "app/worker/node_modules/.pnpm/@datadog+libdatadog-extras@0.21.0/node_modules/@datadog/libdatadog-extras/prebuilds/linuxglibc-arm64/crashtracker-receiver",
+    "path_class": "node-module",
+    "implementation_marker": false,
+    "pq_markers": [
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "tokio-rustls": [
+      "0.26.4"
+     ],
+     "hyper-rustls": [
+      "0.27.9"
+     ],
+     "ring": [
+      "0.17.14"
+     ],
+     "rustls": [
+      "0.23.43"
+     ]
+    }
+   },
+   {
+    "library": "rust-ring",
+    "version": "0.17.14",
+    "path": "app/worker/node_modules/.pnpm/@datadog+libdatadog-extras@0.21.0/node_modules/@datadog/libdatadog-extras/prebuilds/linuxglibc-arm64/crashtracker-receiver",
+    "path_class": "node-module",
+    "implementation_marker": false,
+    "pq_markers": [
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "tokio-rustls": [
+      "0.26.4"
+     ],
+     "hyper-rustls": [
+      "0.27.9"
+     ],
+     "ring": [
+      "0.17.14"
+     ],
+     "rustls": [
+      "0.23.43"
+     ]
+    }
+   },
+   {
+    "library": "rust-rustls",
+    "version": "0.23.43",
+    "path": "app/worker/node_modules/.pnpm/@datadog+libdatadog-extras@0.21.0/node_modules/@datadog/libdatadog-extras/prebuilds/linuxglibc-x64/crashtracker-receiver",
+    "path_class": "node-module",
+    "implementation_marker": false,
+    "pq_markers": [
+     "MLKEM_standalone_group",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "ring": [
+      "0.17.14"
+     ],
+     "rustls": [
+      "0.23.43"
+     ],
+     "tokio-rustls": [
+      "0.26.4"
+     ],
+     "hyper-rustls": [
+      "0.27.9"
+     ]
+    }
+   },
+   {
+    "library": "rust-ring",
+    "version": "0.17.14",
+    "path": "app/worker/node_modules/.pnpm/@datadog+libdatadog-extras@0.21.0/node_modules/@datadog/libdatadog-extras/prebuilds/linuxglibc-x64/crashtracker-receiver",
+    "path_class": "node-module",
+    "implementation_marker": false,
+    "pq_markers": [
+     "MLKEM_standalone_group",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "ring": [
+      "0.17.14"
+     ],
+     "rustls": [
+      "0.23.43"
+     ],
+     "tokio-rustls": [
+      "0.26.4"
+     ],
+     "hyper-rustls": [
+      "0.27.9"
+     ]
+    }
+   },
+   {
+    "library": "rust-rustls",
+    "version": "0.23.43",
+    "path": "app/worker/node_modules/.pnpm/@datadog+libdatadog-extras@0.21.0/node_modules/@datadog/libdatadog-extras/prebuilds/linuxmusl-arm64/crashtracker-receiver",
+    "path_class": "node-module",
+    "implementation_marker": false,
+    "pq_markers": [
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "tokio-rustls": [
+      "0.26.4"
+     ],
+     "hyper-rustls": [
+      "0.27.9"
+     ],
+     "ring": [
+      "0.17.14"
+     ],
+     "rustls": [
+      "0.23.43"
+     ]
+    }
+   },
+   {
+    "library": "rust-ring",
+    "version": "0.17.14",
+    "path": "app/worker/node_modules/.pnpm/@datadog+libdatadog-extras@0.21.0/node_modules/@datadog/libdatadog-extras/prebuilds/linuxmusl-arm64/crashtracker-receiver",
+    "path_class": "node-module",
+    "implementation_marker": false,
+    "pq_markers": [
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "tokio-rustls": [
+      "0.26.4"
+     ],
+     "hyper-rustls": [
+      "0.27.9"
+     ],
+     "ring": [
+      "0.17.14"
+     ],
+     "rustls": [
+      "0.23.43"
+     ]
+    }
+   },
+   {
+    "library": "rust-rustls",
+    "version": "0.23.43",
+    "path": "app/worker/node_modules/.pnpm/@datadog+libdatadog-extras@0.21.0/node_modules/@datadog/libdatadog-extras/prebuilds/linuxmusl-x64/crashtracker-receiver",
+    "path_class": "node-module",
+    "implementation_marker": false,
+    "pq_markers": [
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "tokio-rustls": [
+      "0.26.4"
+     ],
+     "hyper-rustls": [
+      "0.27.9"
+     ],
+     "ring": [
+      "0.17.14"
+     ],
+     "rustls": [
+      "0.23.43"
+     ]
+    }
+   },
+   {
+    "library": "rust-ring",
+    "version": "0.17.14",
+    "path": "app/worker/node_modules/.pnpm/@datadog+libdatadog-extras@0.21.0/node_modules/@datadog/libdatadog-extras/prebuilds/linuxmusl-x64/crashtracker-receiver",
+    "path_class": "node-module",
+    "implementation_marker": false,
+    "pq_markers": [
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "tokio-rustls": [
+      "0.26.4"
+     ],
+     "hyper-rustls": [
+      "0.27.9"
+     ],
+     "ring": [
+      "0.17.14"
+     ],
+     "rustls": [
+      "0.23.43"
+     ]
+    }
+   },
+   {
+    "library": "rust-rustls",
+    "version": "0.23.34",
+    "path": "app/worker/node_modules/.pnpm/@prisma+client@6.19.3_@typescript+typescript6@6.0.2/node_modules/.prisma/client/libquery_engine-rhel-openssl-3.0.x.so.node",
+    "path_class": "node-module",
+    "implementation_marker": false,
+    "pq_markers": [
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "tokio-rustls": [
+      "0.26.4"
+     ],
+     "rustls": [
+      "0.23.34"
+     ],
+     "native-tls": [
+      "0.2.14"
+     ],
+     "openssl": [
+      "0.10.74"
+     ],
+     "openssl-sys": [
+      "0.9.110"
+     ],
+     "ring": [
+      "0.17.7"
+     ]
+    }
+   },
+   {
+    "library": "rust-ring",
+    "version": "0.17.7",
+    "path": "app/worker/node_modules/.pnpm/@prisma+client@6.19.3_@typescript+typescript6@6.0.2/node_modules/.prisma/client/libquery_engine-rhel-openssl-3.0.x.so.node",
+    "path_class": "node-module",
+    "implementation_marker": false,
+    "pq_markers": [
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "tokio-rustls": [
+      "0.26.4"
+     ],
+     "rustls": [
+      "0.23.34"
+     ],
+     "native-tls": [
+      "0.2.14"
+     ],
+     "openssl": [
+      "0.10.74"
+     ],
+     "openssl-sys": [
+      "0.9.110"
+     ],
+     "ring": [
+      "0.17.7"
+     ]
+    }
+   },
+   {
+    "library": "rust-openssl",
+    "version": "0.10.74",
+    "path": "app/worker/node_modules/.pnpm/@prisma+client@6.19.3_@typescript+typescript6@6.0.2/node_modules/.prisma/client/libquery_engine-rhel-openssl-3.0.x.so.node",
+    "path_class": "node-module",
+    "implementation_marker": false,
+    "pq_markers": [
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "tokio-rustls": [
+      "0.26.4"
+     ],
+     "rustls": [
+      "0.23.34"
+     ],
+     "native-tls": [
+      "0.2.14"
+     ],
+     "openssl": [
+      "0.10.74"
+     ],
+     "openssl-sys": [
+      "0.9.110"
+     ],
+     "ring": [
+      "0.17.7"
+     ]
+    }
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.9",
+    "path": "usr/lib64/libcrypto.so.3.5.9",
+    "path_class": "system-library",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "gnutls",
+    "version": "3.8.10",
+    "path": "usr/lib64/libgnutls.so.30.40.4",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "mbedtls",
+    "version": "4.0.0",
+    "path": "usr/lib64/libnode.so.147",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "SLH-DSA_algorithm"
+    ],
+    "rust_crates": {}
+   }
+  ],
+  "pq_marker_files": [
+   {
+    "path": "usr/lib64/libssl.so.3.5.9",
+    "pq_markers": [
+     "Kyber_draft_hybrid",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ]
+   }
+  ],
+  "os_packages": {},
+  "python_packages": {},
+  "java": [],
+  "os_release": {
+   "ID": "rhel",
+   "VERSION_ID": "9.9",
+   "PRETTY_NAME": "Red Hat Enterprise Linux 9.9 (Plow)"
+  },
+  "private_key_hits": {
+   "node-module": 77
+  },
+  "python_ssl_modules": [],
+  "scanner_version": 4,
+  "layer_file_counts": [
+   432,
+   258,
+   1372,
+   0,
+   0,
+   28487,
+   1,
+   1
+  ]
+ },
+ "scan_seconds": 10.1
+}

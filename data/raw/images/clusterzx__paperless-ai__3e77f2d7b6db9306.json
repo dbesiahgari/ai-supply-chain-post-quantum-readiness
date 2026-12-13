@@ -1,0 +1,122 @@
+{
+ "repository": "clusterzx/paperless-ai",
+ "tag": "latest",
+ "scanned_utc": "2026-12-09T10:42:05Z",
+ "index_digest": "sha256:6ed5315cc8a5cbd9a7c71ce8d5ff1387e7bd2f3a04bd0cc9285743d91fb4b87d",
+ "ratelimit_remaining_after": "86;w=3600",
+ "attestations": null,
+ "manifest_digest": "sha256:3e77f2d7b6db9306a2e8c9a9cefa6552b109767cb35290369f5b05d9869d0728",
+ "config_created": "2026-12-06T16:49:46.878893592Z",
+ "env": [
+  "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+  "NODE_VERSION=22.23.5"
+ ],
+ "layers": [
+  {
+   "digest": "sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4",
+   "size": 28247960,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:a91b0b7a87666b52e2c664aeb242d0c929b898fe8c4bc5ee8493095c175dd00a",
+   "size": 3305,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:39c6e77e2b8aaac8c41e361d47146661fa582ed40100519f225c9ad04fe27c79",
+   "size": 49903742,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:f1ba352bd2d94c2e4431afde1b4b13e4769ae9d655d8008a076f5098a62a08e1",
+   "size": 1713023,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:6ab344e3c84533fcae757b7e9524cd91782fb54b556b1c646fbed525c778fb21",
+   "size": 445,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:b94bc42da045c69e1e0d460866c3d97b187d67439e61eafd657b4e07b3e02a30",
+   "size": 90,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:1dafabf04e24474c99fdd31723bc5fcf53ebc0a21ad7950e088564c77fff6cc9",
+   "size": 1514,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:358bf1d0d961235789ef0944fa9d9d8dab56ffe83f98e283b6f06734a9f3d1cc",
+   "size": 52882982,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:bd9d9710bfbd334fc3a114b8f64cf23069136204a14ee528b27f02757806b9ea",
+   "size": 1480744,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  }
+ ],
+ "compressed_bytes": 134233805,
+ "cosign_signature_tag_present": false,
+ "inventory": {
+  "library_instances": [
+   {
+    "library": "gnutls",
+    "version": "3.7.9",
+    "path": "usr/lib/x86_64-linux-gnu/libgnutls.so.30.34.3",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.9",
+    "path": "usr/local/bin/node",
+    "path_class": "system-binary",
+    "implementation_marker": true,
+    "pq_markers": [
+     "Kyber_draft_hybrid",
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   }
+  ],
+  "pq_marker_files": [],
+  "os_packages": {
+   "deb:libgcrypt20": "1.10.1-3+deb12u1",
+   "deb:libgnutls30": "3.7.9-2+deb12u7"
+  },
+  "python_packages": {},
+  "java": [],
+  "os_release": {
+   "PRETTY_NAME": "Debian GNU/Linux 12 (bookworm)",
+   "VERSION_ID": "12",
+   "ID": "debian"
+  },
+  "private_key_hits": {
+   "node-module": 9
+  },
+  "python_ssl_modules": [],
+  "scanner_version": 4,
+  "layer_file_counts": [
+   3263,
+   15,
+   2500,
+   28,
+   1,
+   0,
+   1,
+   13753,
+   464
+  ]
+ },
+ "scan_seconds": 6.1
+}

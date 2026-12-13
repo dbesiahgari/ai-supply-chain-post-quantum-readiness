@@ -1,0 +1,697 @@
+{
+ "repository": "lmsysorg/sglang",
+ "tag": "v0.5.13-cann9.0.0-a3",
+ "scanned_utc": "2026-12-09T11:57:23Z",
+ "index_digest": "sha256:04bdc7f8d58156fcd9dcbd80d0b65525738603e3efc22cf1abd711a97dbbc86f",
+ "ratelimit_remaining_after": null,
+ "attestations": null,
+ "manifest_digest": "sha256:b43a5a13c3dd8d0a8e46cc8f5f4dc6c03d5b7dea79d7cd1c2815e4c82c240fbd",
+ "config_created": "2026-06-11T08:46:50.248542508Z",
+ "env": [
+  "PATH=/usr/local/Ascend/nnal/atb/latest/atb/cxx_abi_1/bin:/usr/local/Ascend/ascend-toolkit/latest/bin:/usr/local/Ascend/ascend-toolkit/latest/compiler/ccec_compiler/bin:/usr/local/Ascend/ascend-toolkit/latest/tools/ccec_compiler/bin:/usr/local/Ascend/cann-9.0.0/tools/show_kernel_debug_data:/usr/local/Ascend/cann-9.0.0/tools/msobjdump:/usr/local/Ascend/cann-9.0.0/bin:/usr/local/Ascend/cann-9.0.0/tools/ccec_compiler/bin:/usr/local/Ascend/cann-9.0.0/tools/profiler/bin:/usr/local/Ascend/cann-9.0.0/tools/ascend_system_advisor/asys:/usr/local/python3.11.15/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+ ],
+ "layers": [
+  {
+   "digest": "sha256:f63eb04151bcac21ad049f8d781b97b219aba392c5457907f8f3e88e43eb48ec",
+   "size": 29736498,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:ca11a70fe2eecd8321cbef56d29fdb2067797b0de50d2bf3a7b56796164cc141",
+   "size": 151292616,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:5debb165e80c59d15c7e4a3c1aa7d9e1f9640771d2f399624869bb5c2146f6f0",
+   "size": 181977605,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:a0b8860bc247953945d5e95197583c0889b580bc4d26753d7e36d5dd59c733c2",
+   "size": 4095532048,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:5687a51c248ccb77a757a2c4a978cfccca8f6362879a593731a9563a93e2f5f9",
+   "size": 216,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:6835ef365b5a40965853937c684c985071f528ef820d766d765d3050d101c11e",
+   "size": 1896,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:a4dce86813aff6c929cd7e28dc57b93f91e29b4c6f795497a826e8897850e1a4",
+   "size": 285,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:41b8ff8d460b4e3ed1341381434bc18e8549e3595892c0cae347d82e6623ed7b",
+   "size": 99,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:6c46ec0a8da045c0827f603fb7fe3fbc903f7ae2da52d3ec3bf2e06e1a986d73",
+   "size": 216,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+   "size": 32,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:bd6fdf683e24eb11846da6bf191dd224e3f62880a60742d46ef4424020ae89e9",
+   "size": 289335662,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:016b3af5ae8411c894019796304061c288ec24f7652bc0c2c604ee7879086416",
+   "size": 3191990,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+   "size": 32,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:9293feb21ced5401b57010650fc42e9fc4a40853a633a2e84b75868bb0a01e08",
+   "size": 38874105,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:a3574e8b029bca7d327634b3dff32051cc5e3f9695899e9cd2ad4f55c432e63b",
+   "size": 259956785,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:626bdc2d39375ed5a48a143ead63a93b992895a36d9b556b460bff2f43a07c86",
+   "size": 383616869,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:e36b202222e107c2e5353aef39126938a8e5857b32441d75cb16c774979bc0af",
+   "size": 637475859,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  },
+  {
+   "digest": "sha256:01de0899f02184c7587f0c80aaf0ec541a64d4b962358266e1398ad2c84f1d4f",
+   "size": 3709359,
+   "media_type": "application/vnd.docker.image.rootfs.diff.tar.gzip"
+  }
+ ],
+ "compressed_bytes": 6074702172,
+ "cosign_signature_tag_present": false,
+ "inventory": {
+  "library_instances": [
+   {
+    "library": "openssl",
+    "version": "3.0.2",
+    "path": "usr/bin/openssl",
+    "path_class": "system-binary",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.0.2",
+    "path": "usr/lib/x86_64-linux-gnu/libcrypto.so.3",
+    "path_class": "system-library",
+    "implementation_marker": true,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "gnutls",
+    "version": "3.7.3",
+    "path": "usr/lib/x86_64-linux-gnu/libgnutls.so.30.31.0",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.0.2",
+    "path": "usr/lib/x86_64-linux-gnu/libssh.so.4.8.7",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.0.9",
+    "path": "usr/local/Ascend/cann-9.0.0/x86_64-linux/lib64/libtls_adp.so",
+    "path_class": "other",
+    "implementation_marker": false,
+    "pq_markers": [
+     "ML-KEM_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "gnutls",
+    "version": "3.8.13",
+    "path": "usr/local/python3.11.15/lib/python3.11/site-packages/av.libs/libgnutls-71454fd1.so.30.42.0",
+    "path_class": "python-package",
+    "implementation_marker": false,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "boringssl",
+    "version": null,
+    "path": "usr/local/python3.11.15/lib/python3.11/site-packages/grpc/_cython/cygrpc.cpython-311-x86_64-linux-gnu.so",
+    "path_class": "python-package",
+    "implementation_marker": true,
+    "pq_markers": [
+     "Kyber_draft_hybrid",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.4.0",
+    "path": "usr/local/python3.11.15/lib/python3.11/site-packages/hf_transfer/hf_transfer.abi3.so",
+    "path_class": "python-package",
+    "implementation_marker": true,
+    "pq_markers": [],
+    "rust_crates": {
+     "openssl": [
+      "0.10.68"
+     ],
+     "native-tls": [
+      "0.2.12"
+     ],
+     "openssl-sys": [
+      "0.9.104"
+     ]
+    }
+   },
+   {
+    "library": "rust-openssl",
+    "version": "0.10.68",
+    "path": "usr/local/python3.11.15/lib/python3.11/site-packages/hf_transfer/hf_transfer.abi3.so",
+    "path_class": "python-package",
+    "implementation_marker": true,
+    "pq_markers": [],
+    "rust_crates": {
+     "openssl": [
+      "0.10.68"
+     ],
+     "native-tls": [
+      "0.2.12"
+     ],
+     "openssl-sys": [
+      "0.9.104"
+     ]
+    }
+   },
+   {
+    "library": "rust-rustls",
+    "version": "0.23.37",
+    "path": "usr/local/python3.11.15/lib/python3.11/site-packages/hf_xet/hf_xet.abi3.so",
+    "path_class": "python-package",
+    "implementation_marker": true,
+    "pq_markers": [
+     "MLKEM_standalone_group",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "rustls": [
+      "0.23.37"
+     ],
+     "tokio-rustls": [
+      "0.26.4"
+     ],
+     "aws-lc-rs": [
+      "1.16.2"
+     ],
+     "hyper-rustls": [
+      "0.27.7"
+     ]
+    }
+   },
+   {
+    "library": "rust-aws-lc-rs",
+    "version": "1.16.2",
+    "path": "usr/local/python3.11.15/lib/python3.11/site-packages/hf_xet/hf_xet.abi3.so",
+    "path_class": "python-package",
+    "implementation_marker": true,
+    "pq_markers": [
+     "MLKEM_standalone_group",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "rustls": [
+      "0.23.37"
+     ],
+     "tokio-rustls": [
+      "0.26.4"
+     ],
+     "aws-lc-rs": [
+      "1.16.2"
+     ],
+     "hyper-rustls": [
+      "0.27.7"
+     ]
+    }
+   },
+   {
+    "library": "gnutls",
+    "version": "3.6.10",
+    "path": "usr/local/python3.11.15/lib/python3.11/site-packages/imageio_ffmpeg/binaries/ffmpeg-linux64-v4.2.2",
+    "path_class": "python-package",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "rust-rustls",
+    "version": "0.23.27",
+    "path": "usr/local/python3.11.15/lib/python3.11/site-packages/openai_harmony/openai_harmony.abi3.so",
+    "path_class": "python-package",
+    "implementation_marker": false,
+    "pq_markers": [
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "rustls": [
+      "0.23.27"
+     ],
+     "tokio-rustls": [
+      "0.26.2"
+     ],
+     "hyper-rustls": [
+      "0.27.5"
+     ],
+     "ring": [
+      "0.17.14"
+     ]
+    }
+   },
+   {
+    "library": "rust-ring",
+    "version": "0.17.14",
+    "path": "usr/local/python3.11.15/lib/python3.11/site-packages/openai_harmony/openai_harmony.abi3.so",
+    "path_class": "python-package",
+    "implementation_marker": false,
+    "pq_markers": [
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "rustls": [
+      "0.23.27"
+     ],
+     "tokio-rustls": [
+      "0.26.2"
+     ],
+     "hyper-rustls": [
+      "0.27.5"
+     ],
+     "ring": [
+      "0.17.14"
+     ]
+    }
+   },
+   {
+    "library": "openssl",
+    "version": "1.1.1w",
+    "path": "usr/local/python3.11.15/lib/python3.11/site-packages/opencv_python.libs/libcrypto-337dac8b.so.1.1",
+    "path_class": "python-package",
+    "implementation_marker": true,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "1.1.1w",
+    "path": "usr/local/python3.11.15/lib/python3.11/site-packages/opencv_python.libs/libssl-28bef1ac.so.1.1",
+    "path_class": "python-package",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.6.0",
+    "path": "usr/local/python3.11.15/lib/python3.11/site-packages/pyarrow/libarrow.so.2400",
+    "path_class": "python-package",
+    "implementation_marker": true,
+    "pq_markers": [
+     "Kyber_draft_hybrid",
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.6.0",
+    "path": "usr/local/python3.11.15/lib/python3.11/site-packages/pyarrow/libarrow_flight.so.2400",
+    "path_class": "python-package",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.4",
+    "path": "usr/local/python3.11.15/lib/python3.11/site-packages/sglang_router/sglang_router_rs.abi3.so",
+    "path_class": "python-package",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "ring": [
+      "0.17.14"
+     ],
+     "rustls": [
+      "0.23.36"
+     ],
+     "openssl": [
+      "0.10.75"
+     ],
+     "tokio-rustls": [
+      "0.26.4"
+     ],
+     "openssl-sys": [
+      "0.9.111"
+     ],
+     "hyper-rustls": [
+      "0.27.7"
+     ],
+     "native-tls": [
+      "0.2.14"
+     ]
+    }
+   },
+   {
+    "library": "rust-rustls",
+    "version": "0.23.36",
+    "path": "usr/local/python3.11.15/lib/python3.11/site-packages/sglang_router/sglang_router_rs.abi3.so",
+    "path_class": "python-package",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "ring": [
+      "0.17.14"
+     ],
+     "rustls": [
+      "0.23.36"
+     ],
+     "openssl": [
+      "0.10.75"
+     ],
+     "tokio-rustls": [
+      "0.26.4"
+     ],
+     "openssl-sys": [
+      "0.9.111"
+     ],
+     "hyper-rustls": [
+      "0.27.7"
+     ],
+     "native-tls": [
+      "0.2.14"
+     ]
+    }
+   },
+   {
+    "library": "rust-ring",
+    "version": "0.17.14",
+    "path": "usr/local/python3.11.15/lib/python3.11/site-packages/sglang_router/sglang_router_rs.abi3.so",
+    "path_class": "python-package",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "ring": [
+      "0.17.14"
+     ],
+     "rustls": [
+      "0.23.36"
+     ],
+     "openssl": [
+      "0.10.75"
+     ],
+     "tokio-rustls": [
+      "0.26.4"
+     ],
+     "openssl-sys": [
+      "0.9.111"
+     ],
+     "hyper-rustls": [
+      "0.27.7"
+     ],
+     "native-tls": [
+      "0.2.14"
+     ]
+    }
+   },
+   {
+    "library": "rust-openssl",
+    "version": "0.10.75",
+    "path": "usr/local/python3.11.15/lib/python3.11/site-packages/sglang_router/sglang_router_rs.abi3.so",
+    "path_class": "python-package",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {
+     "ring": [
+      "0.17.14"
+     ],
+     "rustls": [
+      "0.23.36"
+     ],
+     "openssl": [
+      "0.10.75"
+     ],
+     "tokio-rustls": [
+      "0.26.4"
+     ],
+     "openssl-sys": [
+      "0.9.111"
+     ],
+     "hyper-rustls": [
+      "0.27.7"
+     ],
+     "native-tls": [
+      "0.2.14"
+     ]
+    }
+   }
+  ],
+  "pq_marker_files": [
+   {
+    "path": "usr/local/Ascend/cann-9.0.0/x86_64-linux/bin/akt",
+    "pq_markers": [
+     "ML-KEM_algorithm"
+    ]
+   },
+   {
+    "path": "usr/local/Ascend/cann-9.0.0/x86_64-linux/bin/ncs",
+    "pq_markers": [
+     "ML-KEM_algorithm"
+    ]
+   },
+   {
+    "path": "usr/local/Ascend/cann-9.0.0/x86_64-linux/lib64/libascend_kms.so",
+    "pq_markers": [
+     "ML-KEM_algorithm"
+    ]
+   },
+   {
+    "path": "usr/local/Ascend/cann-9.0.0/x86_64-linux/lib64/libdflow_runner.so",
+    "pq_markers": [
+     "ML-KEM_algorithm"
+    ]
+   },
+   {
+    "path": "usr/local/Ascend/cann-9.0.0/x86_64-linux/lib64/libge_compiler.so",
+    "pq_markers": [
+     "ML-KEM_algorithm"
+    ]
+   },
+   {
+    "path": "usr/local/Ascend/cann-9.0.0/x86_64-linux/lib64/libmodel_deployer.so",
+    "pq_markers": [
+     "ML-KEM_algorithm"
+    ]
+   },
+   {
+    "path": "usr/local/Ascend/cann-9.0.0/x86_64-linux/lib64/libnca.so",
+    "pq_markers": [
+     "ML-KEM_algorithm"
+    ]
+   },
+   {
+    "path": "usr/local/Ascend/cann-9.0.0/x86_64-linux/lib64/libtsdclient.so",
+    "pq_markers": [
+     "ML-KEM_algorithm"
+    ]
+   },
+   {
+    "path": "usr/local/Ascend/cann-9.0.0/x86_64-linux/lib64/plugin/pnecompiler/libudf_compiler.so",
+    "pq_markers": [
+     "ML-KEM_algorithm"
+    ]
+   },
+   {
+    "path": "usr/local/python3.11.15/lib/python3.11/site-packages/pyarrow/libparquet.so.2400",
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ]
+   }
+  ],
+  "os_packages": {
+   "deb:ca-certificates": "20240203~22.04.1",
+   "deb:libgcrypt20": "1.9.4-3ubuntu3.2",
+   "deb:libgnutls30": "3.7.3-4ubuntu1.9",
+   "deb:libssl3": "3.0.2-0ubuntu1.25",
+   "deb:openssl": "3.0.2-0ubuntu1.25"
+  },
+  "python_packages": {
+   "aiohttp": [
+    "3.14.1"
+   ],
+   "certifi": [
+    "2026.4.22"
+   ],
+   "grpcio": [
+    "1.81.0"
+   ],
+   "httpx": [
+    "0.28.1"
+   ],
+   "huggingface-hub": [
+    "1.18.0"
+   ],
+   "pycryptodomex": [
+    "3.23.0"
+   ],
+   "requests": [
+    "2.34.0"
+   ],
+   "safetensors": [
+    "0.8.0"
+   ],
+   "torch": [
+    "2.10.0+cpu"
+   ],
+   "transformers": [
+    "5.8.1"
+   ],
+   "urllib3": [
+    "2.7.0"
+   ]
+  },
+  "java": [],
+  "os_release": {
+   "PRETTY_NAME": "Ubuntu 22.04.5 LTS",
+   "VERSION_ID": "22.04",
+   "ID": "ubuntu"
+  },
+  "private_key_hits": {
+   "test-or-example": 17,
+   "python-package": 52
+  },
+  "python_ssl_modules": [
+   {
+    "path": "usr/lib/python3.10/lib-dynload/_ssl.cpython-310-x86_64-linux-gnu.so",
+    "needed": [
+     "libssl.so.3",
+     "libcrypto.so.3",
+     "libc.so.6"
+    ],
+    "runpath": []
+   },
+   {
+    "path": "usr/local/python3.11.15/lib/python3.11/lib-dynload/_ssl.cpython-311-x86_64-linux-gnu.so",
+    "needed": [
+     "libssl.so.3",
+     "libcrypto.so.3",
+     "libc.so.6"
+    ],
+    "runpath": [
+     "/usr/local/python3.11.15/lib"
+    ]
+   }
+  ],
+  "scanner_version": 4,
+  "layer_file_counts": [
+   2626,
+   10656,
+   18065,
+   51915,
+   1,
+   2,
+   1,
+   0,
+   1,
+   0,
+   9991,
+   33,
+   0,
+   988,
+   19571,
+   7584,
+   40033,
+   352
+  ]
+ },
+ "scan_seconds": 133.2
+}

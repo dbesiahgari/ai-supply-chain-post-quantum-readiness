@@ -1,0 +1,140 @@
+{
+ "repository": "isokoliuk/mcp-searxng",
+ "tag": "latest",
+ "scanned_utc": "2026-12-09T10:59:55Z",
+ "index_digest": "sha256:c1a5461549520f2c30d43fe23298898cf047221d7f25b1284609750bd7dacc4f",
+ "ratelimit_remaining_after": "63;w=3600",
+ "attestations": null,
+ "manifest_digest": "sha256:2042e18d0bd3b9f18a5346c77a98b834494bfce5e49405f2e5b96db859f2cbf5",
+ "config_created": "2026-12-08T13:44:12.598439795Z",
+ "env": [
+  "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+  "NODE_VERSION=26.14.0"
+ ],
+ "layers": [
+  {
+   "digest": "sha256:916b0eb93fdee80c2fba4dbe91e5d1bec47c7d8424a3a15ad7f7526b3032a30b",
+   "size": 3870084,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:823b1e7e8456f866af617a235ca6eb5a6fd782c4cace52fe8b310ac9481463ed",
+   "size": 59145632,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:fc50b88c927483732d986963871adbe91410f83840a8a89d6e3c3ea0c1e2b50e",
+   "size": 442,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:c13c11649c5d3dcb330ae6bb611b1bb49c134e2e7712245b705500c50967bb49",
+   "size": 3064717,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:bbe1a54159e17e1ceb70dad530b6b5382078e96501c9f28869a067d16efabc42",
+   "size": 93,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:95485f2003ccae6f0f57c521baabbe3400973c2468d04abe406df20b7269190f",
+   "size": 85952,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:3aaf000386a79ae20ee428968b61448700c50014614dc7422351de82c314f8a9",
+   "size": 1276,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:fabbbd16caf8790748b730a5158cfd7d5ee05894121114494aec823df844e226",
+   "size": 35684,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:ae70fa55a5d754728339b30a4942494412ac24f87c3280e613ad9a5203c68634",
+   "size": 13212081,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  }
+ ],
+ "compressed_bytes": 79415961,
+ "cosign_signature_tag_present": false,
+ "inventory": {
+  "library_instances": [
+   {
+    "library": "openssl",
+    "version": "3.5.10",
+    "path": "usr/lib/libcrypto.so.3",
+    "path_class": "system-library",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.9",
+    "path": "usr/local/bin/node",
+    "path_class": "system-binary",
+    "implementation_marker": true,
+    "pq_markers": [
+     "Kyber_draft_hybrid",
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   }
+  ],
+  "pq_marker_files": [
+   {
+    "path": "usr/lib/libssl.so.3",
+    "pq_markers": [
+     "Kyber_draft_hybrid",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ]
+   }
+  ],
+  "os_packages": {
+   "apk:ca-certificates-bundle": "20261020-r0",
+   "apk:libcrypto3": "3.5.10-r0",
+   "apk:libssl3": "3.5.10-r0"
+  },
+  "python_packages": {},
+  "java": [],
+  "os_release": {
+   "ID": "alpine",
+   "VERSION_ID": "3.25.0",
+   "PRETTY_NAME": "Alpine Linux v3.25"
+  },
+  "private_key_hits": {
+   "node-module": 1,
+   "other": 1
+  },
+  "python_ssl_modules": [],
+  "scanner_version": 4,
+  "layer_file_counts": [
+   84,
+   2409,
+   1,
+   7,
+   0,
+   64,
+   1,
+   1,
+   4091
+  ]
+ },
+ "scan_seconds": 6.6
+}

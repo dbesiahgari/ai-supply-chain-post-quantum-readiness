@@ -1,0 +1,147 @@
+{
+ "repository": "linuxserver/foldingathome",
+ "tag": "latest",
+ "scanned_utc": "2026-12-09T10:46:12Z",
+ "index_digest": "sha256:d45f0a141c7c5283ca8dc8bb550669100ad7089c1dfe2534ed374832ccbc7301",
+ "ratelimit_remaining_after": null,
+ "attestations": null,
+ "manifest_digest": "sha256:9b883797397b2e360d2e096b74e9c154e82b1739f9f41b8a4151c1b5249f9f44",
+ "config_created": "2026-12-08T13:49:53.864153616Z",
+ "env": [
+  "PATH=/lsiopy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+ ],
+ "layers": [
+  {
+   "digest": "sha256:4be66d5fdc2d8bb35d955b3f8651634a09e91e6e17867053b1af3df7675c2d52",
+   "size": 33036185,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:f6a4c3e338ed76d3e90c1ce7a15013a45c9b55febc952bc905eed245ce0bb8d2",
+   "size": 6239,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:a363da55771f93075a309cef01636fb2dda802786bb030628593cb645b69e3d6",
+   "size": 1359,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:d7859d3ad72d18af8e9bd6958b2f4446d9184579b50fb62e01ab7c7204547298",
+   "size": 700,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:ef3cb4664675edce817e355ba48c74a851fe3e17fec00e2e788d9ad13605aaa8",
+   "size": 428,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:6dcca560fbade4fee253bb63eccc500ad336c611d3b2e1becd3935525c87a653",
+   "size": 273,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:2edf5e6bb9bf2296d44b2c1844e11d5aaa59abcb3d9a4cc3339312d949a0dc07",
+   "size": 18702426,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:6cd90a62211617888c7bf79ab4adca6afeb24452559361186fa531cbe6ea205b",
+   "size": 4645,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:ee6d070961d86135514b28f4a61ee1b1d403d7983e95b807ab941fe18427853a",
+   "size": 95105789,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:b36b3305c8912852a9f70338fd0e6a06189d2d169278e57577180a42ae534b6b",
+   "size": 1850,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  }
+ ],
+ "compressed_bytes": 146859894,
+ "cosign_signature_tag_present": false,
+ "inventory": {
+  "library_instances": [
+   {
+    "library": "openssl",
+    "version": "1.1.1n",
+    "path": "app/fah-client",
+    "path_class": "other",
+    "implementation_marker": true,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.0.13",
+    "path": "usr/bin/openssl",
+    "path_class": "system-binary",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.0.13",
+    "path": "usr/lib/x86_64-linux-gnu/libcrypto.so.3",
+    "path_class": "system-library",
+    "implementation_marker": true,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "gnutls",
+    "version": "3.8.3",
+    "path": "usr/lib/x86_64-linux-gnu/libgnutls.so.30.37.1",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.0.13",
+    "path": "usr/lib/x86_64-linux-gnu/libssh.so.4.9.6",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   }
+  ],
+  "pq_marker_files": [],
+  "os_packages": {
+   "deb:ca-certificates": "20261130ubuntu0.24.04.1",
+   "deb:libgcrypt20": "1.10.3-2ubuntu0.2",
+   "deb:libgnutls30t64": "3.8.3-1.1ubuntu3.6",
+   "deb:libssl3t64": "3.0.13-0ubuntu3.17",
+   "deb:openssl": "3.0.13-0ubuntu3.17"
+  },
+  "python_packages": {},
+  "java": [],
+  "os_release": {
+   "PRETTY_NAME": "Ubuntu 24.04.5 LTS",
+   "VERSION_ID": "24.04",
+   "ID": "ubuntu"
+  },
+  "private_key_hits": {},
+  "python_ssl_modules": [],
+  "scanner_version": 4,
+  "layer_file_counts": [
+   2753,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1928,
+   68,
+   133,
+   18
+  ]
+ },
+ "scan_seconds": 4.2
+}

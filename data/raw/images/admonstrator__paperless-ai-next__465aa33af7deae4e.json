@@ -1,0 +1,346 @@
+{
+ "repository": "admonstrator/paperless-ai-next",
+ "tag": "latest",
+ "scanned_utc": "2026-12-09T11:02:00Z",
+ "index_digest": "sha256:e9acf2639cc34246d353c76540b75b809e0477b2973cfc8dc9a8f56c5d659147",
+ "ratelimit_remaining_after": "99;w=3600",
+ "attestations": null,
+ "manifest_digest": "sha256:465aa33af7deae4e1642c5401df22d6f9d168b49804f0aa4722599c230898bac",
+ "config_created": "2026-11-15T23:44:09.539597454Z",
+ "env": [
+  "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+  "NODE_VERSION=26.13.1"
+ ],
+ "layers": [
+  {
+   "digest": "sha256:37fb86c2a767b88d500c6872195f88078f64765fe0d2f9cc375cc2efbd4c0a41",
+   "size": 29856132,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:1af4b9986b0441ab8de39f783d2833c1b0eaccbb760fc375cfee965a7bcc6724",
+   "size": 3308,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:3aa4e94aa6cc3a2360ab13607473f7f8a8db32e177aabfe6fccac7e5e8ee2a55",
+   "size": 55893566,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:d3bb6c414d94bd1d094c58c009cbdcbdada54b251dd36df5ba6fe7759eea8d29",
+   "size": 449,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:d03e1c5e40d29123a7e0ecd566f2a9bd98955b2df7832f743fa952ea5a7b9429",
+   "size": 93,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+   "size": 32,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:fae79f14a87592f7d37eeb624ca37b4c4f30f6bb76d5cdf92547545808b1e86a",
+   "size": 126270020,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:38b273fbda7159eed16543ded376a4c90f3591696d5cf75f4362ff4034aae7ea",
+   "size": 13674862,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:8648d13255b0ebcdd5045fbd7634bed30188f345c5a6eb2dc61cbb485f1fb68f",
+   "size": 5965289,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:5e401c8c35b7d1d5251b9a61bec7af579912659003e1ead8ae8d979bfe915820",
+   "size": 48686,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:e001ab5824fdebb05316f0012006c692b4a7c3b0c36422be695926d09c620e7d",
+   "size": 31540613,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+   "size": 32,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+   "size": 32,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:8014c4728ef7a9df030ffaea328ef39b4ab393d37e681bea69dbfc8dd9f00451",
+   "size": 10697,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:4e74a7f839c680893d9b1f9803be2e8f0ce78a2f5e55591d337a8810ac333740",
+   "size": 21170,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:4c5a7d23e506112a239e17f6e34fc8b97029a0867360230ba5c4a35bea2beb15",
+   "size": 21142,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:fc39258e98df0713bc05b562d9e2d4a78e45c9b6ce7d92a9573d0f6522fb0c6c",
+   "size": 79574,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:127e650fe9029b992db5c58e6609076a5120b3304c95a07db6d4a67e2bf0585c",
+   "size": 6413,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:b6898a272f6a27bc3fe92d1498cd8cee52483f2e0f56639968cf4f600230c0fc",
+   "size": 383727,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:5b92dd58e55016e585ab019a925d35cec1382c06db964fbe2c92b08007a07427",
+   "size": 73190,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:293ca4ac26130d715487e8426d6d5c1fd6773c88f43bf03bacaf722265260cb5",
+   "size": 347163,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:b936dfffe6ed0cb59eb3a860a23e50c80d541e519b708b34564244a66a6c2a72",
+   "size": 40943,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:85aa6310ee0783ab3cb12cd6fd322e6bc155ecbeedfac3920a17645298c18dba",
+   "size": 8337,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:a1c6978512c11283e4c50c8b4b083cde9cabe28706919616ea2fdf248387f990",
+   "size": 15267,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:fc339684fd8ed559e5293252ee78c2db6281968935a4c9e9edc55b4db9c6d818",
+   "size": 2015,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:b8f8b2d59e59c15a10f011e351f40ab0becb6f57bc7c81e03bd51b199de0f7ec",
+   "size": 2010,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:0019c81ee713e316ee668e6b9a0b5576a3218d026e2d8a82139e142ead5bff14",
+   "size": 137,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  }
+ ],
+ "compressed_bytes": 264264899,
+ "cosign_signature_tag_present": false,
+ "inventory": {
+  "library_instances": [
+   {
+    "library": "openssl",
+    "version": "3.5.7",
+    "path": "usr/lib/x86_64-linux-gnu/libcrypto.so.3",
+    "path_class": "system-library",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "nss",
+    "version": "3.110",
+    "path": "usr/lib/x86_64-linux-gnu/libfreeblpriv3.so",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "gnutls",
+    "version": "3.8.9",
+    "path": "usr/lib/x86_64-linux-gnu/libgnutls.so.30.40.3",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "nss",
+    "version": "3.110",
+    "path": "usr/lib/x86_64-linux-gnu/libnss3.so",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "nss",
+    "version": "3.110",
+    "path": "usr/lib/x86_64-linux-gnu/libnssdbm3.so",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "nss",
+    "version": "3.110",
+    "path": "usr/lib/x86_64-linux-gnu/libnssutil3.so",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [
+     "ML-KEM_algorithm"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "nss",
+    "version": "3.110",
+    "path": "usr/lib/x86_64-linux-gnu/libsmime3.so",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "nss",
+    "version": "3.110",
+    "path": "usr/lib/x86_64-linux-gnu/libsoftokn3.so",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "nss",
+    "version": "3.110",
+    "path": "usr/lib/x86_64-linux-gnu/libssl3.so",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.9",
+    "path": "usr/local/bin/node",
+    "path_class": "system-binary",
+    "implementation_marker": true,
+    "pq_markers": [
+     "Kyber_draft_hybrid",
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "go-crypto-tls",
+    "version": "go1.24.4",
+    "go_links_crypto_tls": false,
+    "path": "usr/sbin/gosu",
+    "path_class": "system-binary",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   }
+  ],
+  "pq_marker_files": [
+   {
+    "path": "usr/lib/x86_64-linux-gnu/libssl.so.3",
+    "pq_markers": [
+     "Kyber_draft_hybrid",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ]
+   }
+  ],
+  "os_packages": {
+   "deb:libgcrypt20": "1.11.0-7+deb13u1",
+   "deb:libgnutls30t64": "3.8.9-3+deb13u4",
+   "deb:libnss3": "2:3.110-1+deb13u5",
+   "deb:libssl3t64": "3.5.7-1~deb13u3"
+  },
+  "python_packages": {},
+  "java": [],
+  "os_release": {
+   "PRETTY_NAME": "Debian GNU/Linux 13 (trixie)",
+   "VERSION_ID": "13",
+   "ID": "debian"
+  },
+  "private_key_hits": {
+   "node-module": 7,
+   "other": 1
+  },
+  "python_ssl_modules": [
+   {
+    "path": "usr/lib/python3.13/lib-dynload/_ssl.cpython-313-x86_64-linux-gnu.so",
+    "needed": [
+     "libssl.so.3",
+     "libcrypto.so.3",
+     "libc.so.6"
+    ],
+    "runpath": []
+   }
+  ],
+  "scanner_version": 4,
+  "layer_file_counts": [
+   2678,
+   15,
+   2430,
+   1,
+   0,
+   0,
+   5680,
+   2490,
+   2777,
+   2,
+   16885,
+   0,
+   0,
+   2,
+   5,
+   1,
+   19,
+   3,
+   62,
+   40,
+   73,
+   1,
+   2,
+   4,
+   2,
+   2,
+   0
+  ]
+ },
+ "scan_seconds": 5.0
+}

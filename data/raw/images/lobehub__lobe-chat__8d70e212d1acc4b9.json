@@ -1,0 +1,57 @@
+{
+ "repository": "lobehub/lobe-chat",
+ "tag": "latest",
+ "scanned_utc": "2026-12-09T10:44:45Z",
+ "index_digest": "sha256:b2d2454525523d9f0a19c79661f83ec45f13363dbadd5c1180887e77af35d872",
+ "ratelimit_remaining_after": "70;w=3600",
+ "attestations": null,
+ "manifest_digest": "sha256:8d70e212d1acc4b94397a3b42bae84c8b35fd2bdb3a49b4f340b5f9584395afd",
+ "config_created": "2026-01-25T03:24:34.132717315Z",
+ "env": [
+  "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+ ],
+ "layers": [
+  {
+   "digest": "sha256:582e8db0a717b21ae5d9a208d60d4e8a985a20609c67738426a0fa9be0184eb8",
+   "size": 143449032,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  }
+ ],
+ "compressed_bytes": 143449032,
+ "cosign_signature_tag_present": false,
+ "inventory": {
+  "library_instances": [
+   {
+    "library": "openssl",
+    "version": "3.5.4",
+    "path": "bin/node",
+    "path_class": "system-binary",
+    "implementation_marker": true,
+    "pq_markers": [
+     "Kyber_draft_hybrid",
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   }
+  ],
+  "pq_marker_files": [],
+  "os_packages": {},
+  "python_packages": {},
+  "java": [],
+  "os_release": null,
+  "private_key_hits": {
+   "other": 6
+  },
+  "python_ssl_modules": [],
+  "scanner_version": 4,
+  "layer_file_counts": [
+   7448
+  ]
+ },
+ "scan_seconds": 10.0
+}

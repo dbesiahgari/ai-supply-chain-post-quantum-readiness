@@ -1,0 +1,261 @@
+{
+ "repository": "boomi/flow",
+ "tag": "latest",
+ "scanned_utc": "2026-12-09T11:01:35Z",
+ "index_digest": "sha256:0bebec9992c9a86313d5f7242ff41a6968339e5d9f4e8152c2957b2901cabb57",
+ "ratelimit_remaining_after": "97;w=3600",
+ "attestations": null,
+ "manifest_digest": "sha256:6661938aa7333ecfc33426fa1e9efccc4010d4fc85102dc528ca951a3b7a0204",
+ "config_created": "2026-09-15T13:26:21.383447279Z",
+ "env": [
+  "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/share/dotnet"
+ ],
+ "layers": [
+  {
+   "digest": "sha256:6a0ac1617861a677b045b7ff88545213ec31c0ff08763195a70a4a5adda577bb",
+   "size": 3864189,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:269a528d52af70159132f981450e5b27d8b800df7f0268ad4dcdc6db3438035b",
+   "size": 16234312,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:3f094eca1750d3683635a585f52eb5342b4900f182c3a5f4ebbdcbc273a719eb",
+   "size": 947,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:7a0760f7049058f743eb3b35d1d971b660a866340c2823442fa27efd8a7b57e5",
+   "size": 463,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:6a5abd3eeeaf1297ba1123ce7ac52e15c18997cc11712872f89ff9ecd5076796",
+   "size": 972,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:fd222e167d7c96feffc8a4d82631145c10c189b8d532284550705321f8261b6d",
+   "size": 147,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:68868d774f38ead0cc92567c3ff3a5ac4ed56f1b94523505d29425a6304f145a",
+   "size": 49429033,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:56525ded6dab60d68d7a0c8f3d75f965861db60deab21603af13d9d91b80563e",
+   "size": 133,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:b1b17449a00247ad87782bb2ad5d264d3ae713c530698f848bf756a619e6cf08",
+   "size": 49477252,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:de62322cbb1ecc159aaac7285f888f64e24cfdc499da0a851961bfc79bc34224",
+   "size": 191,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:5984ed674e790601ff3b28bfa30cc56038a755b608b0fdf59a6d33cbe97bc508",
+   "size": 323905655,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1",
+   "size": 32,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:3ee1b3afddff78a5c99968510ab94c7cadb7ace05f272e0968c5c19b65cc0db0",
+   "size": 181070070,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:a0ebbde426c9ab44798307ac301cc4a48e2ef89e1aaa172d29c6c977a65cea39",
+   "size": 181068445,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:44f4a50715123071371395ddd20a6ca612d82fbfeaa2afd524223b6a4491357e",
+   "size": 260,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  },
+  {
+   "digest": "sha256:f657234a279cf13150152f420c72beb361665eaaab73d56fcb634a5fbf1dd64a",
+   "size": 20347305,
+   "media_type": "application/vnd.oci.image.layer.v1.tar+gzip"
+  }
+ ],
+ "compressed_bytes": 825399406,
+ "cosign_signature_tag_present": false,
+ "inventory": {
+  "library_instances": [
+   {
+    "library": "openssl",
+    "version": "3.5.6",
+    "path": "usr/lib/libcrypto.so.3",
+    "path_class": "system-library",
+    "implementation_marker": true,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "SLH-DSA_algorithm",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "gnutls",
+    "version": "3.8.13",
+    "path": "usr/lib/libgnutls.so.30.42.0",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "mbedtls",
+    "version": "3.6.7",
+    "path": "usr/lib/libmbedcrypto.so.3.6.7",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   },
+   {
+    "library": "nss",
+    "version": "3.123.1",
+    "path": "usr/lib/libnss3.so.123",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "X25519MLKEM768"
+    ],
+    "rust_crates": {}
+   },
+   {
+    "library": "openssl",
+    "version": "3.5.6",
+    "path": "usr/lib/libssh.so.4.10.4",
+    "path_class": "system-library",
+    "implementation_marker": false,
+    "pq_markers": [],
+    "rust_crates": {}
+   }
+  ],
+  "pq_marker_files": [
+   {
+    "path": "usr/bin/node",
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "SLH-DSA_algorithm"
+    ]
+   },
+   {
+    "path": "usr/lib/chromium/chromium",
+    "pq_markers": [
+     "Kyber_draft_hybrid",
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "MLKEM_standalone_group",
+     "X25519MLKEM768"
+    ]
+   },
+   {
+    "path": "usr/lib/libnssutil3.so.123",
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm"
+    ]
+   },
+   {
+    "path": "usr/lib/libssl.so.3",
+    "pq_markers": [
+     "Kyber_draft_hybrid",
+     "SecP256r1MLKEM768",
+     "X25519MLKEM768"
+    ]
+   },
+   {
+    "path": "usr/share/dotnet/shared/Microsoft.NETCore.App/10.0.0/libSystem.Security.Cryptography.Native.OpenSsl.so",
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "SLH-DSA_algorithm"
+    ]
+   },
+   {
+    "path": "usr/src/app/artifacts/.playwright/node/linux-x64/node",
+    "pq_markers": [
+     "ML-DSA_algorithm",
+     "ML-KEM_algorithm",
+     "SLH-DSA_algorithm"
+    ]
+   }
+  ],
+  "os_packages": {
+   "apk:ca-certificates": "20260611-r0",
+   "apk:ca-certificates-bundle": "20260413-r0",
+   "apk:gnutls": "3.8.13-r0",
+   "apk:libcrypto3": "3.5.6-r0",
+   "apk:libssl3": "3.5.6-r0",
+   "apk:mbedtls": "3.6.7-r0",
+   "apk:nodejs": "24.18.1-r0",
+   "apk:nss": "3.123.1-r0"
+  },
+  "python_packages": {},
+  "java": [],
+  "os_release": {
+   "ID": "alpine",
+   "VERSION_ID": "3.23.4",
+   "PRETTY_NAME": "Alpine Linux v3.23"
+  },
+  "private_key_hits": {
+   "other": 3
+  },
+  "python_ssl_modules": [
+   {
+    "path": "usr/lib/python3.12/lib-dynload/_ssl.cpython-312-x86_64-linux-musl.so",
+    "needed": [
+     "libssl.so.3",
+     "libcrypto.so.3",
+     "libc.musl-x86_64.so.1"
+    ],
+    "runpath": []
+   }
+  ],
+  "scanner_version": 4,
+  "layer_file_counts": [
+   84,
+   358,
+   6,
+   2,
+   6,
+   0,
+   1,
+   0,
+   337,
+   0,
+   3599,
+   0,
+   1051,
+   1051,
+   0,
+   1
+  ]
+ },
+ "scan_seconds": 8.5
+}
