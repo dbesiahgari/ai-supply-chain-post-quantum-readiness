@@ -14,7 +14,7 @@ measures a different day; the deposited inputs reproduce the published numbers.
 
 | Location | Holds |
 |---|---|
-| Code repository (https://github.com/dbesiahgari/ai-supply-chain-post-quantum-readiness) | The repository files: all code, results, results.md, figures, the manuscript, and the data listed under Layout, without the three large files below. `python scripts/package_release.py --export <new folder>` writes exactly this set, with no git history |
+| Code repository (https://github.com/dbesiahgari/ai-supply-chain-post-quantum-readiness) | The repository files: all code, results, results.md, figures and the data listed under Layout, without the three large files below. `python scripts/package_release.py --export <new folder>` writes exactly this set, with no git history |
 | Archive ([10.5281/zenodo.25163384](https://doi.org/10.5281/zenodo.25163384)), file `ai-supply-chain-post-quantum-readiness-zenodo.zip` | The repository files, plus `data/derived/hf_census_features.csv.gz` (104 MB), `data/raw/hf_census/` (3,313 raw Hub API pages, 562 MB, and `state.json`) and `tls_lab/pq-tls-lab-ai-supply-chain-post-quantum-readiness.tar.gz` (the built lab image) |
 | Not released | `private/` (paths of files with a PEM private-key header; see Ethics), the author's working and review notes, third-party documents (`data/sources/`: the GRI report and journal guidance, cited by URL), third-party binaries (library packages and hf_xet wheels, listed by URL and SHA-256 in `results/planted_sources.csv`, `results/hfxet_versions.csv` and `THIRD-PARTY.md`) |
 
@@ -27,7 +27,7 @@ from the raw pages must match). The archive's `MANIFEST.sha256` lists every file
 | Path | What it holds |
 |---|---|
 | `docs/measurement-rules.md` | Counting and scoring rules, fixed before the analysis, with the amendments and why |
-| `scripts/` | Every collection, scan, test, analysis, figure, manuscript and packaging script |
+| `scripts/` | Every collection, scan, test, analysis, figure and packaging script |
 | `data/image_sample.csv` | The image sample: frame, stratum, repository, tag, index and platform digests |
 | `data/raw/images/*.json` | One crypto inventory per scanned image (no image content) |
 | `data/raw/image_configs.jsonl`, `data/raw/image_openssl_configs.jsonl` | ENTRYPOINT and CMD of each image; OpenSSL configuration files where they matter |
