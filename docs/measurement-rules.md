@@ -251,3 +251,19 @@ Added after the runs, after the independent finish check of 2026-12-12 (not writ
    role depends on the script it runs; every other program counts as a named program. What each
    program does was not checked. The lab GnuTLS 3.8.14 is the Alpine build in the lab image, whose
    `gnutls-cli --list` shows no ML-KEM group, so its result describes that build only.
+
+## 10. Changes in how the paper reports these results (2026-12-19)
+
+Recorded after all results were known. No data, script or result file changed.
+
+1. T0 to T3 are reported as nominal categories, not as a ranking. The T0 row of section 2.3 leaves
+   out draft-hybrid; as the T1 row and `scripts/analyze_images.py` have it, an image with a
+   draft-hybrid instance and no default-hybrid one is T1.
+2. The A1 count of images with a default-hybrid stack is reported as the range 46 to 58 of 89.
+3. Every Mosca y is counted from FIPS 203 (2024-08-13), so the TLS system rows use y >= 2.32 years
+   instead of the 1.67 years counted from OpenSSL 3.5.0 in `results/mosca_grid.csv`. The hf_xet
+   time is shown as one component, with no exposure computed from it.
+4. The audit of 200 real Hub files is reported as an agreement rate: the labels came from the same
+   AI system that wrote the classifier.
+5. Weight formats, licence tags, PEM private-key headers and image signature tags are no longer
+   reported in the paper. Their results stay in this repository.

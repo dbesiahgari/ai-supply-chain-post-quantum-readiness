@@ -1,14 +1,33 @@
-# How quantum-ready is the open AI supply chain? Data and code
+# Post-quantum readiness of the open AI supply chain: data and code
 
 Measurement study of post-quantum readiness in (1) all public Hugging Face model
 repositories, (2) a stated sample of 171 Docker Hub images and (3) every final release of
 hf_xet, the client huggingface_hub uses to download model weights. Detectors are tested on
-planted artefacts, on 200 real Hub files labelled blind by the study's AI agent (not by a
-person), and on TLS servers run only on 127.0.0.1. Every number in the paper is listed
-in `results.md` with the script, input, command and seed that produce it.
+planted artefacts and on TLS servers run only on 127.0.0.1. The signature classifier was also
+checked on 200 real Hub files labelled by the same AI system that wrote it, not by a person, so
+that result is an agreement rate, not an independent estimate of precision. The container
+detectors were tested only on planted file systems. `results.md` lists the computed numbers with
+the script, input, command and seed that produce each one; the next section says where the paper
+differs from it.
 
 Data collection ran on 2026-12-09; the PyPI install counts (up to that day) were read on 2026-12-11. Hub and image contents change daily, so a fresh run
 measures a different day; the deposited inputs reproduce the published numbers.
+
+## How the paper uses these results
+
+* The repository holds more than the paper reports. Weight formats (pickle), licence tags, PEM
+  private-key headers and cosign image tags (rows H18, H19, H22, S3, I9 and I11 of `results.md`)
+  are side results that the paper does not report.
+* The paper gives the top-100 images with a default-hybrid TLS stack as a range, 46 to 58 of 89,
+  depending on which stacks are counted. It treats T0 to T3 as categories, not as a ranking.
+* The paper counts every Mosca migration time from FIPS 203 (2024-08-13), so its TLS system rows
+  use y >= 2.32 years. The TLS rows of `results/mosca_grid.csv` and `results.md` count from
+  OpenSSL 3.5.0 (y >= 1.67). The paper shows the hf_xet time (1.79 years) as one component and
+  computes no exposure from it.
+* Three counts in the paper have no row of their own in `results.md`: 563 artefacts with no
+  readable algorithm (269 + 294, rows H24 and H10-unknown), 74 of the 100 confirmed audit files
+  from one account (`data/derived/hf_audit_sample.csv`), and 13 of 60 empty Frame B cells
+  (`results/image_levels.csv`).
 
 ## Where the data is
 
@@ -26,14 +45,14 @@ from the raw pages must match). The archive's `MANIFEST.sha256` lists every file
 
 | Path | What it holds |
 |---|---|
-| `docs/measurement-rules.md` | Counting and scoring rules, fixed before the analysis, with the amendments and why |
+| `docs/measurement-rules.md` | Counting and scoring rules. The census and image rules were fixed before any image result was analysed; later amendments and exploratory additions are dated, with the reason |
 | `scripts/` | Every collection, scan, test, analysis, figure and packaging script |
 | `data/image_sample.csv` | The image sample: frame, stratum, repository, tag, index and platform digests |
 | `data/raw/images/*.json` | One crypto inventory per scanned image (no image content) |
 | `data/raw/image_configs.jsonl`, `data/raw/image_openssl_configs.jsonl` | ENTRYPOINT and CMD of each image; OpenSSL configuration files where they matter |
 | `data/raw/dockerhub_*`, `data/raw/registry_pull_log.jsonl` | Docker Hub API responses used to draw the sample; pull log |
 | `data/raw/pypi_installs/` | Daily PyPI installs per version of hf-xet and huggingface-hub (PyPI download dataset, CC BY 4.0, read through ClickPy), with the queries in `manifest.json` |
-| `data/derived/` | Hub signature and checksum inspections, the stratified sample and its Xet status, the blind audit sample and labels, census counts |
+| `data/derived/` | Hub signature and checksum inspections, the stratified sample and its Xet status, the audit sample and its labels (assigned by the AI system that wrote the classifier), census counts |
 | `tests/planted/` | Planted-asset inputs and the script that makes real test signatures with throwaway keys |
 | `tls_lab/Dockerfile` | Local TLS lab image (Alpine digest and package versions pinned) |
 | `results/` | All result CSV and JSON files; `results.md` is built from them |
